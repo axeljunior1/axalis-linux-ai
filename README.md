@@ -1,5 +1,7 @@
 # AXALIS Linux AI
 
+[Plan d’évolution avant les essais graphiques sous Windows](docs/PLAN_EVOLUTION.md)
+
 **Pilote de recherche sous Windows.** Zéro réponse correcte sur les trois questions réservées. Ne pas utiliser les sorties brutes pour administrer une machine. [Résultats et limites](docs/TP08.md).
 
 Pour repartir d’un clone, suivre les TP 01 et 03 avant les tests complets. Le tokenizer est versionné. Pour recréer les poids locaux absents de Git, suivre les TP 06 et 07. Si les poids existent, lancer directement le dialogue depuis la racine avec `.venv/Scripts/python.exe -m src.axalis_ai.inference.chat`. Quitter avec /fin. Par défaut, la CLI refuse les réponses qu’elle ne peut pas vérifier.

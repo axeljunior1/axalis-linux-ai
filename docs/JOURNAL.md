@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## Après le TP 08 · Plan proposé
+
+[Préparer le test graphique](PLAN_EVOLUTION.md) sur 12 intentions. Mesurer séparément reformulation, arguments et abstention. Le pilote reste inchangé.
+
 ## TP 08 · Évaluation et décision
 
 Pilote V1 terminé sous Windows. 26 tests logiciels réussis, 0/3 commandes correctes sur les archives. Le filtre refuse les trois réponses. [Bilan](TP08.md).
