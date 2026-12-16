@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## TP 04 · Tokenizer BPE par octets
+
+507 tokens dans le vocabulaire après 246 fusions. Les 31 dialogues passent le test de décodage exact. [Bilan](TP04.md).
+
 ## 2026-12-16 · TP 03
 
 Développement sous Windows. Répartition fixe par scénario pour éviter les fuites, avec empreintes des quatre fichiers générés. Les 13 tests passent. Voir le [bilan](TP03.md).

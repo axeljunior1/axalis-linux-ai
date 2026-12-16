@@ -1,9 +1,7 @@
-# Reprise rapide · 16 décembre 2026
+# Reprise rapide · TP 04
 
-**TP 03 terminé sous Windows.** [Bilan et commandes](TP03.md). 13 tests réussis, 31 exemples répartis en 25/3/3. Les artefacts locaux se régénèrent avec `.venv/Scripts/python.exe src/axalis_ai/data/prepare.py`. Le [rapport](../reports/dataset-v1.json) fixe les empreintes.
+507 tokens dans le vocabulaire après 246 fusions. Les 31 dialogues passent le test de décodage exact.
 
-**Suite · TP 04.** Apprendre un BPE de zéro exclusivement sur `data/processed/v1/train/pretrain.txt`. Préserver accents, casse, options, espaces et octets. Vérifier le décodage exact et la recharge hors ligne. Mesurer les tokens par lot sans ajuster le vocabulaire sur les données réservées.
+**Suite.** Construire le Transformer avec 507 entrées réelles.
 
-**Limites.** Lot pilote trop petit pour estimer la qualité. Test limité aux archives. Aucun entraînement de modèle. Rester sur Windows. Aucun besoin de Kali pour le développement.
-
-[Journal](JOURNAL.md) · [Plan du dépôt](../README.md)
+Windows, Python 3.12, CPU. Depuis la racine, utiliser `.venv/Scripts/python.exe`. [Bilan](TP04.md) · [Journal](JOURNAL.md)

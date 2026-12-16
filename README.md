@@ -52,3 +52,7 @@ Le [bilan du TP 02](docs/TP02.md) décrit les statuts, la provenance et les test
 ## Préparer le corpus sous Windows
 
 Lancer `.venv/Scripts/python.exe src/axalis_ai/data/prepare.py` depuis la racine. Le [TP 03](docs/TP03.md) détaille les 25 exemples d’entraînement, 3 de validation et 3 de test. Le [rapport](reports/dataset-v1.json) permet de vérifier la reproduction hors ligne.
+
+### [TP 04 · Tokenizer BPE par octets](docs/TP04.md)
+
+507 tokens dans le vocabulaire après 246 fusions. Les 31 dialogues passent le test de décodage exact.

@@ -1,0 +1,18 @@
+{
+  "vocab": 507,
+  "merges": 246,
+  "bytes": 3031,
+  "pretrain_tokens": 1465,
+  "train": {
+    "total": 1515,
+    "longest": 90
+  },
+  "validation": {
+    "total": 234,
+    "longest": 110
+  },
+  "test": {
+    "total": 256,
+    "longest": 88
+  }
+}
