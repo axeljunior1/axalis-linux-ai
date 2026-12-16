@@ -1,0 +1,88 @@
+{
+  "seed": 73,
+  "profile": "v1",
+  "threads": 4,
+  "parameters": 3487232,
+  "epochs": [
+    {
+      "phase": "pre",
+      "epoch": 1,
+      "seconds": 15.645940500000506,
+      "targets": 38302,
+      "tokens_s": 2448.047146798159,
+      "train_loss": 4.523447811603546,
+      "peak_mib": 572.84375,
+      "validation_loss": 4.018159318135157,
+      "canonical_prefix_hits": 0
+    },
+    {
+      "phase": "pre",
+      "epoch": 2,
+      "seconds": 14.95505139999932,
+      "targets": 38302,
+      "tokens_s": 2561.1413144325097,
+      "train_loss": 3.6302621364593506,
+      "peak_mib": 573.23828125,
+      "validation_loss": 3.441868327498271,
+      "canonical_prefix_hits": 0
+    },
+    {
+      "phase": "sft",
+      "epoch": 1,
+      "seconds": 16.001312899999903,
+      "targets": 18056,
+      "tokens_s": 1128.4074071197065,
+      "train_loss": 2.865716111660004,
+      "peak_mib": 579.7421875,
+      "validation_loss": 2.918764266862249,
+      "canonical_prefix_hits": 0
+    },
+    {
+      "phase": "sft",
+      "epoch": 2,
+      "seconds": 15.686906900000395,
+      "targets": 18056,
+      "tokens_s": 1151.023596627551,
+      "train_loss": 2.396995711326599,
+      "peak_mib": 579.7421875,
+      "validation_loss": 2.7197675058620763,
+      "canonical_prefix_hits": 0
+    },
+    {
+      "phase": "sft",
+      "epoch": 3,
+      "seconds": 15.533625099999881,
+      "targets": 18056,
+      "tokens_s": 1162.3816001584935,
+      "train_loss": 2.179222285747528,
+      "peak_mib": 581.10546875,
+      "validation_loss": 2.5778020961650676,
+      "canonical_prefix_hits": 0
+    },
+    {
+      "phase": "sft",
+      "epoch": 4,
+      "seconds": 16.085264700000153,
+      "targets": 18056,
+      "tokens_s": 1122.5180521897055,
+      "train_loss": 1.995887917280197,
+      "peak_mib": 581.10546875,
+      "validation_loss": 2.469825316200942,
+      "canonical_prefix_hits": 0
+    },
+    {
+      "phase": "sft",
+      "epoch": 5,
+      "seconds": 14.962223999999878,
+      "targets": 18056,
+      "tokens_s": 1206.7724691195738,
+      "train_loss": 1.8977822482585907,
+      "peak_mib": 581.10546875,
+      "validation_loss": 2.424696926259401,
+      "canonical_prefix_hits": 0
+    }
+  ],
+  "total_seconds": 119.38459390000025,
+  "peak_mib": 581.10546875,
+  "selected_epoch": 5
+}

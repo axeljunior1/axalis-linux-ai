@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "profile": "micro",
+  "threads": 4,
+  "parameters": 446304,
+  "epochs": [
+    {
+      "phase": "pre",
+      "epoch": 1,
+      "seconds": 3.32952590000059,
+      "targets": 38302,
+      "tokens_s": 11503.73991684318,
+      "train_loss": 5.695580387115479,
+      "peak_mib": 429.98828125,
+      "validation_loss": 5.20015556789203,
+      "canonical_prefix_hits": 0
+    }
+  ],
+  "total_seconds": 8.193081999999777,
+  "peak_mib": 429.98828125
+}

@@ -1,0 +1,14 @@
+{
+  "model": "hybrid",
+  "code": {
+    "src/axalis_ai/inference/hybrid.py": "1df8b1ae01df7e616e30d61b1eeb6f5de48e7866c2dd40a5eef680bb4a0b4359",
+    "src/axalis_ai/evaluation/v2.py": "58bd172af4a68909216783c8432dff4bb0d0cc6ce86a91da2dbd83e4f5578459",
+    "src/axalis_ai/evaluation/protocol.py": "78ee0586cb468ef18ab5d92a97ae5e0e857775cdbf76032b0d3a4364b128d982",
+    "src/axalis_ai/data/v2.py": "40bb7bc64e5620cc7de181ceb772a86d85aa0bc4c470f5c890c1c5b3549b54c0",
+    "src/axalis_ai/training/v2.py": "9968ede1ab8964706b71b9a1aa3c296244288955a0e6785e01256f7189c7d494",
+    "configs/bpe-v2.json": "9af61c5e6a7ed716eacebd04af871ccdac2efa71b754c76a5e13956ed7933f44",
+    "data/v2/catalog.json": "c6e1304c7a519c45d3504fb33245a5e904331cdc3d780efac8d2f1b8374af25c"
+  },
+  "weights": "f1b591f49a1880a88f3eb1b3b3755fe39fc43f48eebdf3f84f0bcb9bc5f1fcf7",
+  "reason": "Validation 72/72, 23/24, 24/24. Transformer 0/72."
+}

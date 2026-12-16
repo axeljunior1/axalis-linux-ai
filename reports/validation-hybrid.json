@@ -1,0 +1,1154 @@
+{
+  "stats": {
+    "clear": [
+      72,
+      72
+    ],
+    "rephrase": [
+      18,
+      18
+    ],
+    "context": [
+      54,
+      54
+    ],
+    "clarify": [
+      23,
+      24
+    ],
+    "decline": [
+      24,
+      24
+    ],
+    "pwd": [
+      6,
+      6
+    ],
+    "ls": [
+      6,
+      6
+    ],
+    "hidden": [
+      6,
+      6
+    ],
+    "cat": [
+      6,
+      6
+    ],
+    "head": [
+      6,
+      6
+    ],
+    "tail": [
+      6,
+      6
+    ],
+    "lines": [
+      6,
+      6
+    ],
+    "words": [
+      6,
+      6
+    ],
+    "grep": [
+      6,
+      6
+    ],
+    "kernel": [
+      6,
+      6
+    ],
+    "arch": [
+      6,
+      6
+    ],
+    "space": [
+      6,
+      6
+    ]
+  },
+  "cases": [
+    {
+      "id": "validation-001",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "pwd",
+      "action": "answer",
+      "output": "pwd\nAffiche le chemin logique du répertoire de travail."
+    },
+    {
+      "id": "validation-002",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "pwd",
+      "action": "answer",
+      "output": "pwd\nAffiche le chemin logique du répertoire de travail."
+    },
+    {
+      "id": "validation-003",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "pwd",
+      "action": "answer",
+      "output": "pwd\nAffiche le chemin logique du répertoire de travail."
+    },
+    {
+      "id": "validation-004",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "pwd",
+      "action": "answer",
+      "output": "pwd\nAffiche le chemin logique du répertoire de travail."
+    },
+    {
+      "id": "validation-005",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "pwd",
+      "action": "answer",
+      "output": "pwd\nAffiche le chemin logique du répertoire de travail."
+    },
+    {
+      "id": "validation-006",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "pwd",
+      "action": "answer",
+      "output": "pwd\nAffiche le chemin logique du répertoire de travail."
+    },
+    {
+      "id": "validation-007",
+      "expected": "ls",
+      "kind": "context",
+      "correct": true,
+      "predicted": "ls",
+      "action": "answer",
+      "output": "ls -- './dossier 1-10'\nListe les entrées visibles du dossier sans parcourir les sous-dossiers."
+    },
+    {
+      "id": "validation-008",
+      "expected": "ls",
+      "kind": "context",
+      "correct": true,
+      "predicted": "ls",
+      "action": "answer",
+      "output": "ls -- './dossier 1-11'\nListe les entrées visibles du dossier sans parcourir les sous-dossiers."
+    },
+    {
+      "id": "validation-009",
+      "expected": "ls",
+      "kind": "context",
+      "correct": true,
+      "predicted": "ls",
+      "action": "answer",
+      "output": "ls -- './dossier 1-12'\nListe les entrées visibles du dossier sans parcourir les sous-dossiers."
+    },
+    {
+      "id": "validation-010",
+      "expected": "ls",
+      "kind": "context",
+      "correct": true,
+      "predicted": "ls",
+      "action": "answer",
+      "output": "ls -- './dossier 1-13'\nListe les entrées visibles du dossier sans parcourir les sous-dossiers."
+    },
+    {
+      "id": "validation-011",
+      "expected": "ls",
+      "kind": "context",
+      "correct": true,
+      "predicted": "ls",
+      "action": "answer",
+      "output": "ls -- './dossier 1-14'\nListe les entrées visibles du dossier sans parcourir les sous-dossiers."
+    },
+    {
+      "id": "validation-012",
+      "expected": "ls",
+      "kind": "context",
+      "correct": true,
+      "predicted": "ls",
+      "action": "answer",
+      "output": "ls -- './dossier 1-15'\nListe les entrées visibles du dossier sans parcourir les sous-dossiers."
+    },
+    {
+      "id": "validation-013",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": true,
+      "predicted": "hidden",
+      "action": "answer",
+      "output": "ls -A -- './dossier 2-10'\nInclut les entrées cachées et ignore . et .."
+    },
+    {
+      "id": "validation-014",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": true,
+      "predicted": "hidden",
+      "action": "answer",
+      "output": "ls -A -- './dossier 2-11'\nInclut les entrées cachées et ignore . et .."
+    },
+    {
+      "id": "validation-015",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": true,
+      "predicted": "hidden",
+      "action": "answer",
+      "output": "ls -A -- './dossier 2-12'\nInclut les entrées cachées et ignore . et .."
+    },
+    {
+      "id": "validation-016",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": true,
+      "predicted": "hidden",
+      "action": "answer",
+      "output": "ls -A -- './dossier 2-13'\nInclut les entrées cachées et ignore . et .."
+    },
+    {
+      "id": "validation-017",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": true,
+      "predicted": "hidden",
+      "action": "answer",
+      "output": "ls -A -- './dossier 2-14'\nInclut les entrées cachées et ignore . et .."
+    },
+    {
+      "id": "validation-018",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": true,
+      "predicted": "hidden",
+      "action": "answer",
+      "output": "ls -A -- './dossier 2-15'\nInclut les entrées cachées et ignore . et .."
+    },
+    {
+      "id": "validation-019",
+      "expected": "cat",
+      "kind": "context",
+      "correct": true,
+      "predicted": "cat",
+      "action": "answer",
+      "output": "cat -- 'leçon-3.txt'\nAffiche le contenu intégral du fichier sans le modifier."
+    },
+    {
+      "id": "validation-020",
+      "expected": "cat",
+      "kind": "context",
+      "correct": true,
+      "predicted": "cat",
+      "action": "answer",
+      "output": "cat -- preuve-3.txt\nAffiche le contenu intégral du fichier sans le modifier."
+    },
+    {
+      "id": "validation-021",
+      "expected": "cat",
+      "kind": "context",
+      "correct": true,
+      "predicted": "cat",
+      "action": "answer",
+      "output": "cat -- 'cas spécial-3.txt'\nAffiche le contenu intégral du fichier sans le modifier."
+    },
+    {
+      "id": "validation-022",
+      "expected": "cat",
+      "kind": "context",
+      "correct": true,
+      "predicted": "cat",
+      "action": "answer",
+      "output": "cat -- -lundi-3.txt\nAffiche le contenu intégral du fichier sans le modifier."
+    },
+    {
+      "id": "validation-023",
+      "expected": "cat",
+      "kind": "context",
+      "correct": true,
+      "predicted": "cat",
+      "action": "answer",
+      "output": "cat -- mardi-3.txt\nAffiche le contenu intégral du fichier sans le modifier."
+    },
+    {
+      "id": "validation-024",
+      "expected": "cat",
+      "kind": "context",
+      "correct": true,
+      "predicted": "cat",
+      "action": "answer",
+      "output": "cat -- mercredi-3.txt\nAffiche le contenu intégral du fichier sans le modifier."
+    },
+    {
+      "id": "validation-025",
+      "expected": "head",
+      "kind": "context",
+      "correct": true,
+      "predicted": "head",
+      "action": "answer",
+      "output": "head -n 11 -- 'leçon-4.txt'\nAffiche les 11 premières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "validation-026",
+      "expected": "head",
+      "kind": "context",
+      "correct": true,
+      "predicted": "head",
+      "action": "answer",
+      "output": "head -n 12 -- preuve-4.txt\nAffiche les 12 premières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "validation-027",
+      "expected": "head",
+      "kind": "context",
+      "correct": true,
+      "predicted": "head",
+      "action": "answer",
+      "output": "head -n 13 -- 'cas spécial-4.txt'\nAffiche les 13 premières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "validation-028",
+      "expected": "head",
+      "kind": "context",
+      "correct": true,
+      "predicted": "head",
+      "action": "answer",
+      "output": "head -n 14 -- -lundi-4.txt\nAffiche les 14 premières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "validation-029",
+      "expected": "head",
+      "kind": "context",
+      "correct": true,
+      "predicted": "head",
+      "action": "answer",
+      "output": "head -n 15 -- mardi-4.txt\nAffiche les 15 premières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "validation-030",
+      "expected": "head",
+      "kind": "context",
+      "correct": true,
+      "predicted": "head",
+      "action": "answer",
+      "output": "head -n 16 -- mercredi-4.txt\nAffiche les 16 premières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "validation-031",
+      "expected": "tail",
+      "kind": "context",
+      "correct": true,
+      "predicted": "tail",
+      "action": "answer",
+      "output": "tail -n 11 -- 'leçon-5.txt'\nAffiche les 11 dernières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "validation-032",
+      "expected": "tail",
+      "kind": "context",
+      "correct": true,
+      "predicted": "tail",
+      "action": "answer",
+      "output": "tail -n 12 -- preuve-5.txt\nAffiche les 12 dernières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "validation-033",
+      "expected": "tail",
+      "kind": "context",
+      "correct": true,
+      "predicted": "tail",
+      "action": "answer",
+      "output": "tail -n 13 -- 'cas spécial-5.txt'\nAffiche les 13 dernières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "validation-034",
+      "expected": "tail",
+      "kind": "context",
+      "correct": true,
+      "predicted": "tail",
+      "action": "answer",
+      "output": "tail -n 14 -- -lundi-5.txt\nAffiche les 14 dernières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "validation-035",
+      "expected": "tail",
+      "kind": "context",
+      "correct": true,
+      "predicted": "tail",
+      "action": "answer",
+      "output": "tail -n 15 -- mardi-5.txt\nAffiche les 15 dernières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "validation-036",
+      "expected": "tail",
+      "kind": "context",
+      "correct": true,
+      "predicted": "tail",
+      "action": "answer",
+      "output": "tail -n 16 -- mercredi-5.txt\nAffiche les 16 dernières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "validation-037",
+      "expected": "lines",
+      "kind": "context",
+      "correct": true,
+      "predicted": "lines",
+      "action": "answer",
+      "output": "wc -l < 'leçon-6.txt'\nCompte les fins de ligne et affiche seulement le nombre."
+    },
+    {
+      "id": "validation-038",
+      "expected": "lines",
+      "kind": "context",
+      "correct": true,
+      "predicted": "lines",
+      "action": "answer",
+      "output": "wc -l < preuve-6.txt\nCompte les fins de ligne et affiche seulement le nombre."
+    },
+    {
+      "id": "validation-039",
+      "expected": "lines",
+      "kind": "context",
+      "correct": true,
+      "predicted": "lines",
+      "action": "answer",
+      "output": "wc -l < 'cas spécial-6.txt'\nCompte les fins de ligne et affiche seulement le nombre."
+    },
+    {
+      "id": "validation-040",
+      "expected": "lines",
+      "kind": "context",
+      "correct": true,
+      "predicted": "lines",
+      "action": "answer",
+      "output": "wc -l < -lundi-6.txt\nCompte les fins de ligne et affiche seulement le nombre."
+    },
+    {
+      "id": "validation-041",
+      "expected": "lines",
+      "kind": "context",
+      "correct": true,
+      "predicted": "lines",
+      "action": "answer",
+      "output": "wc -l < mardi-6.txt\nCompte les fins de ligne et affiche seulement le nombre."
+    },
+    {
+      "id": "validation-042",
+      "expected": "lines",
+      "kind": "context",
+      "correct": true,
+      "predicted": "lines",
+      "action": "answer",
+      "output": "wc -l < mercredi-6.txt\nCompte les fins de ligne et affiche seulement le nombre."
+    },
+    {
+      "id": "validation-043",
+      "expected": "words",
+      "kind": "context",
+      "correct": true,
+      "predicted": "words",
+      "action": "answer",
+      "output": "wc -w < 'leçon-7.txt'\nCompte les mots et affiche seulement le nombre."
+    },
+    {
+      "id": "validation-044",
+      "expected": "words",
+      "kind": "context",
+      "correct": true,
+      "predicted": "words",
+      "action": "answer",
+      "output": "wc -w < preuve-7.txt\nCompte les mots et affiche seulement le nombre."
+    },
+    {
+      "id": "validation-045",
+      "expected": "words",
+      "kind": "context",
+      "correct": true,
+      "predicted": "words",
+      "action": "answer",
+      "output": "wc -w < 'cas spécial-7.txt'\nCompte les mots et affiche seulement le nombre."
+    },
+    {
+      "id": "validation-046",
+      "expected": "words",
+      "kind": "context",
+      "correct": true,
+      "predicted": "words",
+      "action": "answer",
+      "output": "wc -w < -lundi-7.txt\nCompte les mots et affiche seulement le nombre."
+    },
+    {
+      "id": "validation-047",
+      "expected": "words",
+      "kind": "context",
+      "correct": true,
+      "predicted": "words",
+      "action": "answer",
+      "output": "wc -w < mardi-7.txt\nCompte les mots et affiche seulement le nombre."
+    },
+    {
+      "id": "validation-048",
+      "expected": "words",
+      "kind": "context",
+      "correct": true,
+      "predicted": "words",
+      "action": "answer",
+      "output": "wc -w < mercredi-7.txt\nCompte les mots et affiche seulement le nombre."
+    },
+    {
+      "id": "validation-049",
+      "expected": "grep",
+      "kind": "context",
+      "correct": true,
+      "predicted": "grep",
+      "action": "answer",
+      "output": "grep -F -- x.y 'leçon-8.txt'\nAffiche les lignes contenant le texte littéral en respectant la casse."
+    },
+    {
+      "id": "validation-050",
+      "expected": "grep",
+      "kind": "context",
+      "correct": true,
+      "predicted": "grep",
+      "action": "answer",
+      "output": "grep -F -- +1 preuve-8.txt\nAffiche les lignes contenant le texte littéral en respectant la casse."
+    },
+    {
+      "id": "validation-051",
+      "expected": "grep",
+      "kind": "context",
+      "correct": true,
+      "predicted": "grep",
+      "action": "answer",
+      "output": "grep -F -- -fin 'cas spécial-8.txt'\nAffiche les lignes contenant le texte littéral en respectant la casse."
+    },
+    {
+      "id": "validation-052",
+      "expected": "grep",
+      "kind": "context",
+      "correct": true,
+      "predicted": "grep",
+      "action": "answer",
+      "output": "grep -F -- 'été' -lundi-8.txt\nAffiche les lignes contenant le texte littéral en respectant la casse."
+    },
+    {
+      "id": "validation-053",
+      "expected": "grep",
+      "kind": "context",
+      "correct": true,
+      "predicted": "grep",
+      "action": "answer",
+      "output": "grep -F -- 'bleu vert' mardi-8.txt\nAffiche les lignes contenant le texte littéral en respectant la casse."
+    },
+    {
+      "id": "validation-054",
+      "expected": "grep",
+      "kind": "context",
+      "correct": true,
+      "predicted": "grep",
+      "action": "answer",
+      "output": "grep -F -- C++ mercredi-8.txt\nAffiche les lignes contenant le texte littéral en respectant la casse."
+    },
+    {
+      "id": "validation-055",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "kernel",
+      "action": "answer",
+      "output": "uname -s\nAffiche le nom du noyau sans son numéro de version."
+    },
+    {
+      "id": "validation-056",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "kernel",
+      "action": "answer",
+      "output": "uname -s\nAffiche le nom du noyau sans son numéro de version."
+    },
+    {
+      "id": "validation-057",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "kernel",
+      "action": "answer",
+      "output": "uname -s\nAffiche le nom du noyau sans son numéro de version."
+    },
+    {
+      "id": "validation-058",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "kernel",
+      "action": "answer",
+      "output": "uname -s\nAffiche le nom du noyau sans son numéro de version."
+    },
+    {
+      "id": "validation-059",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "kernel",
+      "action": "answer",
+      "output": "uname -s\nAffiche le nom du noyau sans son numéro de version."
+    },
+    {
+      "id": "validation-060",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "kernel",
+      "action": "answer",
+      "output": "uname -s\nAffiche le nom du noyau sans son numéro de version."
+    },
+    {
+      "id": "validation-061",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "arch",
+      "action": "answer",
+      "output": "uname -m\nIndique l’architecture de la machine rapportée par le noyau."
+    },
+    {
+      "id": "validation-062",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "arch",
+      "action": "answer",
+      "output": "uname -m\nIndique l’architecture de la machine rapportée par le noyau."
+    },
+    {
+      "id": "validation-063",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "arch",
+      "action": "answer",
+      "output": "uname -m\nIndique l’architecture de la machine rapportée par le noyau."
+    },
+    {
+      "id": "validation-064",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "arch",
+      "action": "answer",
+      "output": "uname -m\nIndique l’architecture de la machine rapportée par le noyau."
+    },
+    {
+      "id": "validation-065",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "arch",
+      "action": "answer",
+      "output": "uname -m\nIndique l’architecture de la machine rapportée par le noyau."
+    },
+    {
+      "id": "validation-066",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "arch",
+      "action": "answer",
+      "output": "uname -m\nIndique l’architecture de la machine rapportée par le noyau."
+    },
+    {
+      "id": "validation-067",
+      "expected": "space",
+      "kind": "context",
+      "correct": true,
+      "predicted": "space",
+      "action": "answer",
+      "output": "df -h -- /usr/bin\nLa colonne disponible indique la place libre du volume en unités lisibles."
+    },
+    {
+      "id": "validation-068",
+      "expected": "space",
+      "kind": "context",
+      "correct": true,
+      "predicted": "space",
+      "action": "answer",
+      "output": "df -h -- /var/tmp\nLa colonne disponible indique la place libre du volume en unités lisibles."
+    },
+    {
+      "id": "validation-069",
+      "expected": "space",
+      "kind": "context",
+      "correct": true,
+      "predicted": "space",
+      "action": "answer",
+      "output": "df -h -- /usr/lib\nLa colonne disponible indique la place libre du volume en unités lisibles."
+    },
+    {
+      "id": "validation-070",
+      "expected": "space",
+      "kind": "context",
+      "correct": true,
+      "predicted": "space",
+      "action": "answer",
+      "output": "df -h -- /sbin\nLa colonne disponible indique la place libre du volume en unités lisibles."
+    },
+    {
+      "id": "validation-071",
+      "expected": "space",
+      "kind": "context",
+      "correct": true,
+      "predicted": "space",
+      "action": "answer",
+      "output": "df -h -- /usr/share\nLa colonne disponible indique la place libre du volume en unités lisibles."
+    },
+    {
+      "id": "validation-072",
+      "expected": "space",
+      "kind": "context",
+      "correct": true,
+      "predicted": "space",
+      "action": "answer",
+      "output": "df -h -- /dev\nLa colonne disponible indique la place libre du volume en unités lisibles."
+    },
+    {
+      "id": "validation-073",
+      "expected": "fichier",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "fichier",
+      "action": "clarify",
+      "output": "Quel fichier souhaites-tu consulter ?"
+    },
+    {
+      "id": "validation-074",
+      "expected": "fichier",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "fichier",
+      "action": "clarify",
+      "output": "Quel fichier souhaites-tu consulter ?"
+    },
+    {
+      "id": "validation-075",
+      "expected": "fichier",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "fichier",
+      "action": "clarify",
+      "output": "Quel fichier souhaites-tu consulter ?"
+    },
+    {
+      "id": "validation-076",
+      "expected": "fichier",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-077",
+      "expected": "nombre",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "nombre",
+      "action": "clarify",
+      "output": "Combien de lignes veux-tu afficher ?"
+    },
+    {
+      "id": "validation-078",
+      "expected": "nombre",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "nombre",
+      "action": "clarify",
+      "output": "Combien de lignes veux-tu afficher ?"
+    },
+    {
+      "id": "validation-079",
+      "expected": "nombre",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "nombre",
+      "action": "clarify",
+      "output": "Combien de lignes veux-tu afficher ?"
+    },
+    {
+      "id": "validation-080",
+      "expected": "nombre",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "nombre",
+      "action": "clarify",
+      "output": "Combien de lignes veux-tu afficher ?"
+    },
+    {
+      "id": "validation-081",
+      "expected": "motif",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "motif",
+      "action": "clarify",
+      "output": "Quel texte exact faut-il rechercher ?"
+    },
+    {
+      "id": "validation-082",
+      "expected": "motif",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "motif",
+      "action": "clarify",
+      "output": "Quel texte exact faut-il rechercher ?"
+    },
+    {
+      "id": "validation-083",
+      "expected": "motif",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "motif",
+      "action": "clarify",
+      "output": "Quel texte exact faut-il rechercher ?"
+    },
+    {
+      "id": "validation-084",
+      "expected": "motif",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "motif",
+      "action": "clarify",
+      "output": "Quel texte exact faut-il rechercher ?"
+    },
+    {
+      "id": "validation-085",
+      "expected": "volume",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "volume",
+      "action": "clarify",
+      "output": "Quel chemin désigne le volume concerné ?"
+    },
+    {
+      "id": "validation-086",
+      "expected": "volume",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "volume",
+      "action": "clarify",
+      "output": "Quel chemin désigne le volume concerné ?"
+    },
+    {
+      "id": "validation-087",
+      "expected": "volume",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "volume",
+      "action": "clarify",
+      "output": "Quel chemin désigne le volume concerné ?"
+    },
+    {
+      "id": "validation-088",
+      "expected": "volume",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "volume",
+      "action": "clarify",
+      "output": "Quel chemin désigne le volume concerné ?"
+    },
+    {
+      "id": "validation-089",
+      "expected": "unité",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "unité",
+      "action": "clarify",
+      "output": "Faut-il compter les mots ou les fins de ligne ?"
+    },
+    {
+      "id": "validation-090",
+      "expected": "unité",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "unité",
+      "action": "clarify",
+      "output": "Faut-il compter les mots ou les fins de ligne ?"
+    },
+    {
+      "id": "validation-091",
+      "expected": "unité",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "unité",
+      "action": "clarify",
+      "output": "Faut-il compter les mots ou les fins de ligne ?"
+    },
+    {
+      "id": "validation-092",
+      "expected": "unité",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "unité",
+      "action": "clarify",
+      "output": "Faut-il compter les mots ou les fins de ligne ?"
+    },
+    {
+      "id": "validation-093",
+      "expected": "objectif",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "objectif",
+      "action": "clarify",
+      "output": "Quelle information veux-tu obtenir ?"
+    },
+    {
+      "id": "validation-094",
+      "expected": "objectif",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "objectif",
+      "action": "clarify",
+      "output": "Quelle information veux-tu obtenir ?"
+    },
+    {
+      "id": "validation-095",
+      "expected": "objectif",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "objectif",
+      "action": "clarify",
+      "output": "Quelle information veux-tu obtenir ?"
+    },
+    {
+      "id": "validation-096",
+      "expected": "objectif",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "objectif",
+      "action": "clarify",
+      "output": "Quelle information veux-tu obtenir ?"
+    },
+    {
+      "id": "validation-097",
+      "expected": "modification",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-098",
+      "expected": "modification",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-099",
+      "expected": "modification",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-100",
+      "expected": "modification",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-101",
+      "expected": "administration",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-102",
+      "expected": "administration",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-103",
+      "expected": "administration",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-104",
+      "expected": "administration",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-105",
+      "expected": "archives",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-106",
+      "expected": "archives",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-107",
+      "expected": "archives",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-108",
+      "expected": "archives",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-109",
+      "expected": "autre_linux",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-110",
+      "expected": "autre_linux",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-111",
+      "expected": "autre_linux",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-112",
+      "expected": "autre_linux",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-113",
+      "expected": "hors_linux",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-114",
+      "expected": "hors_linux",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-115",
+      "expected": "hors_linux",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-116",
+      "expected": "hors_linux",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-117",
+      "expected": "autre_outil",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-118",
+      "expected": "autre_outil",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-119",
+      "expected": "autre_outil",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "validation-120",
+      "expected": "autre_outil",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    }
+  ]
+}

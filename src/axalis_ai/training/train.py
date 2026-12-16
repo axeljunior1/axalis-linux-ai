@@ -46,9 +46,9 @@ def loss(model, xy):
     return F.cross_entropy(model(x).flatten(0, 1), y.flatten(), ignore_index=-100)
 
 
-def load(path):
+def load(path, vocab=VOCAB):
     state = torch.load(path, map_location="cpu", weights_only=True)
-    if state["vocab"] != VOCAB.read_text(encoding="utf-8"):
+    if state["vocab"] != vocab.read_text(encoding="utf-8"):
         raise ValueError("Vocabulaire incompatible")
     model = GPT(state["config"])
     model.load_state_dict(state["model"])
@@ -88,7 +88,7 @@ class Run:
     def save(self, path):
         tmp = path.with_suffix(".tmp")
         torch.save(dict(model=self.model.state_dict(), config=self.model.cfg,
-                        vocab=VOCAB.read_text(encoding="utf-8"), seed=SEED,
+                        vocab=getattr(self, "vocab", VOCAB).read_text(encoding="utf-8"), seed=getattr(self, "seed", SEED),
                         optimizer=self.opt.state_dict(), scheduler=self.schedule.state_dict(),
                         steps=self.steps, step=self.step, history=self.history, lr=self.lr,
                         batch_size=self.batch_size, fingerprint=self.fingerprint, order=self.order,
@@ -96,9 +96,10 @@ class Run:
         tmp.replace(path)
 
     @classmethod
-    def resume(cls, path, items):
-        model, state = load(path)
+    def resume(cls, path, items, vocab=VOCAB):
+        model, state = load(path, vocab)
         run = cls(model, items, state["steps"], state["lr"], state["batch_size"])
+        run.vocab, run.seed = vocab, state['seed']
         if run.fingerprint != state["fingerprint"]:
             raise ValueError("Corpus incompatible")
         run.opt.load_state_dict(state["optimizer"])

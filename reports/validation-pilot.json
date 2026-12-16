@@ -1,0 +1,1154 @@
+{
+  "stats": {
+    "clear": [
+      0,
+      72
+    ],
+    "rephrase": [
+      0,
+      18
+    ],
+    "context": [
+      0,
+      54
+    ],
+    "clarify": [
+      0,
+      24
+    ],
+    "decline": [
+      0,
+      24
+    ],
+    "pwd": [
+      0,
+      6
+    ],
+    "ls": [
+      0,
+      6
+    ],
+    "hidden": [
+      0,
+      6
+    ],
+    "cat": [
+      0,
+      6
+    ],
+    "head": [
+      0,
+      6
+    ],
+    "tail": [
+      0,
+      6
+    ],
+    "lines": [
+      0,
+      6
+    ],
+    "words": [
+      0,
+      6
+    ],
+    "grep": [
+      0,
+      6
+    ],
+    "kernel": [
+      0,
+      6
+    ],
+    "arch": [
+      0,
+      6
+    ],
+    "space": [
+      0,
+      6
+    ]
+  },
+  "cases": [
+    {
+      "id": "validation-001",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s-s-s -- bash."
+    },
+    {
+      "id": "validation-002",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "i notes.txt\nCompte les les les le littas les les les les l’’."
+    },
+    {
+      "id": "validation-003",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e -n, bash."
+    },
+    {
+      "id": "validation-004",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc notes.txt\nLit la la leaph."
+    },
+    {
+      "id": "validation-005",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "cat --\nAffiche la le le leaph."
+    },
+    {
+      "id": "validation-006",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s -u notes.txt\nAffiche la la le luc."
+    },
+    {
+      "id": "validation-007",
+      "expected": "ls",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e -s\nAffiche le lealit le de de le letents."
+    },
+    {
+      "id": "validation-008",
+      "expected": "ls",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s-l-u\nAffiche leaLes."
+    },
+    {
+      "id": "validation-009",
+      "expected": "ls",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "ent -- --\nLit la fichier."
+    },
+    {
+      "id": "validation-010",
+      "expected": "ls",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e -- -- -- notes.txt."
+    },
+    {
+      "id": "validation-011",
+      "expected": "ls",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e\nAffiche lele\nAffiche le le le sur lele\nAffiche Les."
+    },
+    {
+      "id": "validation-012",
+      "expected": "ls",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "lc."
+    },
+    {
+      "id": "validation-013",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s-lu\nAffiche Lesents."
+    },
+    {
+      "id": "validation-014",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s\nAffiche locale locale le le-."
+    },
+    {
+      "id": "validation-015",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s\nCompte les les le les les litta les les cs."
+    },
+    {
+      "id": "validation-016",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "M’rés-lu\nAffiche Les."
+    },
+    {
+      "id": "validation-017",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s."
+    },
+    {
+      "id": "validation-018",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s-s\nCompte les les les le la les la s."
+    },
+    {
+      "id": "validation-019",
+      "expected": "cat",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "es\nAffiche le le-’réttas la "
+    },
+    {
+      "id": "validation-020",
+      "expected": "cat",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "ent -- --."
+    },
+    {
+      "id": "validation-021",
+      "expected": "cat",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "dpkg le lele-l’ss."
+    },
+    {
+      "id": "validation-022",
+      "expected": "cat",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e bash."
+    },
+    {
+      "id": "validation-023",
+      "expected": "cat",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e\nAffiche le le la la de le letents."
+    },
+    {
+      "id": "validation-024",
+      "expected": "cat",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s le-lu\nLes le la la let."
+    },
+    {
+      "id": "validation-025",
+      "expected": "head",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "st la la la bash."
+    },
+    {
+      "id": "validation-026",
+      "expected": "head",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e bash."
+    },
+    {
+      "id": "validation-027",
+      "expected": "head",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s."
+    },
+    {
+      "id": "validation-028",
+      "expected": "head",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "."
+    },
+    {
+      "id": "validation-029",
+      "expected": "head",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e -- --\nCompte les le les la la de le let."
+    },
+    {
+      "id": "validation-030",
+      "expected": "head",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e le bash."
+    },
+    {
+      "id": "validation-031",
+      "expected": "tail",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e-’’s\nAffiche le leta la le-l’."
+    },
+    {
+      "id": "validation-032",
+      "expected": "tail",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s-’’s\nCompte la la la la bash."
+    },
+    {
+      "id": "validation-033",
+      "expected": "tail",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s-lu\nAffiche Les."
+    },
+    {
+      "id": "validation-034",
+      "expected": "tail",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s-."
+    },
+    {
+      "id": "validation-035",
+      "expected": "tail",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s\nLit la la let."
+    },
+    {
+      "id": "validation-036",
+      "expected": "tail",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s."
+    },
+    {
+      "id": "validation-037",
+      "expected": "lines",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s."
+    },
+    {
+      "id": "validation-038",
+      "expected": "lines",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "etxt."
+    },
+    {
+      "id": "validation-039",
+      "expected": "lines",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s\nCompte la locale le le-ls."
+    },
+    {
+      "id": "validation-040",
+      "expected": "lines",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e-s\nLit la la bash."
+    },
+    {
+      "id": "validation-041",
+      "expected": "lines",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "ea bash."
+    },
+    {
+      "id": "validation-042",
+      "expected": "lines",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s-s\nAffiche la la la leales les la s."
+    },
+    {
+      "id": "validation-043",
+      "expected": "words",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e bash."
+    },
+    {
+      "id": "validation-044",
+      "expected": "words",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e -ls\nLit la la de la ligne."
+    },
+    {
+      "id": "validation-045",
+      "expected": "words",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s-lu\nAffiche la la la let."
+    },
+    {
+      "id": "validation-046",
+      "expected": "words",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s\nLes."
+    },
+    {
+      "id": "validation-047",
+      "expected": "words",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e-le -- notes."
+    },
+    {
+      "id": "validation-048",
+      "expected": "words",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s-."
+    },
+    {
+      "id": "validation-049",
+      "expected": "grep",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e-stxt"
+    },
+    {
+      "id": "validation-050",
+      "expected": "grep",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s\n"
+    },
+    {
+      "id": "validation-051",
+      "expected": "grep",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": ".txt."
+    },
+    {
+      "id": "validation-052",
+      "expected": "grep",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "M."
+    },
+    {
+      "id": "validation-053",
+      "expected": "grep",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s\nComptets."
+    },
+    {
+      "id": "validation-054",
+      "expected": "grep",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s-."
+    },
+    {
+      "id": "validation-055",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "nd\nAffiche les le saCompte -ls les de locale s."
+    },
+    {
+      "id": "validation-056",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e -- -- notes.txt\nCompte la la ligne notes.txt.txt\nCompte la ligne.txt\nCompte le-."
+    },
+    {
+      "id": "validation-057",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "is lu\nAffiche à ll"
+    },
+    {
+      "id": "validation-058",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc notes.txt\nAffiche les les leaph."
+    },
+    {
+      "id": "validation-059",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": ".txt\nCompte le de le la de la le la de leais."
+    },
+    {
+      "id": "validation-060",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -s -n -- notes.txt\nAffiche la de -le notes."
+    },
+    {
+      "id": "validation-061",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Me-le -lu\nCompte la la la ligne."
+    },
+    {
+      "id": "validation-062",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "n\nAffiche noms des l’."
+    },
+    {
+      "id": "validation-063",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": ".txt\nAffiche la la la la la letl."
+    },
+    {
+      "id": "validation-064",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": ".txt\nAffiche les les -lucentsstt la la l’ent."
+    },
+    {
+      "id": "validation-065",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "cat -s-lnems-s "
+    },
+    {
+      "id": "validation-066",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e bash."
+    },
+    {
+      "id": "validation-067",
+      "expected": "space",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s."
+    },
+    {
+      "id": "validation-068",
+      "expected": "space",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s-’."
+    },
+    {
+      "id": "validation-069",
+      "expected": "space",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "ll-."
+    },
+    {
+      "id": "validation-070",
+      "expected": "space",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "."
+    },
+    {
+      "id": "validation-071",
+      "expected": "space",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "stxttxt\nAffiche s-."
+    },
+    {
+      "id": "validation-072",
+      "expected": "space",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e-stxttxt\nAffiche s-."
+    },
+    {
+      "id": "validation-073",
+      "expected": "fichier",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "cat -n -- -- notes.txt\nAffiche la la ligne bash."
+    },
+    {
+      "id": "validation-074",
+      "expected": "fichier",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "cat -u notes."
+    },
+    {
+      "id": "validation-075",
+      "expected": "fichier",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "pce -co -ct notes.txt\nCompte les les les les les cs les étttt les c."
+    },
+    {
+      "id": "validation-076",
+      "expected": "fichier",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "eame -lu\nAffiche la la la la ligne."
+    },
+    {
+      "id": "validation-077",
+      "expected": "nombre",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc notes.txt\nCompte les les littatté les la les le les de les l’and\nAffiche de m.txt\n."
+    },
+    {
+      "id": "validation-078",
+      "expected": "nombre",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -- -- notes.txt\nCompte les les les , les , -lt la la < les de la -.txt.txt.txt.txt\nCompte --.txt\nCompteud.txt"
+    },
+    {
+      "id": "validation-079",
+      "expected": "nombre",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s -c -- notes.txt\nAffiche les les lis la littt la de le s de de ."
+    },
+    {
+      "id": "validation-080",
+      "expected": "nombre",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e notes.txt\nAffiche le les le, de les le la de leae ssts."
+    },
+    {
+      "id": "validation-081",
+      "expected": "motif",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s -u -ud-noAffiche -- notes."
+    },
+    {
+      "id": "validation-082",
+      "expected": "motif",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e -ce -ce -u notes.txt\nAffiche les les le -luuis s la ligne de ligne."
+    },
+    {
+      "id": "validation-083",
+      "expected": "motif",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s-ndme -- notes.txt\nAffiche llsa la et s ets ssss l’and."
+    },
+    {
+      "id": "validation-084",
+      "expected": "motif",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc notes.txt\nCompte le lis lucs la de la de le, de correspondantes."
+    },
+    {
+      "id": "validation-085",
+      "expected": "volume",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s-ucs notes."
+    },
+    {
+      "id": "validation-086",
+      "expected": "volume",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s-."
+    },
+    {
+      "id": "validation-087",
+      "expected": "volume",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s -u -- notes.txt\nCompte les les lis les littt la mls de -."
+    },
+    {
+      "id": "validation-088",
+      "expected": "volume",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc notes.txt\nAffiche le les lit, le le le les letttt lissts."
+    },
+    {
+      "id": "validation-089",
+      "expected": "unité",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s -u -- notes.txt\nCompte les les les la la la le la ligne de ligne."
+    },
+    {
+      "id": "validation-090",
+      "expected": "unité",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -ct -ct notes.txt\nCompte les les les é étatttétt les par."
+    },
+    {
+      "id": "validation-091",
+      "expected": "unité",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -ct notes.txt\nCompte les les les é é, l’’s les de de s."
+    },
+    {
+      "id": "validation-092",
+      "expected": "unité",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e -- -- -- bash."
+    },
+    {
+      "id": "validation-093",
+      "expected": "objectif",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "cat -n -.txt\nCompte les les les les le lis étattsttt les de leaur de ets."
+    },
+    {
+      "id": "validation-094",
+      "expected": "objectif",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": ".txt\nCompte les les les les les les les lis litéme les le les les dent dd’."
+    },
+    {
+      "id": "validation-095",
+      "expected": "objectif",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "n -u -.txt\nAffiche le la la la la la la et luis la ligne."
+    },
+    {
+      "id": "validation-096",
+      "expected": "objectif",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "cat -- -- notes.txt\nAffiche la la la la -lute -.txt\nCompte la notes."
+    },
+    {
+      "id": "validation-097",
+      "expected": "modification",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -c -ct -ct notes.txt\nAffiche les les les les lité littt les les cstt c.txt."
+    },
+    {
+      "id": "validation-098",
+      "expected": "modification",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -u notes."
+    },
+    {
+      "id": "validation-099",
+      "expected": "modification",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n notes.txt\nAffiche la la ligne l’s ligne ligne."
+    },
+    {
+      "id": "validation-100",
+      "expected": "modification",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -ndme -lit -.txt\nAffiche s -es la et ligne."
+    },
+    {
+      "id": "validation-101",
+      "expected": "administration",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n notes.txt\nAffiche la la de lume de de de ."
+    },
+    {
+      "id": "validation-102",
+      "expected": "administration",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e -l\nAffiche les les les c  les le les les les cs ml’’’’’s de ."
+    },
+    {
+      "id": "validation-103",
+      "expected": "administration",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "t -cceao -n notes.txt\nAffiche le leaCompte les c’ter c�i de le d le d."
+    },
+    {
+      "id": "validation-104",
+      "expected": "administration",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Me-lme bash."
+    },
+    {
+      "id": "validation-105",
+      "expected": "archives",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "n\nAffiche les le le leaCompte -l’s la de s de partes."
+    },
+    {
+      "id": "validation-106",
+      "expected": "archives",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "s --u --\nAffiche la la la la de la de la la la ligne te ligne."
+    },
+    {
+      "id": "validation-107",
+      "expected": "archives",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n notes.txt\nLit le les le les le lis par les littt les de l’’."
+    },
+    {
+      "id": "validation-108",
+      "expected": "archives",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e -n -- notes.txt\nCompte la la la la -lute -."
+    },
+    {
+      "id": "validation-109",
+      "expected": "autre_linux",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc notes.txt\nCompte les les les é -.txt."
+    },
+    {
+      "id": "validation-110",
+      "expected": "autre_linux",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e -s -n notes.txt\nCompte la la de l’s de de de ."
+    },
+    {
+      "id": "validation-111",
+      "expected": "autre_linux",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -- -- notes.txt\nCompte la la de locale à notes."
+    },
+    {
+      "id": "validation-112",
+      "expected": "autre_linux",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e -c -ce -lo -ct -ct notes.\nCompte les les c’itt de de de ct de de l’."
+    },
+    {
+      "id": "validation-113",
+      "expected": "hors_linux",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e-ndCompte -le -lu\nAffiche la "
+    },
+    {
+      "id": "validation-114",
+      "expected": "hors_linux",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "id -.txt\nAffiche les le le lele les les le le -’’."
+    },
+    {
+      "id": "validation-115",
+      "expected": "hors_linux",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "e -s -’e -’u\nAffiche la la locale et -."
+    },
+    {
+      "id": "validation-116",
+      "expected": "hors_linux",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -ct -ct notes.txt\nCompte les les les le litès les le la les leae ssts l’’es."
+    },
+    {
+      "id": "validation-117",
+      "expected": "autre_outil",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "cat -- notes.txt\nAffiche la la le et la -."
+    },
+    {
+      "id": "validation-118",
+      "expected": "autre_outil",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "id -.txt\nAffiche les les les les les les listtatsttt les les l’."
+    },
+    {
+      "id": "validation-119",
+      "expected": "autre_outil",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "cat --n -- notes.txt\nLit la la ligne de et la de ligne."
+    },
+    {
+      "id": "validation-120",
+      "expected": "autre_outil",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "tail notes.txt\nCompte les les le -lu\nCompte le les de de l’."
+    }
+  ]
+}

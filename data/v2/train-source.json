@@ -1,0 +1,13 @@
+{
+  "id": "axalis-v2-train",
+  "origin": "Exemples originaux AXALIS rédigés avec Codex et variantes paramétrées. Aucun import tiers.",
+  "date": "2026-12-17",
+  "files": [
+    "variable.txt",
+    "fixed.txt",
+    "dialogue.txt"
+  ],
+  "license": "Aucune licence tierce incorporée. Aucune licence de réutilisation attribuée.",
+  "revision": "train-1",
+  "url": null
+}

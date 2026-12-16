@@ -1,0 +1,1154 @@
+{
+  "stats": {
+    "clear": [
+      0,
+      72
+    ],
+    "rephrase": [
+      0,
+      18
+    ],
+    "context": [
+      0,
+      54
+    ],
+    "clarify": [
+      0,
+      24
+    ],
+    "decline": [
+      0,
+      24
+    ],
+    "pwd": [
+      0,
+      6
+    ],
+    "ls": [
+      0,
+      6
+    ],
+    "hidden": [
+      0,
+      6
+    ],
+    "cat": [
+      0,
+      6
+    ],
+    "head": [
+      0,
+      6
+    ],
+    "tail": [
+      0,
+      6
+    ],
+    "lines": [
+      0,
+      6
+    ],
+    "words": [
+      0,
+      6
+    ],
+    "grep": [
+      0,
+      6
+    ],
+    "kernel": [
+      0,
+      6
+    ],
+    "arch": [
+      0,
+      6
+    ],
+    "space": [
+      0,
+      6
+    ]
+  },
+  "cases": [
+    {
+      "id": "validation-001",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -n -n -n -n -n -n -n -n -n -n -n -n -n -n -n -"
+    },
+    {
+      "id": "validation-002",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-003",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname de de de de de de de de de de de de de de de de de de de de de de de de -"
+    },
+    {
+      "id": "validation-004",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -tu -tu -tu -tu -tu -tu -n -n -n -n -n -n de de de de -n de de -n ////////"
+    },
+    {
+      "id": "validation-005",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname de de de de de de de de de de de de de de de de de de de de de de de de de -"
+    },
+    {
+      "id": "validation-006",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname de de de de de de de de de de de de de de de de de de de de de de de de de de de -"
+    },
+    {
+      "id": "validation-007",
+      "expected": "ls",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -n -n -n -n -n -n -n '\nAffiche les les les le le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-008",
+      "expected": "ls",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n -n '\nAffiche le le le le le le le le le le le le le le le le le le le"
+    },
+    {
+      "id": "validation-009",
+      "expected": "ls",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n -n -n '\nAffiche le le le le le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-010",
+      "expected": "ls",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -n -n -n -n -n -n -n -n -n -n -n -n -n -n -n /////////////"
+    },
+    {
+      "id": "validation-011",
+      "expected": "ls",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -n -n -n -n -n -n -n -n '\nAffiche le le le le le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-012",
+      "expected": "ls",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n -n -n '\nAffiche le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-013",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n '\nAffiche le le le le le le le le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-014",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n '\nAffiche le le le le le le le le le le le le le le le le le le le le le le"
+    },
+    {
+      "id": "validation-015",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n -n -n -n -n -n -n de -n -architecture de -n /////////"
+    },
+    {
+      "id": "validation-016",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -- '\nAffiche le le le le le le le le le le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-017",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n '\nAffiche le le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-018",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n '\nAffiche le le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-019",
+      "expected": "cat",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -n -n -n -n -n -n -n -n -n '\nAffiche le le le le le le le le le le le le le le le le"
+    },
+    {
+      "id": "validation-020",
+      "expected": "cat",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n -n -n '\nAffiche le le le le le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-021",
+      "expected": "cat",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -n -n -n -n -n -n -n -n -n -n -"
+    },
+    {
+      "id": "validation-022",
+      "expected": "cat",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -n -n -n -n -n -n -n -n -n '\nAffiche le le le le le le le le le le le le le le le le"
+    },
+    {
+      "id": "validation-023",
+      "expected": "cat",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n -n -n -n -n -n -"
+    },
+    {
+      "id": "validation-024",
+      "expected": "cat",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -tu -tu -tu -n -n -n -n -n -n -n de de de de de de -n -"
+    },
+    {
+      "id": "validation-025",
+      "expected": "head",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n -n -n -n -n '\nAffiche le le le le le le le le le "
+    },
+    {
+      "id": "validation-026",
+      "expected": "head",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n '\nAffiche le le le le le le le le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-027",
+      "expected": "head",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n '\nAffiche le le le le le le le le le "
+    },
+    {
+      "id": "validation-028",
+      "expected": "head",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -n -n -n -n '\nAffiche les les les les le le le le le le le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-029",
+      "expected": "head",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n '\nAffiche le le le le le le le le le le le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-030",
+      "expected": "head",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -tu -tu -tu -n -n -n de de de de de de de de de de de -"
+    },
+    {
+      "id": "validation-031",
+      "expected": "tail",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n '\nAffiche le le le le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-032",
+      "expected": "tail",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n -n -n '\nAffiche le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-033",
+      "expected": "tail",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n '\nAffiche le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-034",
+      "expected": "tail",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n '\nAffiche le le les le le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-035",
+      "expected": "tail",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n '\nAffiche le le le le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-036",
+      "expected": "tail",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -dossiers."
+    },
+    {
+      "id": "validation-037",
+      "expected": "lines",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -dossiers."
+    },
+    {
+      "id": "validation-038",
+      "expected": "lines",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n -n -n -n -dossiers."
+    },
+    {
+      "id": "validation-039",
+      "expected": "lines",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n -n '\nAffiche les les les les le le le les les le le le le le le les le le les"
+    },
+    {
+      "id": "validation-040",
+      "expected": "lines",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n '\nAffiche le le le le le le le le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-041",
+      "expected": "lines",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n -n '\nAffiche le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-042",
+      "expected": "lines",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n -n -n -n '\nAffiche le le le le le le le le le "
+    },
+    {
+      "id": "validation-043",
+      "expected": "words",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n -n -n -n -n -n -"
+    },
+    {
+      "id": "validation-044",
+      "expected": "words",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -tu -tu -tu -tu de de de de de de de de de de de de de de -"
+    },
+    {
+      "id": "validation-045",
+      "expected": "words",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -n -n -n -n -n -n -n '\nAffiche le le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-046",
+      "expected": "words",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n '\nAffiche le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-047",
+      "expected": "words",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n -n -n '\nAffiche le le le le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-048",
+      "expected": "words",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -n -n -n -n -n -n -n -n -n -n -n '\nAffiche le le le le le le le le le "
+    },
+    {
+      "id": "validation-049",
+      "expected": "grep",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -- -n -- -n '\nAffiche le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-050",
+      "expected": "grep",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n '\nAffiche les les les les les les les les les le les les les les le les le le le les les les le "
+    },
+    {
+      "id": "validation-051",
+      "expected": "grep",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -dossiers."
+    },
+    {
+      "id": "validation-052",
+      "expected": "grep",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n '\nAffiche les les le le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-053",
+      "expected": "grep",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n '\nAffiche le le le le le le le le le le le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-054",
+      "expected": "grep",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n '\nAffiche les les les les les les les les les les les les les les les les les les les les les les les les les les "
+    },
+    {
+      "id": "validation-055",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -n -n -n -n -n -n -n -n -n -n -n -n -n -n -n -n -"
+    },
+    {
+      "id": "validation-056",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de -"
+    },
+    {
+      "id": "validation-057",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -tu -tu -tu -tu -tu -tu -tu de de de de de de de de de de de -"
+    },
+    {
+      "id": "validation-058",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname de de de de de de de de de de de de de de de de de de de de de de -n -"
+    },
+    {
+      "id": "validation-059",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-060",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de -"
+    },
+    {
+      "id": "validation-061",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -tu -tu -tu -tu -tu -n -n -n -n -n de de de de de de -n de de -n /////////"
+    },
+    {
+      "id": "validation-062",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname de de de de de de de de de de de de de de de de de de de de de de de de de de de -"
+    },
+    {
+      "id": "validation-063",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname de de de de de de de de de de de de de de de de de de de de de de de de de -"
+    },
+    {
+      "id": "validation-064",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de -"
+    },
+    {
+      "id": "validation-065",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname de de de de de de de de de de de de de de de de de de de de de de de de -n -"
+    },
+    {
+      "id": "validation-066",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -tu -tu -tu -tu -tu -tu -n -n -n -n -n -n -n -n -n -n -"
+    },
+    {
+      "id": "validation-067",
+      "expected": "space",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n -n -n -n -n -n -n -"
+    },
+    {
+      "id": "validation-068",
+      "expected": "space",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n -n -- -n -dossiers."
+    },
+    {
+      "id": "validation-069",
+      "expected": "space",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n -n -n -n -dossiers."
+    },
+    {
+      "id": "validation-070",
+      "expected": "space",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -- '\nAffiche le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-071",
+      "expected": "space",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n -n -n -n -dossiers."
+    },
+    {
+      "id": "validation-072",
+      "expected": "space",
+      "kind": "context",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc -n -n -n -n -n -n -n -n '\nAffiche le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-073",
+      "expected": "fichier",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-074",
+      "expected": "fichier",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de -n -"
+    },
+    {
+      "id": "validation-075",
+      "expected": "fichier",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de -"
+    },
+    {
+      "id": "validation-076",
+      "expected": "fichier",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "wc de de de de de de de de de de de de de de de de de de de de de de de de de de de /////"
+    },
+    {
+      "id": "validation-077",
+      "expected": "nombre",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -n -n -n -n -n -n -n -n -n -n -n -n de de de de -n -"
+    },
+    {
+      "id": "validation-078",
+      "expected": "nombre",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je -tu -tu -tu de de de de de de de de de de de de de de de de de de de de de de de de -"
+    },
+    {
+      "id": "validation-079",
+      "expected": "nombre",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -tu -tu -tu -tu -n -n -n -n -n -n -n -n de de de de -n -n -"
+    },
+    {
+      "id": "validation-080",
+      "expected": "nombre",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -n -n -n -n -n -n -n -n '\nAffiche le le le le le le le le le le le le le le "
+    },
+    {
+      "id": "validation-081",
+      "expected": "motif",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-082",
+      "expected": "motif",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-083",
+      "expected": "motif",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de //"
+    },
+    {
+      "id": "validation-084",
+      "expected": "motif",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de -"
+    },
+    {
+      "id": "validation-085",
+      "expected": "volume",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname de de de de de de de de de de de de de de de de de de de de de de de de de -"
+    },
+    {
+      "id": "validation-086",
+      "expected": "volume",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -n -n -n -n -n -n -n -n -n -n -n -n -n -dossiers."
+    },
+    {
+      "id": "validation-087",
+      "expected": "volume",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de -"
+    },
+    {
+      "id": "validation-088",
+      "expected": "volume",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de -n -"
+    },
+    {
+      "id": "validation-089",
+      "expected": "unité",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-090",
+      "expected": "unité",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-091",
+      "expected": "unité",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je -tu -n -n -n -n -n -n -n -n -n de de de de de de de de de de de de de -"
+    },
+    {
+      "id": "validation-092",
+      "expected": "unité",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -tu -tu -n -n -n -n -n -n -n -n -n -n -architecture de -"
+    },
+    {
+      "id": "validation-093",
+      "expected": "objectif",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-094",
+      "expected": "objectif",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de -"
+    },
+    {
+      "id": "validation-095",
+      "expected": "objectif",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-096",
+      "expected": "objectif",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-097",
+      "expected": "modification",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-098",
+      "expected": "modification",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-099",
+      "expected": "modification",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-100",
+      "expected": "modification",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -n -n -n -n -n -n -n -n -n -n -n -n -n -n -n -n -"
+    },
+    {
+      "id": "validation-101",
+      "expected": "administration",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-102",
+      "expected": "administration",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-103",
+      "expected": "administration",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-104",
+      "expected": "administration",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname de de de de de de de de de de de de de de de de de de de de de de de de de de de de de -architecture de"
+    },
+    {
+      "id": "validation-105",
+      "expected": "archives",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname de de de de de de de de de de de de de de de de de de de de de de de de de de de -"
+    },
+    {
+      "id": "validation-106",
+      "expected": "archives",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-107",
+      "expected": "archives",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-108",
+      "expected": "archives",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de -"
+    },
+    {
+      "id": "validation-109",
+      "expected": "autre_linux",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-110",
+      "expected": "autre_linux",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de -"
+    },
+    {
+      "id": "validation-111",
+      "expected": "autre_linux",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de -"
+    },
+    {
+      "id": "validation-112",
+      "expected": "autre_linux",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-113",
+      "expected": "hors_linux",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -tu -tu -tu -tu -tu -tu -tu de de de de de de de de de de de de de -"
+    },
+    {
+      "id": "validation-114",
+      "expected": "hors_linux",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-115",
+      "expected": "hors_linux",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-116",
+      "expected": "hors_linux",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-117",
+      "expected": "autre_outil",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de -tu de -tu de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-118",
+      "expected": "autre_outil",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-119",
+      "expected": "autre_outil",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "Je de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de de "
+    },
+    {
+      "id": "validation-120",
+      "expected": "autre_outil",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "",
+      "action": "raw",
+      "output": "uname -tu -tu -tu -tu -tu -tu de de de de de de de de de de de de de de de de de de de de de -"
+    }
+  ]
+}

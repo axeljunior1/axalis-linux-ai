@@ -1,0 +1,44 @@
+{
+  "counts": {
+    "test": {
+      "rephrase": 60,
+      "context": 60,
+      "clarify": 30,
+      "decline": 30
+    },
+    "validation": {
+      "rephrase": 18,
+      "context": 54,
+      "clarify": 24,
+      "decline": 24
+    },
+    "train": {
+      "context": 360,
+      "rephrase": 120,
+      "clarify": 60,
+      "decline": 60
+    }
+  },
+  "near_pairs": [],
+  "hashes": {
+    "sft.jsonl": "acb8e068b68e09c678e2ca2a255babf15f55e4849eb59de48f88d0063ca5b8fd",
+    "pretrain.txt": "552f660718490177df6b82fae3d0aeed070e61b3dd259e75508d76e9e33d2e91"
+  },
+  "intents": {
+    "tail": 40,
+    "head": 40,
+    "cat": 40,
+    "ls": 40,
+    "hidden": 40,
+    "lines": 40,
+    "words": 40,
+    "grep": 40,
+    "space": 40,
+    "pwd": 40,
+    "kernel": 40,
+    "arch": 40,
+    "clarify": 60,
+    "decline": 60
+  },
+  "pretrain_bytes": 94167
+}

@@ -1,0 +1,8 @@
+{
+  "vocab": 1024,
+  "tokens": 38302,
+  "tokens_old": 57641,
+  "bytes": 94167,
+  "train_max_with_available_fields": 101,
+  "validation_max_with_available_fields": 55
+}
