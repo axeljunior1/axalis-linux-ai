@@ -60,3 +60,7 @@ Lancer `.venv/Scripts/python.exe src/axalis_ai/data/prepare.py` depuis la racine
 ### [TP 05 · Transformer causal](docs/TP05.md)
 
 Le micro compte 396 672 paramètres et la V1 en compte 3 354 880. Les quatre tests du Transformer passent.
+
+### [TP 06 · Préentraînement pilote sur CPU](docs/TP06.md)
+
+Pilote V1 de 50 étapes sur CPU en 7,02 s. La perte sur les exemples vus passe de 6,19 à 3,25. Reprise exacte validée sur micro.

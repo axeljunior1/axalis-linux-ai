@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## TP 06 · Préentraînement pilote sur CPU
+
+Pilote V1 de 50 étapes sur CPU en 7,02 s. La perte sur les exemples vus passe de 6,19 à 3,25. Reprise exacte validée sur micro. [Bilan](TP06.md).
+
 ## TP 05 · Transformer causal
 
 Le micro compte 396 672 paramètres et la V1 en compte 3 354 880. Les quatre tests du Transformer passent. [Bilan](TP05.md).

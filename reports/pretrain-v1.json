@@ -1,0 +1,16 @@
+{
+  "start": 0,
+  "end": 50,
+  "threads": 4,
+  "seed": 42,
+  "initial_loss": 6.191830635070801,
+  "final_loss": 3.245790481567383,
+  "seconds": 7.019581200000175,
+  "ms_step": 140.3916240000035,
+  "target_tokens": 14650,
+  "tokens_s": 2087.019094529405,
+  "peak_mib": 393.0859375,
+  "checkpoint_bytes": 40334203,
+  "lr": 0.001,
+  "batch": 5
+}
