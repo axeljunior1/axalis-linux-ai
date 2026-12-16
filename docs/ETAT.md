@@ -1,7 +1,7 @@
-# Reprise rapide · TP 04
+# Reprise rapide · TP 05
 
-507 tokens dans le vocabulaire après 246 fusions. Les 31 dialogues passent le test de décodage exact.
+Le micro compte 396 672 paramètres et la V1 en compte 3 354 880. Les quatre tests du Transformer passent.
 
-**Suite.** Construire le Transformer avec 507 entrées réelles.
+**Suite.** Mesurer le micro avant tout essai V1.
 
-Windows, Python 3.12, CPU. Depuis la racine, utiliser `.venv/Scripts/python.exe`. [Bilan](TP04.md) · [Journal](JOURNAL.md)
+Windows, Python 3.12, CPU. Depuis la racine, utiliser `.venv/Scripts/python.exe`. [Bilan](TP05.md) · [Journal](JOURNAL.md)

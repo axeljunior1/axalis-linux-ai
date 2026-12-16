@@ -56,3 +56,7 @@ Lancer `.venv/Scripts/python.exe src/axalis_ai/data/prepare.py` depuis la racine
 ### [TP 04 · Tokenizer BPE par octets](docs/TP04.md)
 
 507 tokens dans le vocabulaire après 246 fusions. Les 31 dialogues passent le test de décodage exact.
+
+### [TP 05 · Transformer causal](docs/TP05.md)
+
+Le micro compte 396 672 paramètres et la V1 en compte 3 354 880. Les quatre tests du Transformer passent.
