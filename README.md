@@ -44,3 +44,7 @@ py -3.12 -m venv .venv
 ```
 
 Le résultat attendu est `OK` pour deux tests. Pour relancer les tests, seule la dernière ligne est nécessaire. Le [compte rendu du TP 01](docs/TP01.md) détaille les mesures et les limites.
+
+## Catalogue Linux
+
+Le [bilan du TP 02](docs/TP02.md) décrit les statuts, la provenance et les tests Debian. Consulter le [catalogue](data/catalog.jsonl) et les [exemples français/Bash](data/fixtures/linux.jsonl).

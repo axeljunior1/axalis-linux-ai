@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-16 · TP 02
+
+Privilégier des exemples originaux de consultation et un script fixe pour éviter toute exécution de données arbitraires. Les 31 cas passent sous Debian. Voir le [bilan](TP02.md).
+
 ## 2026-12-16 · TP 01 validé
 
 Python 3.12 dans un environnement dédié pour éviter de modifier Python 3.8. Installation CPU reproductible et deux tests réussis dans deux environnements. Voir le [bilan](TP01.md).
