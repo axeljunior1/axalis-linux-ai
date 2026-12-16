@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-16 · GitHub
+
+Historique public avec adresse GitHub de confidentialité. Publier uniquement main, conserver les branches de travail antérieures en local.
+
 ## 2026-12-16 · TP 02
 
 Privilégier des exemples originaux de consultation et un script fixe pour éviter toute exécution de données arbitraires. Les 31 cas passent sous Debian. Voir le [bilan](TP02.md).
