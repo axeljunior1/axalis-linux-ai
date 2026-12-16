@@ -1,0 +1,60 @@
+{
+  "before": {
+    "validation_loss": 4.401430606842041,
+    "samples": [
+      {
+        "split": "train",
+        "question": "Dans quel dossier suis-je ?",
+        "raw": " le le le le le le le le le le le le le le le le le le le le le le le notes.",
+        "reference": "pwd\nAffiche le chemin du répertoire courant."
+      },
+      {
+        "split": "train",
+        "question": "Liste aussi les fichiers cachés, sans . ni ..",
+        "raw": " le le le le le le le le le le le le le le le le le le notes.\n-.txt\nnotes.\ntxt\nnotes.\nle le -.\n\n",
+        "reference": "ls -A\nInclut les noms commençant par un point."
+      },
+      {
+        "split": "validation",
+        "question": "Comment s’appelle le noyau ?",
+        "raw": " le le le le le le le le le le le le le le le le le le le le le notes.",
+        "reference": "uname -s\nAffiche le nom du noyau en cours."
+      },
+      {
+        "split": "validation",
+        "question": "Quelle architecture machine le noyau signale-t-il ?",
+        "raw": ".",
+        "reference": "uname -m\nAffiche l’architecture matérielle rapportée par le noyau."
+      }
+    ]
+  },
+  "after": {
+    "validation_loss": 4.835140228271484,
+    "samples": [
+      {
+        "split": "train",
+        "question": "Dans quel dossier suis-je ?",
+        "raw": "pu notes.txt\nLit le le les le le letile les le le lit’.",
+        "reference": "pwd\nAffiche le chemin du répertoire courant."
+      },
+      {
+        "split": "train",
+        "question": "Liste aussi les fichiers cachés, sans . ni ..",
+        "raw": "s --caaolcccn notes.txt'ursaCompte s-sa la la sarés ssss.",
+        "reference": "ls -A\nInclut les noms commençant par un point."
+      },
+      {
+        "split": "validation",
+        "question": "Comment s’appelle le noyau ?",
+        "raw": "wc -u\nAffiche du les du du du du processus.",
+        "reference": "uname -s\nAffiche le nom du noyau en cours."
+      },
+      {
+        "split": "validation",
+        "question": "Quelle architecture machine le noyau signale-t-il ?",
+        "raw": "ncu\nAffiche li à l’’.",
+        "reference": "uname -m\nAffiche l’architecture matérielle rapportée par le noyau."
+      }
+    ]
+  }
+}

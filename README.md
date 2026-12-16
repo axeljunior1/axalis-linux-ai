@@ -64,3 +64,7 @@ Le micro compte 396 672 paramètres et la V1 en compte 3 354 880. Les quatre tes
 ### [TP 06 · Préentraînement pilote sur CPU](docs/TP06.md)
 
 Pilote V1 de 50 étapes sur CPU en 7,02 s. La perte sur les exemples vus passe de 6,19 à 3,25. Reprise exacte validée sur micro.
+
+### [TP 07 · Dialogue expérimental](docs/TP07.md)
+
+150 étapes de dialogue. La perte de validation augmente de 4,40 à 4,84. La CLI fonctionne, les réponses restent peu fiables.

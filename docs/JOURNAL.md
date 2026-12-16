@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## TP 07 · Dialogue expérimental
+
+150 étapes de dialogue. La perte de validation augmente de 4,40 à 4,84. La CLI fonctionne, les réponses restent peu fiables. [Bilan](TP07.md).
+
 ## TP 06 · Préentraînement pilote sur CPU
 
 Pilote V1 de 50 étapes sur CPU en 7,02 s. La perte sur les exemples vus passe de 6,19 à 3,25. Reprise exacte validée sur micro. [Bilan](TP06.md).
