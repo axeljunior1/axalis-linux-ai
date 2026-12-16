@@ -1,0 +1,78 @@
+{
+  "navigation": {
+    "split": "train",
+    "ids": [
+      "linux-000001",
+      "linux-000002"
+    ]
+  },
+  "texte": {
+    "split": "train",
+    "ids": [
+      "linux-000003",
+      "linux-000004",
+      "linux-000005",
+      "linux-000006",
+      "linux-000007",
+      "linux-000008",
+      "linux-000009",
+      "linux-000010",
+      "linux-000011",
+      "linux-000012",
+      "linux-000013",
+      "linux-000014",
+      "linux-000015",
+      "linux-000019"
+    ]
+  },
+  "identite": {
+    "split": "train",
+    "ids": [
+      "linux-000020",
+      "linux-000021",
+      "linux-000022",
+      "linux-000023"
+    ]
+  },
+  "horloge": {
+    "split": "train",
+    "ids": [
+      "linux-000024",
+      "linux-000025"
+    ]
+  },
+  "affichage": {
+    "split": "train",
+    "ids": [
+      "linux-000026"
+    ]
+  },
+  "paquets": {
+    "split": "train",
+    "ids": [
+      "linux-000030",
+      "linux-000031"
+    ]
+  },
+  "noyau": {
+    "split": "validation",
+    "ids": [
+      "linux-000016",
+      "linux-000017"
+    ]
+  },
+  "espace": {
+    "split": "validation",
+    "ids": [
+      "linux-000018"
+    ]
+  },
+  "archives": {
+    "split": "test",
+    "ids": [
+      "linux-000027",
+      "linux-000028",
+      "linux-000029"
+    ]
+  }
+}

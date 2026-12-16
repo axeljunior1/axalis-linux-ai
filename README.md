@@ -48,3 +48,7 @@ Le résultat attendu est `OK` pour deux tests. Pour relancer les tests, seule la
 ## Catalogue Linux
 
 Le [bilan du TP 02](docs/TP02.md) décrit les statuts, la provenance et les tests Debian. Consulter le [catalogue](data/catalog.jsonl) et les [exemples français/Bash](data/fixtures/linux.jsonl).
+
+## Préparer le corpus sous Windows
+
+Lancer `.venv/Scripts/python.exe src/axalis_ai/data/prepare.py` depuis la racine. Le [TP 03](docs/TP03.md) détaille les 25 exemples d’entraînement, 3 de validation et 3 de test. Le [rapport](reports/dataset-v1.json) permet de vérifier la reproduction hors ligne.

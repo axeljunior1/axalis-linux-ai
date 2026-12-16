@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-16 · TP 03
+
+Développement sous Windows. Répartition fixe par scénario pour éviter les fuites, avec empreintes des quatre fichiers générés. Les 13 tests passent. Voir le [bilan](TP03.md).
+
 ## 2026-12-16 · Gestion des branches
 
 Une branche locale par évolution et publication de main après vérification. Les branches historiques restent locales pour préserver la confidentialité. Voir les [consignes Git](../AGENTS.md).

@@ -1,9 +1,9 @@
 # Reprise rapide · 16 décembre 2026
 
-**TP 02 terminé.** Dépôt public [GitHub](https://github.com/axeljunior1/axalis-linux-ai), Python 3.12.10 et PyTorch CPU. [Bilan TP 02](TP02.md) avec les commandes de reproduction. 50 commandes candidates, 24 couvertes par 31 exemples originaux, 29 intentions, 28 groupes. Six tests Python et 31 contrôles Debian réussis.
+**TP 03 terminé sous Windows.** [Bilan et commandes](TP03.md). 13 tests réussis, 31 exemples répartis en 25/3/3. Les artefacts locaux se régénèrent avec `.venv/Scripts/python.exe src/axalis_ai/data/prepare.py`. Le [rapport](../reports/dataset-v1.json) fixe les empreintes.
 
-**Suite · TP 03.** Dédupliquer, revoir les groupes de scénarios puis préparer une séparation reproductible sans chevauchement. Conserver les groupes avant de créer des variantes. Mesurer les proportions obtenues. Le lot actuel sert à valider la chaîne de traitement.
+**Suite · TP 04.** Apprendre un BPE de zéro exclusivement sur `data/processed/v1/train/pretrain.txt`. Préserver accents, casse, options, espaces et octets. Vérifier le décodage exact et la recharge hors ligne. Mesurer les tokens par lot sans ajuster le vocabulaire sur les données réservées.
 
-**Limites.** Kali non testé. Pas d’import externe ni d’entraînement. Les cas sensibles restent exclus.
+**Limites.** Lot pilote trop petit pour estimer la qualité. Test limité aux archives. Aucun entraînement de modèle. Rester sur Windows. Aucun besoin de Kali pour le développement.
 
 [Journal](JOURNAL.md) · [Plan du dépôt](../README.md)

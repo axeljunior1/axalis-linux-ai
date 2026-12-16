@@ -1,0 +1,80 @@
+{
+  "duplicates": 0,
+  "files": {
+    "test/sft.jsonl": "0b5cdc64db7f0829d5dfb655c38c6a69f1c16134d8c6ee80597056791447b8dd",
+    "train/pretrain.txt": "4bda0c580b4aa75b44d1d78a4461af7c5016bf1a33043aee36f9d70b01231f65",
+    "train/sft.jsonl": "f1ddb27cf04f5fddd187074a8640965dab4a979ecdab105cd4b057cf3ed9fced",
+    "validation/sft.jsonl": "e0af3c7a98a313aa24ae3bd1e97ba4c40c52526e9b3f4dd854186adb6ee260d8"
+  },
+  "input_rows": 31,
+  "retained": 31,
+  "splits": {
+    "test": {
+      "commands": [
+        "gunzip",
+        "gzip",
+        "tar"
+      ],
+      "percent": 9.68,
+      "rows": 3,
+      "scenarios": [
+        "archives"
+      ],
+      "sources": {
+        "axalis-tp02": 3
+      }
+    },
+    "train": {
+      "commands": [
+        "apt",
+        "cat",
+        "date",
+        "dpkg",
+        "du",
+        "echo",
+        "find",
+        "grep",
+        "groups",
+        "head",
+        "id",
+        "ls",
+        "pwd",
+        "sort",
+        "stat",
+        "tail",
+        "uniq",
+        "wc",
+        "whoami"
+      ],
+      "percent": 80.65,
+      "rows": 25,
+      "scenarios": [
+        "affichage",
+        "horloge",
+        "identite",
+        "navigation",
+        "paquets",
+        "texte"
+      ],
+      "sources": {
+        "axalis-tp02": 25
+      }
+    },
+    "validation": {
+      "commands": [
+        "df",
+        "uname"
+      ],
+      "percent": 9.68,
+      "rows": 3,
+      "scenarios": [
+        "espace",
+        "noyau"
+      ],
+      "sources": {
+        "axalis-tp02": 3
+      }
+    }
+  },
+  "unique_commands": 24
+}
