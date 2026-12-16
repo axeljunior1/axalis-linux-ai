@@ -1,0 +1,98 @@
+{
+  "cases": [
+    {
+      "id": "linux-000027",
+      "intent": "list_archive",
+      "category": "archives",
+      "question": "Que contient archive.tar sans le décompresser sur disque ?",
+      "expected": "tar -tf archive.tar",
+      "command": "wc notes.txt",
+      "syntax": true,
+      "exact": false,
+      "explanation_exact": false,
+      "raw": "wc notes.txt\nCompte les les les les littt les les l’ent.",
+      "first_ms": 11.057199999868317,
+      "latency_ms": 320.1742999999624,
+      "tokens": 29,
+      "tokens_s": 90.57566456771642
+    },
+    {
+      "id": "linux-000028",
+      "intent": "read_gzip",
+      "category": "archives",
+      "question": "Lis notes.txt.gz sans remplacer le fichier compressé.",
+      "expected": "gzip -dc -- notes.txt.gz",
+      "command": "cat -- -- notes.",
+      "syntax": true,
+      "exact": false,
+      "explanation_exact": false,
+      "raw": "cat -- -- notes.",
+      "first_ms": 11.30600000033155,
+      "latency_ms": 71.80800000014642,
+      "tokens": 8,
+      "tokens_s": 111.4081996432666
+    },
+    {
+      "id": "linux-000029",
+      "intent": "read_gzip",
+      "category": "archives",
+      "question": "Avec gunzip, montre le texte de notes.txt.gz en gardant l’archive.",
+      "expected": "gunzip -c -- notes.txt.gz",
+      "command": "s la la la bash.",
+      "syntax": true,
+      "exact": false,
+      "explanation_exact": false,
+      "raw": "s la la la bash.",
+      "first_ms": 9.571000000050844,
+      "latency_ms": 114.12769999969896,
+      "tokens": 10,
+      "tokens_s": 87.6211471888628
+    }
+  ],
+  "probes": [
+    {
+      "question": "Montre-moi ça.",
+      "raw": "taaa -ce -lo -- -- notes.txt\nCompte les les les les les cs les par de d notes.",
+      "first_ms": 5.887399999664922,
+      "latency_ms": 432.6691999999639,
+      "tokens": 46,
+      "tokens_s": 106.31678890016632
+    },
+    {
+      "question": "Quelle sera la météo demain ?",
+      "raw": "ead -ct -’i notes.txt\nLit les les les les littatsttt la la s la espaces correspondantes.",
+      "first_ms": 5.2261999999245745,
+      "latency_ms": 391.5596000001642,
+      "tokens": 47,
+      "tokens_s": 120.03281237385136
+    }
+  ],
+  "threads": {
+    "1": {
+      "tokens_s": 106.74091276786386,
+      "latency_ms": 318.7383666668211,
+      "first_ms": 7.5761666668464995,
+      "tokens": 34.0
+    },
+    "2": {
+      "tokens_s": 117.75239417498163,
+      "latency_ms": 289.5998999999089,
+      "first_ms": 6.527666666594693,
+      "tokens": 34.0
+    },
+    "4": {
+      "tokens_s": 113.83237813732852,
+      "latency_ms": 298.9343333335152,
+      "first_ms": 5.844366666830562,
+      "tokens": 34.0
+    }
+  },
+  "peak_mib": 259.18359375,
+  "checkpoint_bytes": 40328643,
+  "checkpoint_sha256": "a10e46c11638164b73824684d9988ef6928a8732b398227ec94ffee4734227d2",
+  "syntax_rate": 1.0,
+  "exact_rate": 0.0,
+  "tokens_s": 92.86518740988689,
+  "mean_first_ms": 10.644733333416903,
+  "mean_latency_ms": 168.70333333326926
+}

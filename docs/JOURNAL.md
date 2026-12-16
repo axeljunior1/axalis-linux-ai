@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## TP 08 · Évaluation et décision
+
+Pilote V1 terminé sous Windows. 26 tests logiciels réussis, 0/3 commandes correctes sur les archives. Le filtre refuse les trois réponses. [Bilan](TP08.md).
+
 ## TP 07 · Dialogue expérimental
 
 150 étapes de dialogue. La perte de validation augmente de 4,40 à 4,84. La CLI fonctionne, les réponses restent peu fiables. [Bilan](TP07.md).

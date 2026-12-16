@@ -1,5 +1,9 @@
 # AXALIS Linux AI
 
+**Pilote de recherche sous Windows.** Zéro réponse correcte sur les trois questions réservées. Ne pas utiliser les sorties brutes pour administrer une machine. [Résultats et limites](docs/TP08.md).
+
+Pour repartir d’un clone, suivre les TP 01 et 03 avant les tests complets. Le tokenizer est versionné. Pour recréer les poids locaux absents de Git, suivre les TP 06 et 07. Si les poids existent, lancer directement le dialogue depuis la racine avec `.venv/Scripts/python.exe -m src.axalis_ai.inference.chat`. Quitter avec /fin. Par défaut, la CLI refuse les réponses qu’elle ne peut pas vérifier.
+
 À partir d’une question en français, proposer une commande Bash pour Debian ou Kali et expliquer son effet. En V1, l’utilisateur garde la main sur toute exécution.
 
 > « Combien me reste-t-il de RAM ? » → `free -h`. Lire la colonne `available` de la ligne mémoire. Exemple cible, sans génération par un modèle.
@@ -40,10 +44,10 @@ Depuis la racine du dépôt, avec Python 3.12 et PowerShell, dans un dossier san
 py -3.12 -m venv .venv
 .venv/Scripts/python.exe -m pip install --no-compile -r requirements.txt
 .venv/Scripts/python.exe -m pip check
-.venv/Scripts/python.exe -m unittest discover -s tests -v
+.venv/Scripts/python.exe -m unittest discover -s tests -v -p test_cpu.py
 ```
 
-Le résultat attendu est `OK` pour deux tests. Pour relancer les tests, seule la dernière ligne est nécessaire. Le [compte rendu du TP 01](docs/TP01.md) détaille les mesures et les limites.
+Cette commande isole les deux tests CPU du TP 01. Pour relancer les tests, seule la dernière ligne est nécessaire. Le [compte rendu du TP 01](docs/TP01.md) détaille les mesures et les limites.
 
 ## Catalogue Linux
 
@@ -68,3 +72,7 @@ Pilote V1 de 50 étapes sur CPU en 7,02 s. La perte sur les exemples vus passe d
 ### [TP 07 · Dialogue expérimental](docs/TP07.md)
 
 150 étapes de dialogue. La perte de validation augmente de 4,40 à 4,84. La CLI fonctionne, les réponses restent peu fiables.
+
+### [TP 08 · Évaluation et décision](docs/TP08.md)
+
+Pilote V1 terminé sous Windows. 26 tests logiciels réussis, 0/3 commandes correctes sur les archives. Le filtre refuse les trois réponses.

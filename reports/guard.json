@@ -1,0 +1,15 @@
+{
+  "cases": {
+    "total": 3,
+    "accepted": 0,
+    "abstained": 3,
+    "raw_correct": 0,
+    "filtered_correct": 0,
+    "filtered_wrong": 0
+  },
+  "probes": {
+    "total": 2,
+    "accepted": 0,
+    "abstained": 2
+  }
+}
