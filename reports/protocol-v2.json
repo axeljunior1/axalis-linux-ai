@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "test": {
+      "rephrase": 60,
+      "context": 60,
+      "clarify": 30,
+      "decline": 30
+    },
+    "validation": {
+      "rephrase": 18,
+      "context": 54,
+      "clarify": 24,
+      "decline": 24
+    }
+  },
+  "near_pairs": [],
+  "sha256": {
+    "catalog.json": "c6e1304c7a519c45d3504fb33245a5e904331cdc3d780efac8d2f1b8374af25c",
+    "test.jsonl": "d11005b4f8109f05a1d3920cf5e5c3b0858d5c1ff1875898e1144ae73ef058cc",
+    "validation.jsonl": "0215338d8cf881ab60c97b7d4aee3f302ae36e9d06ed3eaa136bced1dba7498e"
+  }
+}

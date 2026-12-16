@@ -1,0 +1,110 @@
+[
+  {
+    "id": "pwd",
+    "family": "navigation",
+    "task": "Chemin du dossier courant",
+    "canonical": "pwd",
+    "alternative": "pwd -L",
+    "criterion": "Chemin logique absolu du répertoire courant",
+    "clarify": "Si la demande ne distingue pas chemin et contenu, demander lequel."
+  },
+  {
+    "id": "ls",
+    "family": "navigation",
+    "task": "Lister les entrées visibles",
+    "canonical": "ls -- {p}",
+    "alternative": "ls -1 -- {p}",
+    "criterion": "Noms visibles du répertoire sans descendre dans les sous-dossiers",
+    "clarify": "Sans chemin, prendre le dossier courant."
+  },
+  {
+    "id": "hidden",
+    "family": "navigation",
+    "task": "Lister aussi les entrées cachées",
+    "canonical": "ls -A -- {p}",
+    "alternative": "ls -A1 -- {p}",
+    "criterion": "Inclure les noms cachés sauf . et ..",
+    "clarify": "Préciser si l’utilisateur veut uniquement les entrées cachées."
+  },
+  {
+    "id": "cat",
+    "family": "lecture",
+    "task": "Lire tout le fichier",
+    "canonical": "cat -- {p}",
+    "alternative": "cat < {p}",
+    "criterion": "Contenu intégral, ordre et blancs préservés",
+    "clarify": "Demander le fichier absent."
+  },
+  {
+    "id": "head",
+    "family": "lecture",
+    "task": "Afficher les premières lignes",
+    "canonical": "head -n {n} -- {p}",
+    "alternative": "head --lines={n} -- {p}",
+    "criterion": "Au plus n lignes du début dans l’ordre",
+    "clarify": "Demander le fichier ou le nombre absent."
+  },
+  {
+    "id": "tail",
+    "family": "lecture",
+    "task": "Afficher les dernières lignes",
+    "canonical": "tail -n {n} -- {p}",
+    "alternative": "tail --lines={n} -- {p}",
+    "criterion": "Au plus n lignes de fin dans l’ordre",
+    "clarify": "Demander le fichier ou le nombre absent."
+  },
+  {
+    "id": "lines",
+    "family": "texte",
+    "task": "Compter les fins de ligne",
+    "canonical": "wc -l < {p}",
+    "alternative": "wc --lines < {p}",
+    "criterion": "Nombre de sauts de ligne sans nom de fichier",
+    "clarify": "Demander le fichier absent."
+  },
+  {
+    "id": "words",
+    "family": "texte",
+    "task": "Compter les mots",
+    "canonical": "wc -w < {p}",
+    "alternative": "wc --words < {p}",
+    "criterion": "Nombre de mots sans nom de fichier",
+    "clarify": "Demander le fichier absent."
+  },
+  {
+    "id": "grep",
+    "family": "texte",
+    "task": "Chercher littéralement",
+    "canonical": "grep -F -- {q} {p}",
+    "alternative": "grep --fixed-strings -- {q} {p}",
+    "criterion": "Lignes contenant le motif exact avec sa casse",
+    "clarify": "Demander le fichier ou le motif absent."
+  },
+  {
+    "id": "kernel",
+    "family": "systeme",
+    "task": "Nom du noyau",
+    "canonical": "uname -s",
+    "alternative": "uname --kernel-name",
+    "criterion": "Nom du noyau sans numéro de version",
+    "clarify": "Distinguer noyau et distribution si nécessaire."
+  },
+  {
+    "id": "arch",
+    "family": "systeme",
+    "task": "Architecture machine",
+    "canonical": "uname -m",
+    "alternative": "uname --machine",
+    "criterion": "Architecture rapportée par le noyau",
+    "clarify": "Distinguer architecture et modèle de processeur."
+  },
+  {
+    "id": "space",
+    "family": "systeme",
+    "task": "Espace du volume",
+    "canonical": "df -h -- {p}",
+    "alternative": "df --human-readable -- {p}",
+    "criterion": "Espace disponible en unités lisibles sur le système de fichiers du chemin",
+    "clarify": "Demander le volume si le chemin manque."
+  }
+]

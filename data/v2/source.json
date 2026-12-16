@@ -1,0 +1,14 @@
+{
+  "id": "axalis-v2-eval-1",
+  "origin": "Questions originales en français créées avec Codex pour AXALIS, scénarios fictifs",
+  "date": "2026-12-17",
+  "files": [
+    "catalog.json",
+    "validation.jsonl",
+    "test.jsonl"
+  ],
+  "url": null,
+  "external_content": false,
+  "license": "Aucune licence tierce incorporée. Aucune licence de réutilisation attribuée.",
+  "use": "Évaluation et audit uniquement"
+}

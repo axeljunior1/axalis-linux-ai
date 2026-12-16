@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-17 · V2, phase 1
+
+Plan validé. [Protocole](V2_PROTOCOLE.md) figé avant entraînement. Accepter une même commande avec des formulations indépendantes pour mesurer la généralisation sur des tâches connues.
+
 ## Après le TP 08 · Plan proposé
 
 [Préparer le test graphique](PLAN_EVOLUTION.md) sur 12 intentions. Mesurer séparément reformulation, arguments et abstention. Le pilote reste inchangé.

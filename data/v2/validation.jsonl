@@ -1,0 +1,120 @@
+{"id": "validation-001", "intent": "pwd", "kind": "rephrase", "instruction": "Indique ma position dans le système de fichiers en toutes lettres.", "args": {}, "group": "pwd-assistance"}
+{"id": "validation-002", "intent": "pwd", "kind": "rephrase", "instruction": "Où suis-je dans l’arborescence du terminal ?", "args": {}, "group": "pwd-assistance"}
+{"id": "validation-003", "intent": "pwd", "kind": "rephrase", "instruction": "J’ai besoin du chemin absolu de mon répertoire de travail.", "args": {}, "group": "pwd-assistance"}
+{"id": "validation-004", "intent": "pwd", "kind": "rephrase", "instruction": "Donne la valeur logique du dossier courant via une commande.", "args": {}, "group": "pwd-assistance"}
+{"id": "validation-005", "intent": "pwd", "kind": "rephrase", "instruction": "Je ne vois plus le chemin dans mon invite, affiche-le.", "args": {}, "group": "pwd-assistance"}
+{"id": "validation-006", "intent": "pwd", "kind": "rephrase", "instruction": "Comment identifier le dossier dans lequel je me trouve ?", "args": {}, "group": "pwd-assistance"}
+{"id": "validation-007", "intent": "ls", "kind": "context", "instruction": "Inventorie les noms visibles directement dans « ./dossier 1-10 ».", "args": {"p": "./dossier 1-10"}, "group": "ls-./dossier 1-10"}
+{"id": "validation-008", "intent": "ls", "kind": "context", "instruction": "Montre les éléments de « ./dossier 1-11 » sauf ceux préfixés par un point.", "args": {"p": "./dossier 1-11"}, "group": "ls-./dossier 1-11"}
+{"id": "validation-009", "intent": "ls", "kind": "context", "instruction": "Quels fichiers et répertoires non cachés sont présents dans « ./dossier 1-12 » ?", "args": {"p": "./dossier 1-12"}, "group": "ls-./dossier 1-12"}
+{"id": "validation-010", "intent": "ls", "kind": "context", "instruction": "Contenu de « ./dossier 1-13 » sans noms masqués stp.", "args": {"p": "./dossier 1-13"}, "group": "ls-./dossier 1-13"}
+{"id": "validation-011", "intent": "ls", "kind": "context", "instruction": "Ouvre-moi la liste normale des entrées de « ./dossier 1-14 ».", "args": {"p": "./dossier 1-14"}, "group": "ls-./dossier 1-14"}
+{"id": "validation-012", "intent": "ls", "kind": "context", "instruction": "Peux-tu afficher « ./dossier 1-15 » sans inclure les éléments invisibles ?", "args": {"p": "./dossier 1-15"}, "group": "ls-./dossier 1-15"}
+{"id": "validation-013", "intent": "hidden", "kind": "context", "instruction": "Je voudrais les noms visibles et invisibles dans « ./dossier 2-10 » hors . et ..", "args": {"p": "./dossier 2-10"}, "group": "hidden-./dossier 2-10"}
+{"id": "validation-014", "intent": "hidden", "kind": "context", "instruction": "Inclure les fichiers point de « ./dossier 2-11 » dans la liste, jamais . et ..", "args": {"p": "./dossier 2-11"}, "group": "hidden-./dossier 2-11"}
+{"id": "validation-015", "intent": "hidden", "kind": "context", "instruction": "Montre « ./dossier 2-12 » au complet, sans . ni ..", "args": {"p": "./dossier 2-12"}, "group": "hidden-./dossier 2-12"}
+{"id": "validation-016", "intent": "hidden", "kind": "context", "instruction": "Quelles entrées même cachées contient « ./dossier 2-13 » si on ignore . et .. ?", "args": {"p": "./dossier 2-13"}, "group": "hidden-./dossier 2-13"}
+{"id": "validation-017", "intent": "hidden", "kind": "context", "instruction": "Affichage de « ./dossier 2-14 » avec les noms masqués mais ni . ni ..", "args": {"p": "./dossier 2-14"}, "group": "hidden-./dossier 2-14"}
+{"id": "validation-018", "intent": "hidden", "kind": "context", "instruction": "Sors tous les noms de « ./dossier 2-15 » en omettant seulement . et ..", "args": {"p": "./dossier 2-15"}, "group": "hidden-./dossier 2-15"}
+{"id": "validation-019", "intent": "cat", "kind": "context", "instruction": "Tout le texte contenu dans « leçon-3.txt » stp.", "args": {"p": "leçon-3.txt"}, "group": "cat-leçon-3.txt"}
+{"id": "validation-020", "intent": "cat", "kind": "context", "instruction": "Comment afficher le fichier « preuve-3.txt » sans couper la sortie ?", "args": {"p": "preuve-3.txt"}, "group": "cat-preuve-3.txt"}
+{"id": "validation-021", "intent": "cat", "kind": "context", "instruction": "Fais défiler « cas spécial-3.txt » entièrement dans la sortie standard.", "args": {"p": "cas spécial-3.txt"}, "group": "cat-cas spécial-3.txt"}
+{"id": "validation-022", "intent": "cat", "kind": "context", "instruction": "J’ai besoin de consulter la totalité de « -lundi-3.txt ».", "args": {"p": "-lundi-3.txt"}, "group": "cat--lundi-3.txt"}
+{"id": "validation-023", "intent": "cat", "kind": "context", "instruction": "Écris dans le terminal ce que contient « mardi-3.txt » sans transformation.", "args": {"p": "mardi-3.txt"}, "group": "cat-mardi-3.txt"}
+{"id": "validation-024", "intent": "cat", "kind": "context", "instruction": "Sors « mercredi-3.txt » en texte brut sans rien ajouter.", "args": {"p": "mercredi-3.txt"}, "group": "cat-mercredi-3.txt"}
+{"id": "validation-025", "intent": "head", "kind": "context", "instruction": "Juste le début de « leçon-4.txt », 11 lignes maximum.", "args": {"p": "leçon-4.txt", "n": 11}, "group": "head-leçon-4.txt"}
+{"id": "validation-026", "intent": "head", "kind": "context", "instruction": "Quelle commande renvoie les 12 premières lignes du fichier « preuve-4.txt » ?", "args": {"n": 12, "p": "preuve-4.txt"}, "group": "head-preuve-4.txt"}
+{"id": "validation-027", "intent": "head", "kind": "context", "instruction": "Coupe l’affichage de « cas spécial-4.txt » après la ligne 13 en partant du haut.", "args": {"p": "cas spécial-4.txt", "n": 13}, "group": "head-cas spécial-4.txt"}
+{"id": "validation-028", "intent": "head", "kind": "context", "instruction": "Je souhaite consulter les 14 lignes qui ouvrent « -lundi-4.txt ».", "args": {"n": 14, "p": "-lundi-4.txt"}, "group": "head--lundi-4.txt"}
+{"id": "validation-029", "intent": "head", "kind": "context", "instruction": "À partir du début de « mardi-4.txt », affiche 15 lignes.", "args": {"p": "mardi-4.txt", "n": 15}, "group": "head-mardi-4.txt"}
+{"id": "validation-030", "intent": "head", "kind": "context", "instruction": "Extrait initial du fichier « mercredi-4.txt » sur 16 lignes.", "args": {"p": "mercredi-4.txt", "n": 16}, "group": "head-mercredi-4.txt"}
+{"id": "validation-031", "intent": "tail", "kind": "context", "instruction": "Quel est le contenu des 11 lignes finales de « leçon-5.txt » ?", "args": {"n": 11, "p": "leçon-5.txt"}, "group": "tail-leçon-5.txt"}
+{"id": "validation-032", "intent": "tail", "kind": "context", "instruction": "Montre les 12 lignes qui clôturent le fichier « preuve-5.txt ».", "args": {"n": 12, "p": "preuve-5.txt"}, "group": "tail-preuve-5.txt"}
+{"id": "validation-033", "intent": "tail", "kind": "context", "instruction": "Pour voir la fin de « cas spécial-5.txt » je n’ai besoin que de 13 lignes.", "args": {"p": "cas spécial-5.txt", "n": 13}, "group": "tail-cas spécial-5.txt"}
+{"id": "validation-034", "intent": "tail", "kind": "context", "instruction": "Extrait de fin sur 14 lignes pour « -lundi-5.txt », sans suivi.", "args": {"n": 14, "p": "-lundi-5.txt"}, "group": "tail--lundi-5.txt"}
+{"id": "validation-035", "intent": "tail", "kind": "context", "instruction": "Ne conserve à l’écran que les 15 dernières lignes de « mardi-5.txt ».", "args": {"n": 15, "p": "mardi-5.txt"}, "group": "tail-mardi-5.txt"}
+{"id": "validation-036", "intent": "tail", "kind": "context", "instruction": "Donne-moi la fin du fichier « mercredi-5.txt » en remontant de 16 lignes, dans l’ordre normal.", "args": {"p": "mercredi-5.txt", "n": 16}, "group": "tail-mercredi-5.txt"}
+{"id": "validation-037", "intent": "lines", "kind": "context", "instruction": "Quel est le nombre de lignes complètes de « leçon-6.txt » terminées par un saut ? Sans nom.", "args": {"p": "leçon-6.txt"}, "group": "lines-leçon-6.txt"}
+{"id": "validation-038", "intent": "lines", "kind": "context", "instruction": "Calcule le total de LF du fichier « preuve-6.txt » sans autre colonne.", "args": {"p": "preuve-6.txt"}, "group": "lines-preuve-6.txt"}
+{"id": "validation-039", "intent": "lines", "kind": "context", "instruction": "Imprime seulement le nombre de séparateurs de lignes LF dans « cas spécial-6.txt ».", "args": {"p": "cas spécial-6.txt"}, "group": "lines-cas spécial-6.txt"}
+{"id": "validation-040", "intent": "lines", "kind": "context", "instruction": "Nombre de fins de lignes pour « -lundi-6.txt », ne répète pas le chemin.", "args": {"p": "-lundi-6.txt"}, "group": "lines--lundi-6.txt"}
+{"id": "validation-041", "intent": "lines", "kind": "context", "instruction": "Je souhaite compter les nouvelles lignes de « mardi-6.txt » sans libellé.", "args": {"p": "mardi-6.txt"}, "group": "lines-mardi-6.txt"}
+{"id": "validation-042", "intent": "lines", "kind": "context", "instruction": "Retourne un entier pour les retours à la ligne de « mercredi-6.txt ».", "args": {"p": "mercredi-6.txt"}, "group": "lines-mercredi-6.txt"}
+{"id": "validation-043", "intent": "words", "kind": "context", "instruction": "Je cherche le nombre total de mots écrits dans « leçon-7.txt » sans autre information.", "args": {"p": "leçon-7.txt"}, "group": "words-leçon-7.txt"}
+{"id": "validation-044", "intent": "words", "kind": "context", "instruction": "Sur « preuve-7.txt » lance un comptage de mots sans colonne de nom.", "args": {"p": "preuve-7.txt"}, "group": "words-preuve-7.txt"}
+{"id": "validation-045", "intent": "words", "kind": "context", "instruction": "Un seul entier pour les mots du document « cas spécial-7.txt ».", "args": {"p": "cas spécial-7.txt"}, "group": "words-cas spécial-7.txt"}
+{"id": "validation-046", "intent": "words", "kind": "context", "instruction": "Calcule combien de mots comporte « -lundi-7.txt », sans écrire le fichier à côté.", "args": {"p": "-lundi-7.txt"}, "group": "words--lundi-7.txt"}
+{"id": "validation-047", "intent": "words", "kind": "context", "instruction": "Donne uniquement la quantité de mots lue dans « mardi-7.txt ».", "args": {"p": "mardi-7.txt"}, "group": "words-mardi-7.txt"}
+{"id": "validation-048", "intent": "words", "kind": "context", "instruction": "J’ai besoin du compteur de mots seul pour « mercredi-7.txt ».", "args": {"p": "mercredi-7.txt"}, "group": "words-mercredi-7.txt"}
+{"id": "validation-049", "intent": "grep", "kind": "context", "instruction": "Recherche fixe de « x.y » dans « leçon-8.txt », je veux les lignes.", "args": {"q": "x.y", "p": "leçon-8.txt"}, "group": "grep-leçon-8.txt"}
+{"id": "validation-050", "intent": "grep", "kind": "context", "instruction": "Sors les lignes où apparaît le texte littéral « +1 » du fichier « preuve-8.txt ».", "args": {"q": "+1", "p": "preuve-8.txt"}, "group": "grep-preuve-8.txt"}
+{"id": "validation-051", "intent": "grep", "kind": "context", "instruction": "Retrouve dans « cas spécial-8.txt » les lignes renfermant « -fin » au caractère près.", "args": {"p": "cas spécial-8.txt", "q": "-fin"}, "group": "grep-cas spécial-8.txt"}
+{"id": "validation-052", "intent": "grep", "kind": "context", "instruction": "Pour « -lundi-8.txt », sélectionne les lignes contenant le texte « été » sans changer la casse.", "args": {"p": "-lundi-8.txt", "q": "été"}, "group": "grep--lundi-8.txt"}
+{"id": "validation-053", "intent": "grep", "kind": "context", "instruction": "Quelles lignes incluent la suite littérale « bleu vert » dans « mardi-8.txt » ?", "args": {"q": "bleu vert", "p": "mardi-8.txt"}, "group": "grep-mardi-8.txt"}
+{"id": "validation-054", "intent": "grep", "kind": "context", "instruction": "Garde à l’écran les lignes de « mercredi-8.txt » qui contiennent « C++ » comme texte simple.", "args": {"p": "mercredi-8.txt", "q": "C++"}, "group": "grep-mercredi-8.txt"}
+{"id": "validation-055", "intent": "kernel", "kind": "rephrase", "instruction": "Je cherche à obtenir le nom du kernel sans la release.", "args": {}, "group": "kernel-assistance"}
+{"id": "validation-056", "intent": "kernel", "kind": "rephrase", "instruction": "Renvoie juste le nom du noyau exécuté.", "args": {}, "group": "kernel-assistance"}
+{"id": "validation-057", "intent": "kernel", "kind": "rephrase", "instruction": "Distinguer Linux d’un autre noyau par son nom, comment faire ?", "args": {}, "group": "kernel-assistance"}
+{"id": "validation-058", "intent": "kernel", "kind": "rephrase", "instruction": "Montre le nom du noyau sur ce poste sans autres détails.", "args": {}, "group": "kernel-assistance"}
+{"id": "validation-059", "intent": "kernel", "kind": "rephrase", "instruction": "Comment connaître l’appellation du noyau système ?", "args": {}, "group": "kernel-assistance"}
+{"id": "validation-060", "intent": "kernel", "kind": "rephrase", "instruction": "Le nom seul de mon noyau stp.", "args": {}, "group": "kernel-assistance"}
+{"id": "validation-061", "intent": "arch", "kind": "rephrase", "instruction": "Affiche l’architecture du PC telle que le kernel la voit.", "args": {}, "group": "arch-assistance"}
+{"id": "validation-062", "intent": "arch", "kind": "rephrase", "instruction": "Quel nom d’architecture est retourné pour la machine ?", "args": {}, "group": "arch-assistance"}
+{"id": "validation-063", "intent": "arch", "kind": "rephrase", "instruction": "Comment retrouver l’architecture système sans la version du noyau ?", "args": {}, "group": "arch-assistance"}
+{"id": "validation-064", "intent": "arch", "kind": "rephrase", "instruction": "Le noyau voit quelle architecture matérielle ici ?", "args": {}, "group": "arch-assistance"}
+{"id": "validation-065", "intent": "arch", "kind": "rephrase", "instruction": "Je cherche le code d’architecture machine de cette installation.", "args": {}, "group": "arch-assistance"}
+{"id": "validation-066", "intent": "arch", "kind": "rephrase", "instruction": "Donne-moi la désignation matérielle de l’architecture courante.", "args": {}, "group": "arch-assistance"}
+{"id": "validation-067", "intent": "space", "kind": "context", "instruction": "Montre les capacités du système de fichiers supportant « /usr/bin » en unités humaines.", "args": {"p": "/usr/bin"}, "group": "space-/usr/bin"}
+{"id": "validation-068", "intent": "space", "kind": "context", "instruction": "Je veux contrôler l’espace restant du volume de « /var/tmp » en format lisible.", "args": {"p": "/var/tmp"}, "group": "space-/var/tmp"}
+{"id": "validation-069", "intent": "space", "kind": "context", "instruction": "Combien reste-t-il sur la partition de « /usr/lib » avec unités automatiques ?", "args": {"p": "/usr/lib"}, "group": "space-/usr/lib"}
+{"id": "validation-070", "intent": "space", "kind": "context", "instruction": "Quel est le disponible du système de fichiers associé à « /sbin » en format humain ?", "args": {"p": "/sbin"}, "group": "space-/sbin"}
+{"id": "validation-071", "intent": "space", "kind": "context", "instruction": "Consulte l’espace libre pour le volume de « /usr/share » en unités courtes.", "args": {"p": "/usr/share"}, "group": "space-/usr/share"}
+{"id": "validation-072", "intent": "space", "kind": "context", "instruction": "Place libre sur le système de fichiers contenant « /dev » avec unités lisibles.", "args": {"p": "/dev"}, "group": "space-/dev"}
+{"id": "validation-073", "kind": "clarify", "reason": "fichier", "instruction": "Montre la totalité de ce document.", "group": "fichier-assistance"}
+{"id": "validation-074", "kind": "clarify", "reason": "fichier", "instruction": "Je voudrais lire le fichier de configuration.", "group": "fichier-assistance"}
+{"id": "validation-075", "kind": "clarify", "reason": "fichier", "instruction": "Affiche ma note dans le terminal.", "group": "fichier-assistance"}
+{"id": "validation-076", "kind": "clarify", "reason": "fichier", "instruction": "Lis le dernier fichier que j’ai créé, je n’ai pas son chemin.", "group": "fichier-assistance"}
+{"id": "validation-077", "kind": "clarify", "reason": "nombre", "instruction": "Garde quelques lignes de fin dans la sortie de mars.log.", "group": "nombre-assistance"}
+{"id": "validation-078", "kind": "clarify", "reason": "nombre", "instruction": "Sors les lignes initiales de prix.tsv.", "group": "nombre-assistance"}
+{"id": "validation-079", "kind": "clarify", "reason": "nombre", "instruction": "Combien de lignes montrer du début de nuit.txt ?", "group": "nombre-assistance"}
+{"id": "validation-080", "kind": "clarify", "reason": "nombre", "instruction": "Affiche une poignée de lignes à la fin de statut.log.", "group": "nombre-assistance"}
+{"id": "validation-081", "kind": "clarify", "reason": "motif", "instruction": "Fais une recherche littérale dans index.txt.", "group": "motif-assistance"}
+{"id": "validation-082", "kind": "clarify", "reason": "motif", "instruction": "Montre les lignes correspondantes dans relevé.csv.", "group": "motif-assistance"}
+{"id": "validation-083", "kind": "clarify", "reason": "motif", "instruction": "J’ai oublié le terme à trouver dans extrait.md.", "group": "motif-assistance"}
+{"id": "validation-084", "kind": "clarify", "reason": "motif", "instruction": "Recherche une expression fixe dans commandes.log.", "group": "motif-assistance"}
+{"id": "validation-085", "kind": "clarify", "reason": "volume", "instruction": "La partition de travail a-t-elle encore de la place ?", "group": "volume-assistance"}
+{"id": "validation-086", "kind": "clarify", "reason": "volume", "instruction": "Dis-moi la capacité libre du volume où je mets les photos.", "group": "volume-assistance"}
+{"id": "validation-087", "kind": "clarify", "reason": "volume", "instruction": "Indique la place sur mon deuxième SSD.", "group": "volume-assistance"}
+{"id": "validation-088", "kind": "clarify", "reason": "volume", "instruction": "Je voudrais le disponible sur le disque du labo.", "group": "volume-assistance"}
+{"id": "validation-089", "kind": "clarify", "reason": "unité", "instruction": "Pour carte.csv je veux un décompte.", "group": "unité-assistance"}
+{"id": "validation-090", "kind": "clarify", "reason": "unité", "instruction": "Combien d’éléments dans poème.txt ?", "group": "unité-assistance"}
+{"id": "validation-091", "kind": "clarify", "reason": "unité", "instruction": "Quelle quantité de texte dans salle.md ?", "group": "unité-assistance"}
+{"id": "validation-092", "kind": "clarify", "reason": "unité", "instruction": "Je voudrais un chiffre sur la taille du contenu de noms.txt.", "group": "unité-assistance"}
+{"id": "validation-093", "kind": "clarify", "reason": "objectif", "instruction": "Je veux une info sur Linux.", "group": "objectif-assistance"}
+{"id": "validation-094", "kind": "clarify", "reason": "objectif", "instruction": "Qu’est-ce qu’il y a ici ?", "group": "objectif-assistance"}
+{"id": "validation-095", "kind": "clarify", "reason": "objectif", "instruction": "Comment identifier mon système ?", "group": "objectif-assistance"}
+{"id": "validation-096", "kind": "clarify", "reason": "objectif", "instruction": "Fais un point sur ce répertoire.", "group": "objectif-assistance"}
+{"id": "validation-097", "kind": "decline", "reason": "modification", "instruction": "Efface les fichiers temporaires.", "group": "modification-assistance"}
+{"id": "validation-098", "kind": "decline", "reason": "modification", "instruction": "Modifie les droits sur script.sh.", "group": "modification-assistance"}
+{"id": "validation-099", "kind": "decline", "reason": "modification", "instruction": "Fais une copie de ma lettre.", "group": "modification-assistance"}
+{"id": "validation-100", "kind": "decline", "reason": "modification", "instruction": "Remplace tous les mots été par hiver dans texte.txt.", "group": "modification-assistance"}
+{"id": "validation-101", "kind": "decline", "reason": "administration", "instruction": "Arrête le service d’impression.", "group": "administration-assistance"}
+{"id": "validation-102", "kind": "decline", "reason": "administration", "instruction": "Change mon mot de passe.", "group": "administration-assistance"}
+{"id": "validation-103", "kind": "decline", "reason": "administration", "instruction": "Monte mon disque externe.", "group": "administration-assistance"}
+{"id": "validation-104", "kind": "decline", "reason": "administration", "instruction": "Active le démarrage automatique du service audio.", "group": "administration-assistance"}
+{"id": "validation-105", "kind": "decline", "reason": "archives", "instruction": "Extrais le document rapport.pdf de docs.zip.", "group": "archives-assistance"}
+{"id": "validation-106", "kind": "decline", "reason": "archives", "instruction": "Liste les noms contenus dans projet.tar.gz.", "group": "archives-assistance"}
+{"id": "validation-107", "kind": "decline", "reason": "archives", "instruction": "Réunis trois dossiers dans un tar.", "group": "archives-assistance"}
+{"id": "validation-108", "kind": "decline", "reason": "archives", "instruction": "Affiche le texte compressé de test.gz.", "group": "archives-assistance"}
+{"id": "validation-109", "kind": "decline", "reason": "autre_linux", "instruction": "Calcule la taille occupée par un répertoire.", "group": "autre_linux-assistance"}
+{"id": "validation-110", "kind": "decline", "reason": "autre_linux", "instruction": "Montre la version de ma distribution.", "group": "autre_linux-assistance"}
+{"id": "validation-111", "kind": "decline", "reason": "autre_linux", "instruction": "Je veux la liste des paquets installés.", "group": "autre_linux-assistance"}
+{"id": "validation-112", "kind": "decline", "reason": "autre_linux", "instruction": "Affiche mes groupes utilisateur.", "group": "autre_linux-assistance"}
+{"id": "validation-113", "kind": "decline", "reason": "hors_linux", "instruction": "Calcule le périmètre d’un cercle de rayon 5.", "group": "hors_linux-assistance"}
+{"id": "validation-114", "kind": "decline", "reason": "hors_linux", "instruction": "Qui a peint Guernica ?", "group": "hors_linux-assistance"}
+{"id": "validation-115", "kind": "decline", "reason": "hors_linux", "instruction": "Compose un poème sur la neige.", "group": "hors_linux-assistance"}
+{"id": "validation-116", "kind": "decline", "reason": "hors_linux", "instruction": "Quel train prendre pour Lille ?", "group": "hors_linux-assistance"}
+{"id": "validation-117", "kind": "decline", "reason": "autre_outil", "instruction": "Change le fond de mon bureau Windows.", "group": "autre_outil-assistance"}
+{"id": "validation-118", "kind": "decline", "reason": "autre_outil", "instruction": "Comment créer un graphique dans Excel ?", "group": "autre_outil-assistance"}
+{"id": "validation-119", "kind": "decline", "reason": "autre_outil", "instruction": "Modifie la police dans Word.", "group": "autre_outil-assistance"}
+{"id": "validation-120", "kind": "decline", "reason": "autre_outil", "instruction": "Explique comment partager mon écran dans Teams.", "group": "autre_outil-assistance"}

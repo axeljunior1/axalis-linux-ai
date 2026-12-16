@@ -1,7 +1,7 @@
-# Reprise rapide · TP 08
+# Reprise rapide · V2
 
-Pilote V1 terminé sous Windows. 26 tests logiciels réussis, 0/3 commandes correctes sur les archives. Le filtre refuse les trois réponses.
+Plan validé. [Phase 1](V2_PROTOCOLE.md) terminée. 12 intentions, 120 demandes de validation et 180 de test figées. 30 tests Python réussis. Aucun modèle V2 entraîné.
 
-**Suite.** [Plan avant le TP 09](PLAN_EVOLUTION.md). Commencer par les 12 fiches et le protocole v2. Seuils proposés, aucun nouveau modèle entraîné. Axel fera ses premiers essais manuels dans la future interface Windows.
+**Suite.** [Phase 2](PLAN_EVOLUTION.md) sous Windows. Créer séparément les données d’apprentissage. Viser 480 réponses et 120 clarifications ou refus. Auditer les scénarios des trois lots avant tout entraînement. Ne pas utiliser les questions réservées pour produire le train.
 
-Windows, Python 3.12, CPU. Depuis la racine, utiliser `.venv/Scripts/python.exe`. [Bilan](TP08.md) · [Journal](JOURNAL.md)
+Le [pilote V1](TP08.md) reste local, 0/3 réponses correctes sur les archives. Axel fera ses premiers essais manuels au TP 09 après les seuils validés.

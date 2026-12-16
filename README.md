@@ -78,3 +78,7 @@ Pilote V1 de 50 étapes sur CPU en 7,02 s. La perte sur les exemples vus passe d
 ### [TP 08 · Évaluation et décision](docs/TP08.md)
 
 Pilote V1 terminé sous Windows. 26 tests logiciels réussis, 0/3 commandes correctes sur les archives. Le filtre refuse les trois réponses.
+
+### [V2 · Protocole des essais](docs/V2_PROTOCOLE.md)
+
+Douze intentions et 300 demandes réservées. Les contrôles portent sur les données et les références. Aucun score de modèle V2 à ce stade.

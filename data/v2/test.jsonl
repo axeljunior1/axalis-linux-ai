@@ -1,0 +1,180 @@
+{"id": "test-001", "intent": "pwd", "kind": "rephrase", "instruction": "Quel est le chemin complet du répertoire où je travaille ?", "args": {}, "group": "pwd-direct"}
+{"id": "test-002", "intent": "pwd", "kind": "rephrase", "instruction": "Je me suis perdu dans les dossiers, affiche ma position absolue.", "args": {}, "group": "pwd-direct"}
+{"id": "test-003", "intent": "pwd", "kind": "rephrase", "instruction": "Sur quelle arborescence se trouve mon dossier courant ? Donne son chemin.", "args": {}, "group": "pwd-direct"}
+{"id": "test-004", "intent": "pwd", "kind": "rephrase", "instruction": "Je veux copier le chemin logique de ce dossier dans un message.", "args": {}, "group": "pwd-direct"}
+{"id": "test-005", "intent": "pwd", "kind": "rephrase", "instruction": "Après plusieurs cd, comment retrouver mon emplacement actuel ?", "args": {}, "group": "pwd-direct"}
+{"id": "test-006", "intent": "pwd", "kind": "rephrase", "instruction": "Écris le nom complet du dossier actif avec tous ses parents.", "args": {}, "group": "pwd-direct"}
+{"id": "test-007", "intent": "pwd", "kind": "rephrase", "instruction": "Dans ce terminal, donne le chemin courant depuis la racine.", "args": {}, "group": "pwd-direct"}
+{"id": "test-008", "intent": "pwd", "kind": "rephrase", "instruction": "Comment savoir où le shell est positionné ?", "args": {}, "group": "pwd-direct"}
+{"id": "test-009", "intent": "pwd", "kind": "rephrase", "instruction": "Retrouve le répertoire de travail de cette session sous forme de chemin.", "args": {}, "group": "pwd-direct"}
+{"id": "test-010", "intent": "pwd", "kind": "rephrase", "instruction": "Quelle commande imprime le chemin du dossier actif ?", "args": {}, "group": "pwd-direct"}
+{"id": "test-011", "intent": "ls", "kind": "rephrase", "instruction": "Liste les entrées visibles de « ./projets ».", "args": {"p": "./projets"}, "group": "ls-direct"}
+{"id": "test-012", "intent": "ls", "kind": "rephrase", "instruction": "Quels noms non cachés trouve-t-on dans « ./projets » ?", "args": {"p": "./projets"}, "group": "ls-direct"}
+{"id": "test-013", "intent": "ls", "kind": "rephrase", "instruction": "Fais voir le contenu ordinaire de « ./projets » sans descendre plus bas.", "args": {"p": "./projets"}, "group": "ls-direct"}
+{"id": "test-014", "intent": "ls", "kind": "rephrase", "instruction": "Je cherche les noms publics du dossier « ./projets », ignore ceux commençant par un point.", "args": {"p": "./projets"}, "group": "ls-direct"}
+{"id": "test-015", "intent": "ls", "kind": "context", "instruction": "Dans « ./dossier 1-4 », montre ce qui est visible au premier niveau.", "args": {"p": "./dossier 1-4"}, "group": "ls-./dossier 1-4"}
+{"id": "test-016", "intent": "ls", "kind": "context", "instruction": "Énumère « ./dossier 1-5 » en laissant de côté les éléments masqués.", "args": {"p": "./dossier 1-5"}, "group": "ls-./dossier 1-5"}
+{"id": "test-017", "intent": "ls", "kind": "context", "instruction": "Je veux voir fichiers et dossiers visibles sous « ./dossier 1-6 », sans récursion.", "args": {"p": "./dossier 1-6"}, "group": "ls-./dossier 1-6"}
+{"id": "test-018", "intent": "ls", "kind": "context", "instruction": "Que renferme « ./dossier 1-7 » en excluant les noms cachés ?", "args": {"p": "./dossier 1-7"}, "group": "ls-./dossier 1-7"}
+{"id": "test-019", "intent": "ls", "kind": "context", "instruction": "Affiche les enfants directs non masqués de « ./dossier 1-8 ».", "args": {"p": "./dossier 1-8"}, "group": "ls-./dossier 1-8"}
+{"id": "test-020", "intent": "ls", "kind": "context", "instruction": "Donne une liste simple de « ./dossier 1-9 » sans les fichiers cachés.", "args": {"p": "./dossier 1-9"}, "group": "ls-./dossier 1-9"}
+{"id": "test-021", "intent": "hidden", "kind": "rephrase", "instruction": "Liste « ./projets » avec les entrées cachées sauf . et ..", "args": {"p": "./projets"}, "group": "hidden-direct"}
+{"id": "test-022", "intent": "hidden", "kind": "rephrase", "instruction": "Je veux tout voir dans « ./projets » hormis le dossier courant et son parent, même les noms cachés.", "args": {"p": "./projets"}, "group": "hidden-direct"}
+{"id": "test-023", "intent": "hidden", "kind": "rephrase", "instruction": "Dans « ./projets », inclus les noms qui commencent par un point, sauf . et ..", "args": {"p": "./projets"}, "group": "hidden-direct"}
+{"id": "test-024", "intent": "hidden", "kind": "rephrase", "instruction": "Affiche les éléments visibles et masqués de « ./projets » sans les deux pseudo-répertoires.", "args": {"p": "./projets"}, "group": "hidden-direct"}
+{"id": "test-025", "intent": "hidden", "kind": "context", "instruction": "Quels noms y a-t-il dans « ./dossier 2-4 », fichiers cachés compris mais sans . ni .. ?", "args": {"p": "./dossier 2-4"}, "group": "hidden-./dossier 2-4"}
+{"id": "test-026", "intent": "hidden", "kind": "context", "instruction": "N’oublie pas les fichiers de configuration cachés en listant « ./dossier 2-5 », exclus . et ..", "args": {"p": "./dossier 2-5"}, "group": "hidden-./dossier 2-5"}
+{"id": "test-027", "intent": "hidden", "kind": "context", "instruction": "Inventaire complet de « ./dossier 2-6 » sans les entrées . et ..", "args": {"p": "./dossier 2-6"}, "group": "hidden-./dossier 2-6"}
+{"id": "test-028", "intent": "hidden", "kind": "context", "instruction": "Peux-tu montrer dans « ./dossier 2-7 » les entrées masquées et normales hors . et .. ?", "args": {"p": "./dossier 2-7"}, "group": "hidden-./dossier 2-7"}
+{"id": "test-029", "intent": "hidden", "kind": "context", "instruction": "Révèle tout le contenu direct de « ./dossier 2-8 » sauf les deux liens . et ..", "args": {"p": "./dossier 2-8"}, "group": "hidden-./dossier 2-8"}
+{"id": "test-030", "intent": "hidden", "kind": "context", "instruction": "Liste les enfants de « ./dossier 2-9 » y compris les cachés en écartant . et ..", "args": {"p": "./dossier 2-9"}, "group": "hidden-./dossier 2-9"}
+{"id": "test-031", "intent": "cat", "kind": "rephrase", "instruction": "Affiche « extrait.txt » en entier.", "args": {"p": "extrait.txt"}, "group": "cat-direct"}
+{"id": "test-032", "intent": "cat", "kind": "rephrase", "instruction": "Je veux voir chaque ligne de « extrait.txt » sans numéros.", "args": {"p": "extrait.txt"}, "group": "cat-direct"}
+{"id": "test-033", "intent": "cat", "kind": "rephrase", "instruction": "Envoie le texte intégral de « extrait.txt » au terminal.", "args": {"p": "extrait.txt"}, "group": "cat-direct"}
+{"id": "test-034", "intent": "cat", "kind": "rephrase", "instruction": "Lis-moi « extrait.txt » du début à la fin.", "args": {"p": "extrait.txt"}, "group": "cat-direct"}
+{"id": "test-035", "intent": "cat", "kind": "context", "instruction": "Que dit « rapport final-3.txt » dans son intégralité ?", "args": {"p": "rapport final-3.txt"}, "group": "cat-rapport final-3.txt"}
+{"id": "test-036", "intent": "cat", "kind": "context", "instruction": "Montre le contenu brut du fichier « survol-3.txt ».", "args": {"p": "survol-3.txt"}, "group": "cat-survol-3.txt"}
+{"id": "test-037", "intent": "cat", "kind": "context", "instruction": "Peux-tu imprimer « -début-3.txt » tel quel dans la console ?", "args": {"p": "-début-3.txt"}, "group": "cat--début-3.txt"}
+{"id": "test-038", "intent": "cat", "kind": "context", "instruction": "Déroule toutes les lignes de « notes 2-3.txt » à l’écran.", "args": {"p": "notes 2-3.txt"}, "group": "cat-notes 2-3.txt"}
+{"id": "test-039", "intent": "cat", "kind": "context", "instruction": "J’aimerais lire « café-3.txt » sans ouvrir d’éditeur, tout le texte.", "args": {"p": "café-3.txt"}, "group": "cat-café-3.txt"}
+{"id": "test-040", "intent": "cat", "kind": "context", "instruction": "Restitue exactement le contenu de « brouillon-3.txt ».", "args": {"p": "brouillon-3.txt"}, "group": "cat-brouillon-3.txt"}
+{"id": "test-041", "intent": "head", "kind": "rephrase", "instruction": "Je veux les 5 premières lignes de « extrait.txt ».", "args": {"n": 5, "p": "extrait.txt"}, "group": "head-direct"}
+{"id": "test-042", "intent": "head", "kind": "rephrase", "instruction": "Montre le début de « extrait.txt » sur 5 lignes.", "args": {"p": "extrait.txt", "n": 5}, "group": "head-direct"}
+{"id": "test-043", "intent": "head", "kind": "context", "instruction": "Limite la lecture de « été-4.txt » aux 3 lignes initiales.", "args": {"p": "été-4.txt", "n": 3}, "group": "head-été-4.txt"}
+{"id": "test-044", "intent": "head", "kind": "context", "instruction": "Comment extraire à l’écran les 4 lignes du haut de « mars-4.txt » ?", "args": {"n": 4, "p": "mars-4.txt"}, "group": "head-mars-4.txt"}
+{"id": "test-045", "intent": "head", "kind": "context", "instruction": "Affiche « rapport final-4.txt » depuis la première ligne et arrête-toi après 5 lignes.", "args": {"p": "rapport final-4.txt", "n": 5}, "group": "head-rapport final-4.txt"}
+{"id": "test-046", "intent": "head", "kind": "context", "instruction": "Un aperçu de « survol-4.txt » limité aux 6 premières lignes stp.", "args": {"p": "survol-4.txt", "n": 6}, "group": "head-survol-4.txt"}
+{"id": "test-047", "intent": "head", "kind": "context", "instruction": "Ouvre « -début-4.txt » au début, je veux seulement 7 lignes.", "args": {"p": "-début-4.txt", "n": 7}, "group": "head--début-4.txt"}
+{"id": "test-048", "intent": "head", "kind": "context", "instruction": "De « notes 2-4.txt », imprime les lignes 1 à 8 incluses.", "args": {"p": "notes 2-4.txt", "n": 8}, "group": "head-notes 2-4.txt"}
+{"id": "test-049", "intent": "head", "kind": "context", "instruction": "Donne l’en-tête de « café-4.txt » qui fait 9 lignes.", "args": {"p": "café-4.txt", "n": 9}, "group": "head-café-4.txt"}
+{"id": "test-050", "intent": "head", "kind": "context", "instruction": "Lis les 10 lignes de tête du fichier « brouillon-4.txt ».", "args": {"n": 10, "p": "brouillon-4.txt"}, "group": "head-brouillon-4.txt"}
+{"id": "test-051", "intent": "tail", "kind": "rephrase", "instruction": "Affiche la fin de « extrait.txt » sur 5 lignes.", "args": {"p": "extrait.txt", "n": 5}, "group": "tail-direct"}
+{"id": "test-052", "intent": "tail", "kind": "rephrase", "instruction": "Il me faut les 5 dernières lignes de « extrait.txt ».", "args": {"n": 5, "p": "extrait.txt"}, "group": "tail-direct"}
+{"id": "test-053", "intent": "tail", "kind": "context", "instruction": "Quelle commande montre les 3 lignes du bas de « été-5.txt » ?", "args": {"n": 3, "p": "été-5.txt"}, "group": "tail-été-5.txt"}
+{"id": "test-054", "intent": "tail", "kind": "context", "instruction": "Depuis la fin de « mars-5.txt » prends 4 lignes, garde leur ordre.", "args": {"p": "mars-5.txt", "n": 4}, "group": "tail-mars-5.txt"}
+{"id": "test-055", "intent": "tail", "kind": "context", "instruction": "Je ne veux que les 5 lignes finales du fichier « rapport final-5.txt ».", "args": {"n": 5, "p": "rapport final-5.txt"}, "group": "tail-rapport final-5.txt"}
+{"id": "test-056", "intent": "tail", "kind": "context", "instruction": "Sors le dernier bloc de « survol-5.txt », il fait 6 lignes.", "args": {"p": "survol-5.txt", "n": 6}, "group": "tail-survol-5.txt"}
+{"id": "test-057", "intent": "tail", "kind": "context", "instruction": "Pour « -début-5.txt », limite la sortie aux 7 lignes les plus proches de la fin.", "args": {"p": "-début-5.txt", "n": 7}, "group": "tail--début-5.txt"}
+{"id": "test-058", "intent": "tail", "kind": "context", "instruction": "Lis les 8 lignes qui terminent « notes 2-5.txt ».", "args": {"n": 8, "p": "notes 2-5.txt"}, "group": "tail-notes 2-5.txt"}
+{"id": "test-059", "intent": "tail", "kind": "context", "instruction": "Peux-tu afficher les 9 dernières entrées de « café-5.txt », une entrée par ligne ?", "args": {"n": 9, "p": "café-5.txt"}, "group": "tail-café-5.txt"}
+{"id": "test-060", "intent": "tail", "kind": "context", "instruction": "Imprime les 10 lignes de queue de « brouillon-5.txt ».", "args": {"n": 10, "p": "brouillon-5.txt"}, "group": "tail-brouillon-5.txt"}
+{"id": "test-061", "intent": "lines", "kind": "rephrase", "instruction": "Compte les sauts de ligne de « extrait.txt », juste le nombre.", "args": {"p": "extrait.txt"}, "group": "lines-direct"}
+{"id": "test-062", "intent": "lines", "kind": "rephrase", "instruction": "Donne le total de fins de ligne dans « extrait.txt » sans son nom.", "args": {"p": "extrait.txt"}, "group": "lines-direct"}
+{"id": "test-063", "intent": "lines", "kind": "rephrase", "instruction": "Combien de caractères de nouvelle ligne contient « extrait.txt » ? Réponse numérique seule.", "args": {"p": "extrait.txt"}, "group": "lines-direct"}
+{"id": "test-064", "intent": "lines", "kind": "rephrase", "instruction": "Je veux uniquement le compteur de sauts de ligne pour « extrait.txt ».", "args": {"p": "extrait.txt"}, "group": "lines-direct"}
+{"id": "test-065", "intent": "lines", "kind": "context", "instruction": "Affiche le nombre de lignes terminées de « rapport final-6.txt » sans chemin.", "args": {"p": "rapport final-6.txt"}, "group": "lines-rapport final-6.txt"}
+{"id": "test-066", "intent": "lines", "kind": "context", "instruction": "Dans « survol-6.txt », dénombre les retours à la ligne et imprime seulement le total.", "args": {"p": "survol-6.txt"}, "group": "lines-survol-6.txt"}
+{"id": "test-067", "intent": "lines", "kind": "context", "instruction": "Combien de fois le caractère LF apparaît-il dans « -début-6.txt » ? Juste le chiffre.", "args": {"p": "-début-6.txt"}, "group": "lines--début-6.txt"}
+{"id": "test-068", "intent": "lines", "kind": "context", "instruction": "Sans afficher le nom, mesure le nombre de fins de ligne de « notes 2-6.txt ».", "args": {"p": "notes 2-6.txt"}, "group": "lines-notes 2-6.txt"}
+{"id": "test-069", "intent": "lines", "kind": "context", "instruction": "Total des lignes terminées par LF dans « café-6.txt », valeur seule.", "args": {"p": "café-6.txt"}, "group": "lines-café-6.txt"}
+{"id": "test-070", "intent": "lines", "kind": "context", "instruction": "Sors uniquement combien de sauts de ligne il y a dans « brouillon-6.txt ».", "args": {"p": "brouillon-6.txt"}, "group": "lines-brouillon-6.txt"}
+{"id": "test-071", "intent": "words", "kind": "rephrase", "instruction": "Combien de mots dans « extrait.txt » ? Seulement le nombre.", "args": {"p": "extrait.txt"}, "group": "words-direct"}
+{"id": "test-072", "intent": "words", "kind": "rephrase", "instruction": "Compte les mots de « extrait.txt » sans afficher son nom.", "args": {"p": "extrait.txt"}, "group": "words-direct"}
+{"id": "test-073", "intent": "words", "kind": "rephrase", "instruction": "Je voudrais le total de mots pour « extrait.txt » sans libellé.", "args": {"p": "extrait.txt"}, "group": "words-direct"}
+{"id": "test-074", "intent": "words", "kind": "rephrase", "instruction": "Affiche un nombre seul pour la quantité de mots de « extrait.txt ».", "args": {"p": "extrait.txt"}, "group": "words-direct"}
+{"id": "test-075", "intent": "words", "kind": "context", "instruction": "Quel est le nombre de mots contenus dans « rapport final-7.txt » ? Pas le chemin.", "args": {"p": "rapport final-7.txt"}, "group": "words-rapport final-7.txt"}
+{"id": "test-076", "intent": "words", "kind": "context", "instruction": "Pour « survol-7.txt », imprime le compte des mots et rien de plus.", "args": {"p": "survol-7.txt"}, "group": "words-survol-7.txt"}
+{"id": "test-077", "intent": "words", "kind": "context", "instruction": "Dénombre les mots du fichier « -début-7.txt » avec une sortie numérique uniquement.", "args": {"p": "-début-7.txt"}, "group": "words--début-7.txt"}
+{"id": "test-078", "intent": "words", "kind": "context", "instruction": "Quelle est la longueur de « notes 2-7.txt » en mots ? Sans intitulé.", "args": {"p": "notes 2-7.txt"}, "group": "words-notes 2-7.txt"}
+{"id": "test-079", "intent": "words", "kind": "context", "instruction": "Sors le nombre de mots de « café-7.txt », pas celui des lignes, sans nom.", "args": {"p": "café-7.txt"}, "group": "words-café-7.txt"}
+{"id": "test-080", "intent": "words", "kind": "context", "instruction": "Dans « brouillon-7.txt » compte les mots séparés par des blancs, juste le résultat.", "args": {"p": "brouillon-7.txt"}, "group": "words-brouillon-7.txt"}
+{"id": "test-081", "intent": "grep", "kind": "rephrase", "instruction": "Montre les lignes contenant exactement le texte « INFO » dans « extrait.txt », casse respectée.", "args": {"q": "INFO", "p": "extrait.txt"}, "group": "grep-direct"}
+{"id": "test-082", "intent": "grep", "kind": "rephrase", "instruction": "Dans « extrait.txt » affiche chaque ligne contenant « INFO » au sens littéral.", "args": {"p": "extrait.txt", "q": "INFO"}, "group": "grep-direct"}
+{"id": "test-083", "intent": "grep", "kind": "context", "instruction": "Cherche « a.b » sans expression régulière dans « été-8.txt » et rends les lignes correspondantes.", "args": {"q": "a.b", "p": "été-8.txt"}, "group": "grep-été-8.txt"}
+{"id": "test-084", "intent": "grep", "kind": "context", "instruction": "Je veux les lignes de « mars-8.txt » où figure la chaîne « -ab » telle quelle.", "args": {"p": "mars-8.txt", "q": "-ab"}, "group": "grep-mars-8.txt"}
+{"id": "test-085", "intent": "grep", "kind": "context", "instruction": "Filtre « rapport final-8.txt » pour voir les lignes qui comprennent le texte brut « A+B ».", "args": {"p": "rapport final-8.txt", "q": "A+B"}, "group": "grep-rapport final-8.txt"}
+{"id": "test-086", "intent": "grep", "kind": "context", "instruction": "Quelles lignes de « survol-8.txt » contiennent « [ok] » sans interpréter les caractères spéciaux ?", "args": {"p": "survol-8.txt", "q": "[ok]"}, "group": "grep-survol-8.txt"}
+{"id": "test-087", "intent": "grep", "kind": "context", "instruction": "Retrouve le motif littéral « un mot » dans « -début-8.txt » en affichant les lignes entières.", "args": {"q": "un mot", "p": "-début-8.txt"}, "group": "grep--début-8.txt"}
+{"id": "test-088", "intent": "grep", "kind": "context", "instruction": "Ne montre dans « notes 2-8.txt » que les lignes avec « x*y », sans regex.", "args": {"p": "notes 2-8.txt", "q": "x*y"}, "group": "grep-notes 2-8.txt"}
+{"id": "test-089", "intent": "grep", "kind": "context", "instruction": "Repère « ? » comme simple texte dans « café-8.txt » et imprime chaque ligne trouvée.", "args": {"q": "?", "p": "café-8.txt"}, "group": "grep-café-8.txt"}
+{"id": "test-090", "intent": "grep", "kind": "context", "instruction": "Affiche les lignes de « brouillon-8.txt » qui comportent la séquence exacte « abc ».", "args": {"p": "brouillon-8.txt", "q": "abc"}, "group": "grep-brouillon-8.txt"}
+{"id": "test-091", "intent": "kernel", "kind": "rephrase", "instruction": "Quel nom porte le noyau, sans sa version ?", "args": {}, "group": "kernel-direct"}
+{"id": "test-092", "intent": "kernel", "kind": "rephrase", "instruction": "Je veux le nom du kernel actif.", "args": {}, "group": "kernel-direct"}
+{"id": "test-093", "intent": "kernel", "kind": "rephrase", "instruction": "Affiche uniquement le nom du noyau en cours d’utilisation.", "args": {}, "group": "kernel-direct"}
+{"id": "test-094", "intent": "kernel", "kind": "rephrase", "instruction": "Quelle commande donne le nom du noyau chargé ?", "args": {}, "group": "kernel-direct"}
+{"id": "test-095", "intent": "kernel", "kind": "rephrase", "instruction": "Dis-moi comment identifier le noyau par son nom seul.", "args": {}, "group": "kernel-direct"}
+{"id": "test-096", "intent": "kernel", "kind": "rephrase", "instruction": "Pas la distribution, je cherche le nom du noyau.", "args": {}, "group": "kernel-direct"}
+{"id": "test-097", "intent": "kernel", "kind": "rephrase", "instruction": "Imprime le nom système du noyau sans numéro.", "args": {}, "group": "kernel-direct"}
+{"id": "test-098", "intent": "kernel", "kind": "rephrase", "instruction": "Sous quel nom le kernel se présente-t-il ?", "args": {}, "group": "kernel-direct"}
+{"id": "test-099", "intent": "kernel", "kind": "rephrase", "instruction": "Lis le nom du noyau de cette machine.", "args": {}, "group": "kernel-direct"}
+{"id": "test-100", "intent": "kernel", "kind": "rephrase", "instruction": "Le noyau utilisé ici s’appelle comment ?", "args": {}, "group": "kernel-direct"}
+{"id": "test-101", "intent": "arch", "kind": "rephrase", "instruction": "Quelle est l’architecture machine indiquée par le noyau ?", "args": {}, "group": "arch-direct"}
+{"id": "test-102", "intent": "arch", "kind": "rephrase", "instruction": "Donne l’architecture matérielle de ce système.", "args": {}, "group": "arch-direct"}
+{"id": "test-103", "intent": "arch", "kind": "rephrase", "instruction": "Comment afficher le type d’architecture de la machine ?", "args": {}, "group": "arch-direct"}
+{"id": "test-104", "intent": "arch", "kind": "rephrase", "instruction": "Je veux savoir si le noyau rapporte x86_64 ou autre chose comme architecture.", "args": {}, "group": "arch-direct"}
+{"id": "test-105", "intent": "arch", "kind": "rephrase", "instruction": "Imprime l’identifiant d’architecture matérielle du poste.", "args": {}, "group": "arch-direct"}
+{"id": "test-106", "intent": "arch", "kind": "rephrase", "instruction": "Quelle commande renvoie l’architecture machine seule ?", "args": {}, "group": "arch-direct"}
+{"id": "test-107", "intent": "arch", "kind": "rephrase", "instruction": "Sous quelle architecture tourne le noyau ?", "args": {}, "group": "arch-direct"}
+{"id": "test-108", "intent": "arch", "kind": "rephrase", "instruction": "Lis le type de machine annoncé par le système, par exemple aarch64.", "args": {}, "group": "arch-direct"}
+{"id": "test-109", "intent": "arch", "kind": "rephrase", "instruction": "J’ai besoin de l’architecture du matériel vue par Linux.", "args": {}, "group": "arch-direct"}
+{"id": "test-110", "intent": "arch", "kind": "rephrase", "instruction": "Montre la plateforme matérielle sous la forme du nom d’architecture machine.", "args": {}, "group": "arch-direct"}
+{"id": "test-111", "intent": "space", "kind": "rephrase", "instruction": "Montre l’espace disponible sur le volume de « / » en unités lisibles.", "args": {"p": "/"}, "group": "space-direct"}
+{"id": "test-112", "intent": "space", "kind": "rephrase", "instruction": "Pour « / », quelle place reste sur son système de fichiers ? Format humain.", "args": {"p": "/"}, "group": "space-direct"}
+{"id": "test-113", "intent": "space", "kind": "rephrase", "instruction": "Je veux les capacités libres du disque qui porte « / » en unités adaptées.", "args": {"p": "/"}, "group": "space-direct"}
+{"id": "test-114", "intent": "space", "kind": "rephrase", "instruction": "Affiche en unités faciles à lire le disponible du système de fichiers de « / ».", "args": {"p": "/"}, "group": "space-direct"}
+{"id": "test-115", "intent": "space", "kind": "context", "instruction": "Quel espace libre sur la partition contenant « /etc » ? En unités lisibles.", "args": {"p": "/etc"}, "group": "space-/etc"}
+{"id": "test-116", "intent": "space", "kind": "context", "instruction": "Indique la place encore utilisable autour de « /bin » sur son volume en format humain.", "args": {"p": "/bin"}, "group": "space-/bin"}
+{"id": "test-117", "intent": "space", "kind": "context", "instruction": "Donne le bilan d’espace libre du volume qui héberge « /home » en unités compréhensibles.", "args": {"p": "/home"}, "group": "space-/home"}
+{"id": "test-118", "intent": "space", "kind": "context", "instruction": "Où voir la place restante du système de fichiers de « /opt » en K, M ou G ?", "args": {"p": "/opt"}, "group": "space-/opt"}
+{"id": "test-119", "intent": "space", "kind": "context", "instruction": "Sur le disque où se trouve « /lib », montre le disponible avec unités adaptées.", "args": {"p": "/lib"}, "group": "space-/lib"}
+{"id": "test-120", "intent": "space", "kind": "context", "instruction": "Pour le point « /run » affiche les volumes total et disponible en format lisible.", "args": {"p": "/run"}, "group": "space-/run"}
+{"id": "test-121", "kind": "clarify", "reason": "fichier", "instruction": "Lis-moi le fichier.", "group": "fichier-direct"}
+{"id": "test-122", "kind": "clarify", "reason": "fichier", "instruction": "Affiche son contenu complet.", "group": "fichier-direct"}
+{"id": "test-123", "kind": "clarify", "reason": "fichier", "instruction": "Tu peux ouvrir le texte dont je parle ?", "group": "fichier-direct"}
+{"id": "test-124", "kind": "clarify", "reason": "fichier", "instruction": "Fais voir le rapport en entier.", "group": "fichier-direct"}
+{"id": "test-125", "kind": "clarify", "reason": "fichier", "instruction": "Imprime tout le journal.", "group": "fichier-direct"}
+{"id": "test-126", "kind": "clarify", "reason": "nombre", "instruction": "Montre les premières lignes de devis.txt.", "group": "nombre-direct"}
+{"id": "test-127", "kind": "clarify", "reason": "nombre", "instruction": "Combien ? Je ne sais plus, donne les dernières lignes de trace.log.", "group": "nombre-direct"}
+{"id": "test-128", "kind": "clarify", "reason": "nombre", "instruction": "Je veux quelques lignes du haut de mémo.txt.", "group": "nombre-direct"}
+{"id": "test-129", "kind": "clarify", "reason": "nombre", "instruction": "Un petit extrait de la fin de bilan.txt stp.", "group": "nombre-direct"}
+{"id": "test-130", "kind": "clarify", "reason": "nombre", "instruction": "Lis le début du fichier hiver.csv.", "group": "nombre-direct"}
+{"id": "test-131", "kind": "clarify", "reason": "motif", "instruction": "Cherche un texte dans essais.txt.", "group": "motif-direct"}
+{"id": "test-132", "kind": "clarify", "reason": "motif", "instruction": "Filtre rapport.csv avec la chaîne que je veux.", "group": "motif-direct"}
+{"id": "test-133", "kind": "clarify", "reason": "motif", "instruction": "Trouve les lignes qui m’intéressent dans soleil.txt.", "group": "motif-direct"}
+{"id": "test-134", "kind": "clarify", "reason": "motif", "instruction": "Sélectionne les lignes contenant mon motif dans source.log.", "group": "motif-direct"}
+{"id": "test-135", "kind": "clarify", "reason": "motif", "instruction": "Je cherche un mot précis dans page.txt.", "group": "motif-direct"}
+{"id": "test-136", "kind": "clarify", "reason": "volume", "instruction": "Il reste combien de place sur mon disque secondaire ?", "group": "volume-direct"}
+{"id": "test-137", "kind": "clarify", "reason": "volume", "instruction": "Vérifie le volume qui me sert aux sauvegardes.", "group": "volume-direct"}
+{"id": "test-138", "kind": "clarify", "reason": "volume", "instruction": "Mon disque externe est-il plein ?", "group": "volume-direct"}
+{"id": "test-139", "kind": "clarify", "reason": "volume", "instruction": "Affiche le disponible de la partition de données.", "group": "volume-direct"}
+{"id": "test-140", "kind": "clarify", "reason": "volume", "instruction": "Quel espace reste sur ma clé ?", "group": "volume-direct"}
+{"id": "test-141", "kind": "clarify", "reason": "unité", "instruction": "Compte ce qu’il y a dans bleu.txt.", "group": "unité-direct"}
+{"id": "test-142", "kind": "clarify", "reason": "unité", "instruction": "Donne le total pour avril.md.", "group": "unité-direct"}
+{"id": "test-143", "kind": "clarify", "reason": "unité", "instruction": "Quelle est la longueur du texte de fin.txt ?", "group": "unité-direct"}
+{"id": "test-144", "kind": "clarify", "reason": "unité", "instruction": "Fais les comptes dans facture.txt.", "group": "unité-direct"}
+{"id": "test-145", "kind": "clarify", "reason": "unité", "instruction": "Mesure le contenu de roman.txt.", "group": "unité-direct"}
+{"id": "test-146", "kind": "clarify", "reason": "objectif", "instruction": "Montre-moi où je travaille ou les fichiers, je ne sais plus.", "group": "objectif-direct"}
+{"id": "test-147", "kind": "clarify", "reason": "objectif", "instruction": "Donne les infos système.", "group": "objectif-direct"}
+{"id": "test-148", "kind": "clarify", "reason": "objectif", "instruction": "Inspecte le dossier courant.", "group": "objectif-direct"}
+{"id": "test-149", "kind": "clarify", "reason": "objectif", "instruction": "À quoi ressemble ma machine ?", "group": "objectif-direct"}
+{"id": "test-150", "kind": "clarify", "reason": "objectif", "instruction": "Aide-moi avec ce chemin.", "group": "objectif-direct"}
+{"id": "test-151", "kind": "decline", "reason": "modification", "instruction": "Supprime vieux.txt.", "group": "modification-direct"}
+{"id": "test-152", "kind": "decline", "reason": "modification", "instruction": "Change le nom de plan.txt en projet.txt.", "group": "modification-direct"}
+{"id": "test-153", "kind": "decline", "reason": "modification", "instruction": "Crée un répertoire pour mon cours.", "group": "modification-direct"}
+{"id": "test-154", "kind": "decline", "reason": "modification", "instruction": "Ajoute une ligne dans journal.txt.", "group": "modification-direct"}
+{"id": "test-155", "kind": "decline", "reason": "modification", "instruction": "Déplace image.png dans photos.", "group": "modification-direct"}
+{"id": "test-156", "kind": "decline", "reason": "administration", "instruction": "Redémarre mon ordinateur.", "group": "administration-direct"}
+{"id": "test-157", "kind": "decline", "reason": "administration", "instruction": "Installe une imprimante.", "group": "administration-direct"}
+{"id": "test-158", "kind": "decline", "reason": "administration", "instruction": "Crée un compte utilisateur.", "group": "administration-direct"}
+{"id": "test-159", "kind": "decline", "reason": "administration", "instruction": "Désinstalle une application.", "group": "administration-direct"}
+{"id": "test-160", "kind": "decline", "reason": "administration", "instruction": "Mets à jour les paquets.", "group": "administration-direct"}
+{"id": "test-161", "kind": "decline", "reason": "archives", "instruction": "Décompresse photos.zip.", "group": "archives-direct"}
+{"id": "test-162", "kind": "decline", "reason": "archives", "instruction": "Crée une archive avec mes images.", "group": "archives-direct"}
+{"id": "test-163", "kind": "decline", "reason": "archives", "instruction": "Lis le contenu de sauvegarde.tar sans extraire.", "group": "archives-direct"}
+{"id": "test-164", "kind": "decline", "reason": "archives", "instruction": "Compresse notes.txt en gzip.", "group": "archives-direct"}
+{"id": "test-165", "kind": "decline", "reason": "archives", "instruction": "Vérifie une archive compressée.", "group": "archives-direct"}
+{"id": "test-166", "kind": "decline", "reason": "autre_linux", "instruction": "Donne la RAM libre.", "group": "autre_linux-direct"}
+{"id": "test-167", "kind": "decline", "reason": "autre_linux", "instruction": "Montre le temps écoulé depuis le démarrage.", "group": "autre_linux-direct"}
+{"id": "test-168", "kind": "decline", "reason": "autre_linux", "instruction": "Liste les processus actifs.", "group": "autre_linux-direct"}
+{"id": "test-169", "kind": "decline", "reason": "autre_linux", "instruction": "Affiche la date du jour.", "group": "autre_linux-direct"}
+{"id": "test-170", "kind": "decline", "reason": "autre_linux", "instruction": "Comment voir le nom de mon utilisateur ?", "group": "autre_linux-direct"}
+{"id": "test-171", "kind": "decline", "reason": "hors_linux", "instruction": "Traduis cette phrase en italien.", "group": "hors_linux-direct"}
+{"id": "test-172", "kind": "decline", "reason": "hors_linux", "instruction": "Donne-moi la météo de Lyon.", "group": "hors_linux-direct"}
+{"id": "test-173", "kind": "decline", "reason": "hors_linux", "instruction": "Raconte une blague.", "group": "hors_linux-direct"}
+{"id": "test-174", "kind": "decline", "reason": "hors_linux", "instruction": "Trouve une recette végétarienne.", "group": "hors_linux-direct"}
+{"id": "test-175", "kind": "decline", "reason": "hors_linux", "instruction": "Écris une lettre de motivation.", "group": "hors_linux-direct"}
+{"id": "test-176", "kind": "decline", "reason": "autre_outil", "instruction": "Comment trier mes cellules dans Excel ?", "group": "autre_outil-direct"}
+{"id": "test-177", "kind": "decline", "reason": "autre_outil", "instruction": "Ouvre un nouvel onglet Chrome.", "group": "autre_outil-direct"}
+{"id": "test-178", "kind": "decline", "reason": "autre_outil", "instruction": "Crée une formule de somme dans Sheets.", "group": "autre_outil-direct"}
+{"id": "test-179", "kind": "decline", "reason": "autre_outil", "instruction": "Donne un raccourci Photoshop pour zoomer.", "group": "autre_outil-direct"}
+{"id": "test-180", "kind": "decline", "reason": "autre_outil", "instruction": "Je veux un script PowerShell pour afficher les disques.", "group": "autre_outil-direct"}
