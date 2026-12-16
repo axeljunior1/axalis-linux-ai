@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-17 · TP 09
+
+Axel souhaite essayer les moteurs graphiquement avant V2.1. [Interface locale](TP09.md) et guide intégrés. Comparaison et évaluation manuelles, sans exécution ou apprentissage automatique.
+
 ## 2026-12-17 · V2 évaluée
 
 [Corpus et résultats](V2_RESULTATS.md) avec 600 exemples, BPE V2, essais micro et grand modèle puis sélection hybride figée avant le test. Deux seuils manqués. Différer le TP 09.

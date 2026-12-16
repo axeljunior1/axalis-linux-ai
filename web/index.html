@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101115"><title>Axalis · Assistant Linux</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="logo" viewBox="0 0 36 36"><path fill="currentColor" stroke="none" d="M1 31 16 4h6L7 31zm11 0 7-13h6l-7 13zm10-19 3-6 11 25h-7z"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M11 18.5h2"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+<symbol id="cpu" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3M10 10h4v4h-4z"/></symbol>
+<symbol id="folder" viewBox="0 0 24 24"><path d="M2 7V5q0-2 2-2h6l3 3h7q2 0 2 2v10q0 2-2 2H4q-2 0-2-2zM2 10h20"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M5 3h9l5 5v13H5zM14 3v6h5M9 13h6m-6 4h5"/></symbol>
+<symbol id="drive" viewBox="0 0 24 24"><path d="M2 14 5 5h14l3 9"/><rect x="2" y="13" width="20" height="7" rx="2"/><path d="M6 16.5h.2m3 0h.2"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+<symbol id="corner" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+</defs></svg>
+<header><div class="brand"><svg><use href="#logo"/></svg>AXALIS<small>V2</small></div>
+<nav><button id="new" title="Nouvelle discussion" aria-label="Nouvelle discussion"><svg><use href="#plus"/></svg><span>Nouvelle discussion</span></button>
+<button id="mobile" hidden aria-label="Connecter un téléphone"><svg><use href="#phone"/></svg><span>Téléphone</span></button>
+<button id="guide"><svg><use href="#book"/></svg>Guide</button></nav></header>
+<main><div class="top"><div class="switch" aria-label="Moteur"><button data-mode="hybrid" aria-pressed="true"><svg><use href="#layers"/></svg>Hybride</button><button data-mode="neural" aria-pressed="false"><svg><use href="#cpu"/></svg>Neuronal</button></div><div id="state" role="status">Connexion…</div></div>
+<section id="welcome">
+<svg class="art" viewBox="0 0 420 146" aria-hidden="true">
+<defs>
+<linearGradient id="glass" x2=".95" y2="1"><stop stop-color="#484450"/><stop offset=".48" stop-color="#25242d"/><stop offset="1" stop-color="#181921"/></linearGradient>
+<linearGradient id="edge" x2=".8" y2="1"><stop stop-color="#ffd4ac"/><stop offset=".55" stop-color="#ff866c"/><stop offset="1" stop-color="#a14036"/></linearGradient>
+<pattern id="grid" width="32" height="16" patternUnits="userSpaceOnUse"><path d="M0 8 16 0 32 8 16 16Z" stroke="#ff977b" stroke-opacity=".23" fill="none" stroke-width=".65"/></pattern>
+<radialGradient id="fade"><stop stop-color="white"/><stop offset="1" stop-color="black"/></radialGradient>
+<mask id="soft"><ellipse cx="210" cy="93" rx="206" ry="55" fill="url(#fade)"/></mask>
+</defs>
+<path fill="url(#grid)" mask="url(#soft)" d="M0 30h420v116H0z"/>
+<g fill="none" stroke="#ef8668" stroke-width=".8"><path d="m165 94-54 25-32-16m178-21 41-20 37 18m-170-8-36-17-40 20m156 29 42 21 49-24" opacity=".58"/><path d="M104 42h10m-5-5v10m190 46h8m-4-4v8m-181-6h6m-3-3v6M271 22h6m-3-3v6"/></g>
+<g fill="#ff9679"><circle cx="79" cy="103" r="2"/><circle cx="335" cy="80" r="2"/><circle cx="89" cy="75" r="2"/><circle cx="336" cy="101" r="2"/></g>
+<g transform="translate(210 96)"><path d="M-65 0v9q0 3 5 5l54 24q6 3 12 0l54-24q5-2 5-5V0" fill="#22222b" stroke="#69544f"/><path d="M-63-3-6-28q6-3 12 0L63-3q6 3 0 6L6 29q-6 3-12 0L-63 3q-6-3 0-6" fill="url(#glass)" stroke="#ff977c"/><path d="m-48 1 48 22L48 1 0-21Z" fill="#ff684e" opacity=".35"/></g>
+<g transform="matrix(1 -.22 0 1 158 35)"><rect x="7" y="5" width="98" height="77" rx="10" fill="#733d35" stroke="#f48567"/><rect width="100" height="79" rx="10" fill="url(#glass)" stroke="url(#edge)" stroke-width="2"/><path d="M1 19h98" stroke="#80605e"/><g fill="#ffa583"><circle cx="12" cy="10" r="2"/><circle cx="19" cy="10" r="2" opacity=".65"/><circle cx="26" cy="10" r="2" opacity=".4"/></g><path d="m25 35 14 12-14 12m23 0h22" stroke="#ff9975" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g></svg>
+<h1>Que veux-tu faire sous Linux<span> ?</span></h1>
+<p id="intro">Décris ta tâche en français. Axalis te propose une commande et l’explique.</p>
+<div id="examples"></div>
+</section>
+<section id="thread" hidden aria-label="Discussion" aria-live="polite"></section>
+<div class="bottom"><div id="notice" role="status"></div><form id="composer"><textarea maxlength="500" rows="2" placeholder="Pose ta question sur Linux…" aria-label="Question Linux" required></textarea><div class="bar"><span id="hint">Entrée pour envoyer</span><button aria-label="Envoyer" id="send" disabled><svg><use href="#up"/></svg></button></div></form>
+<footer>Aucune commande n’est exécutée. Vérifie chaque réponse avant utilisation.</footer></div>
+</main>
+<dialog id="panel" aria-labelledby="heading"><div class="panel-top"><h2 id="heading"></h2><button id="dismiss" aria-label="Fermer"><svg><use href="#close"/></svg></button></div><div id="body"></div></dialog>
+<template id="help"><p>Bienvenue dans le laboratoire Axalis. Les deux moteurs fonctionnent sur ton PC, même quand tu utilises ton téléphone.</p>
+<h3>01 · Choisis un moteur</h3><p><b>Hybride</b> reconnaît 12 tâches et construit la commande avec des règles. Commence ici. Il peut confondre une demande vague avec une autre tâche.</p><p><b>Neuronal</b> affiche la sortie brute du Transformer V2. Ce modèle expérimental répète parfois des mots ou invente des commandes. Ne les exécute pas.</p>
+<h3>02 · Pose une question complète</h3><p>Choisis un exemple puis appuie sur la flèche. Indique les noms de fichiers entre guillemets, par exemple <b>Affiche les 7 dernières lignes de « suivi été.log ».</b> Chaque question est indépendante. Si Axalis demande un détail, reformule toute la question.</p>
+<details><summary>Les 12 tâches disponibles</summary><p>Chemin actuel, liste simple ou avec éléments cachés, lecture complète, début ou fin de fichier, nombre de lignes ou de mots, recherche de texte, nom du noyau, architecture et espace disque.</p></details>
+<h3>03 · Compare et évalue</h3><p>Sous une réponse, utilise <b>Comparer</b> pour poser la même question à l’autre moteur. Note chaque réponse. Tes notes restent dans cet onglet. Exporte-les avant d’effacer la discussion ou de quitter.</p><button id="export" class="action">Exporter les essais en JSON</button>
+<h3>04 · Depuis ton téléphone</h3><p>Sur le PC, ouvre <b>Téléphone</b> et scanne le QR code avec l’appareil photo. Reste sur le même Wi-Fi, PC allumé. Si l’adresse change, relance Axalis et scanne le nouveau code.</p>
+<h3>Confidentialité</h3><p>Utilise un réseau de confiance. La liaison locale HTTP n’est pas chiffrée. Évite les secrets et les données personnelles. Le serveur ne sauvegarde pas les échanges. Le fichier exporté contient tes questions et les réponses.</p></template>
+</body></html>

@@ -23,3 +23,4 @@ checkpoints/*
 *.pth
 *.safetensors
 runs/
+.axalis-local/
