@@ -1,7 +1,5 @@
-# Reprise rapide · V2
+# Reprise rapide · V2 évaluée le 17 décembre 2026
 
-Plan validé. [Phase 1](V2_PROTOCOLE.md) terminée. 12 intentions, 120 demandes de validation et 180 de test figées. 30 tests Python réussis. Aucun modèle V2 entraîné.
+[Bilan V2](V2_RESULTATS.md) · [Exemple d’apprentissage](V2_EXEMPLE.md). Windows CPU, 600 exemples, 35 tests logiciels réussis. Transformers seuls 0/72 commandes de référence en validation. Variante hybride sur test final 114/120 commandes, 26/30 clarifications, 28/30 refus. Deux seuils manqués. L’interface graphique reste en attente.
 
-**Suite.** [Phase 2](PLAN_EVOLUTION.md) sous Windows. Créer séparément les données d’apprentissage. Viser 480 réponses et 120 clarifications ou refus. Auditer les scénarios des trois lots avant tout entraînement. Ne pas utiliser les questions réservées pour produire le train.
-
-Le [pilote V1](TP08.md) reste local, 0/3 réponses correctes sur les archives. Axel fera ses premiers essais manuels au TP 09 après les seuils validés.
+**Suite proposée.** Préparer une évaluation indépendante avant une V2.1, améliorer les demandes incomplètes et hors périmètre. Ne pas réouvrir le test V2. Poids locaux ignorés par Git. La CLI historique reste en V1.

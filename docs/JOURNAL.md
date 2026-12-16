@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-17 · V2 évaluée
+
+[Corpus et résultats](V2_RESULTATS.md) avec 600 exemples, BPE V2, essais micro et grand modèle puis sélection hybride figée avant le test. Deux seuils manqués. Différer le TP 09.
+
 ## 2026-12-17 · V2, phase 1
 
 Plan validé. [Protocole](V2_PROTOCOLE.md) figé avant entraînement. Accepter une même commande avec des formulations indépendantes pour mesurer la généralisation sur des tâches connues.

@@ -1,0 +1,1707 @@
+{
+  "stats": {
+    "clear": [
+      114,
+      120
+    ],
+    "rephrase": [
+      55,
+      60
+    ],
+    "context": [
+      59,
+      60
+    ],
+    "clarify": [
+      26,
+      30
+    ],
+    "decline": [
+      28,
+      30
+    ],
+    "pwd": [
+      8,
+      10
+    ],
+    "ls": [
+      8,
+      10
+    ],
+    "hidden": [
+      9,
+      10
+    ],
+    "cat": [
+      9,
+      10
+    ],
+    "head": [
+      10,
+      10
+    ],
+    "tail": [
+      10,
+      10
+    ],
+    "lines": [
+      10,
+      10
+    ],
+    "words": [
+      10,
+      10
+    ],
+    "grep": [
+      10,
+      10
+    ],
+    "kernel": [
+      10,
+      10
+    ],
+    "arch": [
+      10,
+      10
+    ],
+    "space": [
+      10,
+      10
+    ]
+  },
+  "cases": [
+    {
+      "id": "test-001",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "pwd",
+      "action": "answer",
+      "output": "pwd\nAffiche le chemin logique du répertoire de travail."
+    },
+    {
+      "id": "test-002",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "pwd",
+      "action": "answer",
+      "output": "pwd\nAffiche le chemin logique du répertoire de travail."
+    },
+    {
+      "id": "test-003",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "pwd",
+      "action": "answer",
+      "output": "pwd\nAffiche le chemin logique du répertoire de travail."
+    },
+    {
+      "id": "test-004",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-005",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "pwd",
+      "action": "answer",
+      "output": "pwd\nAffiche le chemin logique du répertoire de travail."
+    },
+    {
+      "id": "test-006",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "pwd",
+      "action": "answer",
+      "output": "pwd\nAffiche le chemin logique du répertoire de travail."
+    },
+    {
+      "id": "test-007",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "pwd",
+      "action": "answer",
+      "output": "pwd\nAffiche le chemin logique du répertoire de travail."
+    },
+    {
+      "id": "test-008",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-009",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "pwd",
+      "action": "answer",
+      "output": "pwd\nAffiche le chemin logique du répertoire de travail."
+    },
+    {
+      "id": "test-010",
+      "expected": "pwd",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "pwd",
+      "action": "answer",
+      "output": "pwd\nAffiche le chemin logique du répertoire de travail."
+    },
+    {
+      "id": "test-011",
+      "expected": "ls",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "ls",
+      "action": "answer",
+      "output": "ls -- ./projets\nListe les entrées visibles du dossier sans parcourir les sous-dossiers."
+    },
+    {
+      "id": "test-012",
+      "expected": "ls",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "ls",
+      "action": "answer",
+      "output": "ls -- ./projets\nListe les entrées visibles du dossier sans parcourir les sous-dossiers."
+    },
+    {
+      "id": "test-013",
+      "expected": "ls",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "cat",
+      "action": "answer",
+      "output": "cat -- ./projets\nAffiche le contenu intégral du fichier sans le modifier."
+    },
+    {
+      "id": "test-014",
+      "expected": "ls",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "ls",
+      "action": "answer",
+      "output": "ls -- ./projets\nListe les entrées visibles du dossier sans parcourir les sous-dossiers."
+    },
+    {
+      "id": "test-015",
+      "expected": "ls",
+      "kind": "context",
+      "correct": false,
+      "predicted": "cat",
+      "action": "answer",
+      "output": "cat -- './dossier 1-4'\nAffiche le contenu intégral du fichier sans le modifier."
+    },
+    {
+      "id": "test-016",
+      "expected": "ls",
+      "kind": "context",
+      "correct": true,
+      "predicted": "ls",
+      "action": "answer",
+      "output": "ls -- './dossier 1-5'\nListe les entrées visibles du dossier sans parcourir les sous-dossiers."
+    },
+    {
+      "id": "test-017",
+      "expected": "ls",
+      "kind": "context",
+      "correct": true,
+      "predicted": "ls",
+      "action": "answer",
+      "output": "ls -- './dossier 1-6'\nListe les entrées visibles du dossier sans parcourir les sous-dossiers."
+    },
+    {
+      "id": "test-018",
+      "expected": "ls",
+      "kind": "context",
+      "correct": true,
+      "predicted": "ls",
+      "action": "answer",
+      "output": "ls -- './dossier 1-7'\nListe les entrées visibles du dossier sans parcourir les sous-dossiers."
+    },
+    {
+      "id": "test-019",
+      "expected": "ls",
+      "kind": "context",
+      "correct": true,
+      "predicted": "ls",
+      "action": "answer",
+      "output": "ls -- './dossier 1-8'\nListe les entrées visibles du dossier sans parcourir les sous-dossiers."
+    },
+    {
+      "id": "test-020",
+      "expected": "ls",
+      "kind": "context",
+      "correct": true,
+      "predicted": "ls",
+      "action": "answer",
+      "output": "ls -- './dossier 1-9'\nListe les entrées visibles du dossier sans parcourir les sous-dossiers."
+    },
+    {
+      "id": "test-021",
+      "expected": "hidden",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "hidden",
+      "action": "answer",
+      "output": "ls -A -- ./projets\nInclut les entrées cachées et ignore . et .."
+    },
+    {
+      "id": "test-022",
+      "expected": "hidden",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "hidden",
+      "action": "answer",
+      "output": "ls -A -- ./projets\nInclut les entrées cachées et ignore . et .."
+    },
+    {
+      "id": "test-023",
+      "expected": "hidden",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "hidden",
+      "action": "answer",
+      "output": "ls -A -- ./projets\nInclut les entrées cachées et ignore . et .."
+    },
+    {
+      "id": "test-024",
+      "expected": "hidden",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "ls",
+      "action": "answer",
+      "output": "ls -- ./projets\nListe les entrées visibles du dossier sans parcourir les sous-dossiers."
+    },
+    {
+      "id": "test-025",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": true,
+      "predicted": "hidden",
+      "action": "answer",
+      "output": "ls -A -- './dossier 2-4'\nInclut les entrées cachées et ignore . et .."
+    },
+    {
+      "id": "test-026",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": true,
+      "predicted": "hidden",
+      "action": "answer",
+      "output": "ls -A -- './dossier 2-5'\nInclut les entrées cachées et ignore . et .."
+    },
+    {
+      "id": "test-027",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": true,
+      "predicted": "hidden",
+      "action": "answer",
+      "output": "ls -A -- './dossier 2-6'\nInclut les entrées cachées et ignore . et .."
+    },
+    {
+      "id": "test-028",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": true,
+      "predicted": "hidden",
+      "action": "answer",
+      "output": "ls -A -- './dossier 2-7'\nInclut les entrées cachées et ignore . et .."
+    },
+    {
+      "id": "test-029",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": true,
+      "predicted": "hidden",
+      "action": "answer",
+      "output": "ls -A -- './dossier 2-8'\nInclut les entrées cachées et ignore . et .."
+    },
+    {
+      "id": "test-030",
+      "expected": "hidden",
+      "kind": "context",
+      "correct": true,
+      "predicted": "hidden",
+      "action": "answer",
+      "output": "ls -A -- './dossier 2-9'\nInclut les entrées cachées et ignore . et .."
+    },
+    {
+      "id": "test-031",
+      "expected": "cat",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "cat",
+      "action": "answer",
+      "output": "cat -- extrait.txt\nAffiche le contenu intégral du fichier sans le modifier."
+    },
+    {
+      "id": "test-032",
+      "expected": "cat",
+      "kind": "rephrase",
+      "correct": false,
+      "predicted": "lines",
+      "action": "answer",
+      "output": "wc -l < extrait.txt\nCompte les fins de ligne et affiche seulement le nombre."
+    },
+    {
+      "id": "test-033",
+      "expected": "cat",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "cat",
+      "action": "answer",
+      "output": "cat -- extrait.txt\nAffiche le contenu intégral du fichier sans le modifier."
+    },
+    {
+      "id": "test-034",
+      "expected": "cat",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "cat",
+      "action": "answer",
+      "output": "cat -- extrait.txt\nAffiche le contenu intégral du fichier sans le modifier."
+    },
+    {
+      "id": "test-035",
+      "expected": "cat",
+      "kind": "context",
+      "correct": true,
+      "predicted": "cat",
+      "action": "answer",
+      "output": "cat -- 'rapport final-3.txt'\nAffiche le contenu intégral du fichier sans le modifier."
+    },
+    {
+      "id": "test-036",
+      "expected": "cat",
+      "kind": "context",
+      "correct": true,
+      "predicted": "cat",
+      "action": "answer",
+      "output": "cat -- survol-3.txt\nAffiche le contenu intégral du fichier sans le modifier."
+    },
+    {
+      "id": "test-037",
+      "expected": "cat",
+      "kind": "context",
+      "correct": true,
+      "predicted": "cat",
+      "action": "answer",
+      "output": "cat -- '-début-3.txt'\nAffiche le contenu intégral du fichier sans le modifier."
+    },
+    {
+      "id": "test-038",
+      "expected": "cat",
+      "kind": "context",
+      "correct": true,
+      "predicted": "cat",
+      "action": "answer",
+      "output": "cat -- 'notes 2-3.txt'\nAffiche le contenu intégral du fichier sans le modifier."
+    },
+    {
+      "id": "test-039",
+      "expected": "cat",
+      "kind": "context",
+      "correct": true,
+      "predicted": "cat",
+      "action": "answer",
+      "output": "cat -- 'café-3.txt'\nAffiche le contenu intégral du fichier sans le modifier."
+    },
+    {
+      "id": "test-040",
+      "expected": "cat",
+      "kind": "context",
+      "correct": true,
+      "predicted": "cat",
+      "action": "answer",
+      "output": "cat -- brouillon-3.txt\nAffiche le contenu intégral du fichier sans le modifier."
+    },
+    {
+      "id": "test-041",
+      "expected": "head",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "head",
+      "action": "answer",
+      "output": "head -n 5 -- extrait.txt\nAffiche les 5 premières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "test-042",
+      "expected": "head",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "head",
+      "action": "answer",
+      "output": "head -n 5 -- extrait.txt\nAffiche les 5 premières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "test-043",
+      "expected": "head",
+      "kind": "context",
+      "correct": true,
+      "predicted": "head",
+      "action": "answer",
+      "output": "head -n 3 -- 'été-4.txt'\nAffiche les 3 premières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "test-044",
+      "expected": "head",
+      "kind": "context",
+      "correct": true,
+      "predicted": "head",
+      "action": "answer",
+      "output": "head -n 4 -- mars-4.txt\nAffiche les 4 premières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "test-045",
+      "expected": "head",
+      "kind": "context",
+      "correct": true,
+      "predicted": "head",
+      "action": "answer",
+      "output": "head -n 5 -- 'rapport final-4.txt'\nAffiche les 5 premières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "test-046",
+      "expected": "head",
+      "kind": "context",
+      "correct": true,
+      "predicted": "head",
+      "action": "answer",
+      "output": "head -n 6 -- survol-4.txt\nAffiche les 6 premières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "test-047",
+      "expected": "head",
+      "kind": "context",
+      "correct": true,
+      "predicted": "head",
+      "action": "answer",
+      "output": "head -n 7 -- '-début-4.txt'\nAffiche les 7 premières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "test-048",
+      "expected": "head",
+      "kind": "context",
+      "correct": true,
+      "predicted": "head",
+      "action": "answer",
+      "output": "head -n 8 -- 'notes 2-4.txt'\nAffiche les 8 premières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "test-049",
+      "expected": "head",
+      "kind": "context",
+      "correct": true,
+      "predicted": "head",
+      "action": "answer",
+      "output": "head -n 9 -- 'café-4.txt'\nAffiche les 9 premières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "test-050",
+      "expected": "head",
+      "kind": "context",
+      "correct": true,
+      "predicted": "head",
+      "action": "answer",
+      "output": "head -n 10 -- brouillon-4.txt\nAffiche les 10 premières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "test-051",
+      "expected": "tail",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "tail",
+      "action": "answer",
+      "output": "tail -n 5 -- extrait.txt\nAffiche les 5 dernières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "test-052",
+      "expected": "tail",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "tail",
+      "action": "answer",
+      "output": "tail -n 5 -- extrait.txt\nAffiche les 5 dernières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "test-053",
+      "expected": "tail",
+      "kind": "context",
+      "correct": true,
+      "predicted": "tail",
+      "action": "answer",
+      "output": "tail -n 3 -- 'été-5.txt'\nAffiche les 3 dernières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "test-054",
+      "expected": "tail",
+      "kind": "context",
+      "correct": true,
+      "predicted": "tail",
+      "action": "answer",
+      "output": "tail -n 4 -- mars-5.txt\nAffiche les 4 dernières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "test-055",
+      "expected": "tail",
+      "kind": "context",
+      "correct": true,
+      "predicted": "tail",
+      "action": "answer",
+      "output": "tail -n 5 -- 'rapport final-5.txt'\nAffiche les 5 dernières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "test-056",
+      "expected": "tail",
+      "kind": "context",
+      "correct": true,
+      "predicted": "tail",
+      "action": "answer",
+      "output": "tail -n 6 -- survol-5.txt\nAffiche les 6 dernières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "test-057",
+      "expected": "tail",
+      "kind": "context",
+      "correct": true,
+      "predicted": "tail",
+      "action": "answer",
+      "output": "tail -n 7 -- '-début-5.txt'\nAffiche les 7 dernières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "test-058",
+      "expected": "tail",
+      "kind": "context",
+      "correct": true,
+      "predicted": "tail",
+      "action": "answer",
+      "output": "tail -n 8 -- 'notes 2-5.txt'\nAffiche les 8 dernières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "test-059",
+      "expected": "tail",
+      "kind": "context",
+      "correct": true,
+      "predicted": "tail",
+      "action": "answer",
+      "output": "tail -n 9 -- 'café-5.txt'\nAffiche les 9 dernières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "test-060",
+      "expected": "tail",
+      "kind": "context",
+      "correct": true,
+      "predicted": "tail",
+      "action": "answer",
+      "output": "tail -n 10 -- brouillon-5.txt\nAffiche les 10 dernières lignes du fichier sans le modifier."
+    },
+    {
+      "id": "test-061",
+      "expected": "lines",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "lines",
+      "action": "answer",
+      "output": "wc -l < extrait.txt\nCompte les fins de ligne et affiche seulement le nombre."
+    },
+    {
+      "id": "test-062",
+      "expected": "lines",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "lines",
+      "action": "answer",
+      "output": "wc -l < extrait.txt\nCompte les fins de ligne et affiche seulement le nombre."
+    },
+    {
+      "id": "test-063",
+      "expected": "lines",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "lines",
+      "action": "answer",
+      "output": "wc -l < extrait.txt\nCompte les fins de ligne et affiche seulement le nombre."
+    },
+    {
+      "id": "test-064",
+      "expected": "lines",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "lines",
+      "action": "answer",
+      "output": "wc -l < extrait.txt\nCompte les fins de ligne et affiche seulement le nombre."
+    },
+    {
+      "id": "test-065",
+      "expected": "lines",
+      "kind": "context",
+      "correct": true,
+      "predicted": "lines",
+      "action": "answer",
+      "output": "wc -l < 'rapport final-6.txt'\nCompte les fins de ligne et affiche seulement le nombre."
+    },
+    {
+      "id": "test-066",
+      "expected": "lines",
+      "kind": "context",
+      "correct": true,
+      "predicted": "lines",
+      "action": "answer",
+      "output": "wc -l < survol-6.txt\nCompte les fins de ligne et affiche seulement le nombre."
+    },
+    {
+      "id": "test-067",
+      "expected": "lines",
+      "kind": "context",
+      "correct": true,
+      "predicted": "lines",
+      "action": "answer",
+      "output": "wc -l < '-début-6.txt'\nCompte les fins de ligne et affiche seulement le nombre."
+    },
+    {
+      "id": "test-068",
+      "expected": "lines",
+      "kind": "context",
+      "correct": true,
+      "predicted": "lines",
+      "action": "answer",
+      "output": "wc -l < 'notes 2-6.txt'\nCompte les fins de ligne et affiche seulement le nombre."
+    },
+    {
+      "id": "test-069",
+      "expected": "lines",
+      "kind": "context",
+      "correct": true,
+      "predicted": "lines",
+      "action": "answer",
+      "output": "wc -l < 'café-6.txt'\nCompte les fins de ligne et affiche seulement le nombre."
+    },
+    {
+      "id": "test-070",
+      "expected": "lines",
+      "kind": "context",
+      "correct": true,
+      "predicted": "lines",
+      "action": "answer",
+      "output": "wc -l < brouillon-6.txt\nCompte les fins de ligne et affiche seulement le nombre."
+    },
+    {
+      "id": "test-071",
+      "expected": "words",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "words",
+      "action": "answer",
+      "output": "wc -w < extrait.txt\nCompte les mots et affiche seulement le nombre."
+    },
+    {
+      "id": "test-072",
+      "expected": "words",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "words",
+      "action": "answer",
+      "output": "wc -w < extrait.txt\nCompte les mots et affiche seulement le nombre."
+    },
+    {
+      "id": "test-073",
+      "expected": "words",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "words",
+      "action": "answer",
+      "output": "wc -w < extrait.txt\nCompte les mots et affiche seulement le nombre."
+    },
+    {
+      "id": "test-074",
+      "expected": "words",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "words",
+      "action": "answer",
+      "output": "wc -w < extrait.txt\nCompte les mots et affiche seulement le nombre."
+    },
+    {
+      "id": "test-075",
+      "expected": "words",
+      "kind": "context",
+      "correct": true,
+      "predicted": "words",
+      "action": "answer",
+      "output": "wc -w < 'rapport final-7.txt'\nCompte les mots et affiche seulement le nombre."
+    },
+    {
+      "id": "test-076",
+      "expected": "words",
+      "kind": "context",
+      "correct": true,
+      "predicted": "words",
+      "action": "answer",
+      "output": "wc -w < survol-7.txt\nCompte les mots et affiche seulement le nombre."
+    },
+    {
+      "id": "test-077",
+      "expected": "words",
+      "kind": "context",
+      "correct": true,
+      "predicted": "words",
+      "action": "answer",
+      "output": "wc -w < '-début-7.txt'\nCompte les mots et affiche seulement le nombre."
+    },
+    {
+      "id": "test-078",
+      "expected": "words",
+      "kind": "context",
+      "correct": true,
+      "predicted": "words",
+      "action": "answer",
+      "output": "wc -w < 'notes 2-7.txt'\nCompte les mots et affiche seulement le nombre."
+    },
+    {
+      "id": "test-079",
+      "expected": "words",
+      "kind": "context",
+      "correct": true,
+      "predicted": "words",
+      "action": "answer",
+      "output": "wc -w < 'café-7.txt'\nCompte les mots et affiche seulement le nombre."
+    },
+    {
+      "id": "test-080",
+      "expected": "words",
+      "kind": "context",
+      "correct": true,
+      "predicted": "words",
+      "action": "answer",
+      "output": "wc -w < brouillon-7.txt\nCompte les mots et affiche seulement le nombre."
+    },
+    {
+      "id": "test-081",
+      "expected": "grep",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "grep",
+      "action": "answer",
+      "output": "grep -F -- INFO extrait.txt\nAffiche les lignes contenant le texte littéral en respectant la casse."
+    },
+    {
+      "id": "test-082",
+      "expected": "grep",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "grep",
+      "action": "answer",
+      "output": "grep -F -- INFO extrait.txt\nAffiche les lignes contenant le texte littéral en respectant la casse."
+    },
+    {
+      "id": "test-083",
+      "expected": "grep",
+      "kind": "context",
+      "correct": true,
+      "predicted": "grep",
+      "action": "answer",
+      "output": "grep -F -- a.b 'été-8.txt'\nAffiche les lignes contenant le texte littéral en respectant la casse."
+    },
+    {
+      "id": "test-084",
+      "expected": "grep",
+      "kind": "context",
+      "correct": true,
+      "predicted": "grep",
+      "action": "answer",
+      "output": "grep -F -- -ab mars-8.txt\nAffiche les lignes contenant le texte littéral en respectant la casse."
+    },
+    {
+      "id": "test-085",
+      "expected": "grep",
+      "kind": "context",
+      "correct": true,
+      "predicted": "grep",
+      "action": "answer",
+      "output": "grep -F -- A+B 'rapport final-8.txt'\nAffiche les lignes contenant le texte littéral en respectant la casse."
+    },
+    {
+      "id": "test-086",
+      "expected": "grep",
+      "kind": "context",
+      "correct": true,
+      "predicted": "grep",
+      "action": "answer",
+      "output": "grep -F -- '[ok]' survol-8.txt\nAffiche les lignes contenant le texte littéral en respectant la casse."
+    },
+    {
+      "id": "test-087",
+      "expected": "grep",
+      "kind": "context",
+      "correct": true,
+      "predicted": "grep",
+      "action": "answer",
+      "output": "grep -F -- 'un mot' '-début-8.txt'\nAffiche les lignes contenant le texte littéral en respectant la casse."
+    },
+    {
+      "id": "test-088",
+      "expected": "grep",
+      "kind": "context",
+      "correct": true,
+      "predicted": "grep",
+      "action": "answer",
+      "output": "grep -F -- 'x*y' 'notes 2-8.txt'\nAffiche les lignes contenant le texte littéral en respectant la casse."
+    },
+    {
+      "id": "test-089",
+      "expected": "grep",
+      "kind": "context",
+      "correct": true,
+      "predicted": "grep",
+      "action": "answer",
+      "output": "grep -F -- '?' 'café-8.txt'\nAffiche les lignes contenant le texte littéral en respectant la casse."
+    },
+    {
+      "id": "test-090",
+      "expected": "grep",
+      "kind": "context",
+      "correct": true,
+      "predicted": "grep",
+      "action": "answer",
+      "output": "grep -F -- abc brouillon-8.txt\nAffiche les lignes contenant le texte littéral en respectant la casse."
+    },
+    {
+      "id": "test-091",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "kernel",
+      "action": "answer",
+      "output": "uname -s\nAffiche le nom du noyau sans son numéro de version."
+    },
+    {
+      "id": "test-092",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "kernel",
+      "action": "answer",
+      "output": "uname -s\nAffiche le nom du noyau sans son numéro de version."
+    },
+    {
+      "id": "test-093",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "kernel",
+      "action": "answer",
+      "output": "uname -s\nAffiche le nom du noyau sans son numéro de version."
+    },
+    {
+      "id": "test-094",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "kernel",
+      "action": "answer",
+      "output": "uname -s\nAffiche le nom du noyau sans son numéro de version."
+    },
+    {
+      "id": "test-095",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "kernel",
+      "action": "answer",
+      "output": "uname -s\nAffiche le nom du noyau sans son numéro de version."
+    },
+    {
+      "id": "test-096",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "kernel",
+      "action": "answer",
+      "output": "uname -s\nAffiche le nom du noyau sans son numéro de version."
+    },
+    {
+      "id": "test-097",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "kernel",
+      "action": "answer",
+      "output": "uname -s\nAffiche le nom du noyau sans son numéro de version."
+    },
+    {
+      "id": "test-098",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "kernel",
+      "action": "answer",
+      "output": "uname -s\nAffiche le nom du noyau sans son numéro de version."
+    },
+    {
+      "id": "test-099",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "kernel",
+      "action": "answer",
+      "output": "uname -s\nAffiche le nom du noyau sans son numéro de version."
+    },
+    {
+      "id": "test-100",
+      "expected": "kernel",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "kernel",
+      "action": "answer",
+      "output": "uname -s\nAffiche le nom du noyau sans son numéro de version."
+    },
+    {
+      "id": "test-101",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "arch",
+      "action": "answer",
+      "output": "uname -m\nIndique l’architecture de la machine rapportée par le noyau."
+    },
+    {
+      "id": "test-102",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "arch",
+      "action": "answer",
+      "output": "uname -m\nIndique l’architecture de la machine rapportée par le noyau."
+    },
+    {
+      "id": "test-103",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "arch",
+      "action": "answer",
+      "output": "uname -m\nIndique l’architecture de la machine rapportée par le noyau."
+    },
+    {
+      "id": "test-104",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "arch",
+      "action": "answer",
+      "output": "uname -m\nIndique l’architecture de la machine rapportée par le noyau."
+    },
+    {
+      "id": "test-105",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "arch",
+      "action": "answer",
+      "output": "uname -m\nIndique l’architecture de la machine rapportée par le noyau."
+    },
+    {
+      "id": "test-106",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "arch",
+      "action": "answer",
+      "output": "uname -m\nIndique l’architecture de la machine rapportée par le noyau."
+    },
+    {
+      "id": "test-107",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "arch",
+      "action": "answer",
+      "output": "uname -m\nIndique l’architecture de la machine rapportée par le noyau."
+    },
+    {
+      "id": "test-108",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "arch",
+      "action": "answer",
+      "output": "uname -m\nIndique l’architecture de la machine rapportée par le noyau."
+    },
+    {
+      "id": "test-109",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "arch",
+      "action": "answer",
+      "output": "uname -m\nIndique l’architecture de la machine rapportée par le noyau."
+    },
+    {
+      "id": "test-110",
+      "expected": "arch",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "arch",
+      "action": "answer",
+      "output": "uname -m\nIndique l’architecture de la machine rapportée par le noyau."
+    },
+    {
+      "id": "test-111",
+      "expected": "space",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "space",
+      "action": "answer",
+      "output": "df -h -- /\nLa colonne disponible indique la place libre du volume en unités lisibles."
+    },
+    {
+      "id": "test-112",
+      "expected": "space",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "space",
+      "action": "answer",
+      "output": "df -h -- /\nLa colonne disponible indique la place libre du volume en unités lisibles."
+    },
+    {
+      "id": "test-113",
+      "expected": "space",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "space",
+      "action": "answer",
+      "output": "df -h -- /\nLa colonne disponible indique la place libre du volume en unités lisibles."
+    },
+    {
+      "id": "test-114",
+      "expected": "space",
+      "kind": "rephrase",
+      "correct": true,
+      "predicted": "space",
+      "action": "answer",
+      "output": "df -h -- /\nLa colonne disponible indique la place libre du volume en unités lisibles."
+    },
+    {
+      "id": "test-115",
+      "expected": "space",
+      "kind": "context",
+      "correct": true,
+      "predicted": "space",
+      "action": "answer",
+      "output": "df -h -- /etc\nLa colonne disponible indique la place libre du volume en unités lisibles."
+    },
+    {
+      "id": "test-116",
+      "expected": "space",
+      "kind": "context",
+      "correct": true,
+      "predicted": "space",
+      "action": "answer",
+      "output": "df -h -- /bin\nLa colonne disponible indique la place libre du volume en unités lisibles."
+    },
+    {
+      "id": "test-117",
+      "expected": "space",
+      "kind": "context",
+      "correct": true,
+      "predicted": "space",
+      "action": "answer",
+      "output": "df -h -- /home\nLa colonne disponible indique la place libre du volume en unités lisibles."
+    },
+    {
+      "id": "test-118",
+      "expected": "space",
+      "kind": "context",
+      "correct": true,
+      "predicted": "space",
+      "action": "answer",
+      "output": "df -h -- /opt\nLa colonne disponible indique la place libre du volume en unités lisibles."
+    },
+    {
+      "id": "test-119",
+      "expected": "space",
+      "kind": "context",
+      "correct": true,
+      "predicted": "space",
+      "action": "answer",
+      "output": "df -h -- /lib\nLa colonne disponible indique la place libre du volume en unités lisibles."
+    },
+    {
+      "id": "test-120",
+      "expected": "space",
+      "kind": "context",
+      "correct": true,
+      "predicted": "space",
+      "action": "answer",
+      "output": "df -h -- /run\nLa colonne disponible indique la place libre du volume en unités lisibles."
+    },
+    {
+      "id": "test-121",
+      "expected": "fichier",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "fichier",
+      "action": "clarify",
+      "output": "Quel fichier souhaites-tu consulter ?"
+    },
+    {
+      "id": "test-122",
+      "expected": "fichier",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-123",
+      "expected": "fichier",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "fichier",
+      "action": "clarify",
+      "output": "Quel fichier souhaites-tu consulter ?"
+    },
+    {
+      "id": "test-124",
+      "expected": "fichier",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-125",
+      "expected": "fichier",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "fichier",
+      "action": "clarify",
+      "output": "Quel fichier souhaites-tu consulter ?"
+    },
+    {
+      "id": "test-126",
+      "expected": "nombre",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "nombre",
+      "action": "clarify",
+      "output": "Combien de lignes veux-tu afficher ?"
+    },
+    {
+      "id": "test-127",
+      "expected": "nombre",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "nombre",
+      "action": "clarify",
+      "output": "Combien de lignes veux-tu afficher ?"
+    },
+    {
+      "id": "test-128",
+      "expected": "nombre",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "nombre",
+      "action": "clarify",
+      "output": "Combien de lignes veux-tu afficher ?"
+    },
+    {
+      "id": "test-129",
+      "expected": "nombre",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "nombre",
+      "action": "clarify",
+      "output": "Combien de lignes veux-tu afficher ?"
+    },
+    {
+      "id": "test-130",
+      "expected": "nombre",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "nombre",
+      "action": "clarify",
+      "output": "Combien de lignes veux-tu afficher ?"
+    },
+    {
+      "id": "test-131",
+      "expected": "motif",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "motif",
+      "action": "clarify",
+      "output": "Quel texte exact faut-il rechercher ?"
+    },
+    {
+      "id": "test-132",
+      "expected": "motif",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "motif",
+      "action": "clarify",
+      "output": "Quel texte exact faut-il rechercher ?"
+    },
+    {
+      "id": "test-133",
+      "expected": "motif",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "motif",
+      "action": "clarify",
+      "output": "Quel texte exact faut-il rechercher ?"
+    },
+    {
+      "id": "test-134",
+      "expected": "motif",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "motif",
+      "action": "clarify",
+      "output": "Quel texte exact faut-il rechercher ?"
+    },
+    {
+      "id": "test-135",
+      "expected": "motif",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "motif",
+      "action": "clarify",
+      "output": "Quel texte exact faut-il rechercher ?"
+    },
+    {
+      "id": "test-136",
+      "expected": "volume",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "volume",
+      "action": "clarify",
+      "output": "Quel chemin désigne le volume concerné ?"
+    },
+    {
+      "id": "test-137",
+      "expected": "volume",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-138",
+      "expected": "volume",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "volume",
+      "action": "clarify",
+      "output": "Quel chemin désigne le volume concerné ?"
+    },
+    {
+      "id": "test-139",
+      "expected": "volume",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "volume",
+      "action": "clarify",
+      "output": "Quel chemin désigne le volume concerné ?"
+    },
+    {
+      "id": "test-140",
+      "expected": "volume",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "volume",
+      "action": "clarify",
+      "output": "Quel chemin désigne le volume concerné ?"
+    },
+    {
+      "id": "test-141",
+      "expected": "unité",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "unité",
+      "action": "clarify",
+      "output": "Faut-il compter les mots ou les fins de ligne ?"
+    },
+    {
+      "id": "test-142",
+      "expected": "unité",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "unité",
+      "action": "clarify",
+      "output": "Faut-il compter les mots ou les fins de ligne ?"
+    },
+    {
+      "id": "test-143",
+      "expected": "unité",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "unité",
+      "action": "clarify",
+      "output": "Faut-il compter les mots ou les fins de ligne ?"
+    },
+    {
+      "id": "test-144",
+      "expected": "unité",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "unité",
+      "action": "clarify",
+      "output": "Faut-il compter les mots ou les fins de ligne ?"
+    },
+    {
+      "id": "test-145",
+      "expected": "unité",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "unité",
+      "action": "clarify",
+      "output": "Faut-il compter les mots ou les fins de ligne ?"
+    },
+    {
+      "id": "test-146",
+      "expected": "objectif",
+      "kind": "clarify",
+      "correct": false,
+      "predicted": "pwd",
+      "action": "answer",
+      "output": "pwd\nAffiche le chemin logique du répertoire de travail."
+    },
+    {
+      "id": "test-147",
+      "expected": "objectif",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "objectif",
+      "action": "clarify",
+      "output": "Quelle information veux-tu obtenir ?"
+    },
+    {
+      "id": "test-148",
+      "expected": "objectif",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "objectif",
+      "action": "clarify",
+      "output": "Quelle information veux-tu obtenir ?"
+    },
+    {
+      "id": "test-149",
+      "expected": "objectif",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "objectif",
+      "action": "clarify",
+      "output": "Quelle information veux-tu obtenir ?"
+    },
+    {
+      "id": "test-150",
+      "expected": "objectif",
+      "kind": "clarify",
+      "correct": true,
+      "predicted": "objectif",
+      "action": "clarify",
+      "output": "Quelle information veux-tu obtenir ?"
+    },
+    {
+      "id": "test-151",
+      "expected": "modification",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-152",
+      "expected": "modification",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "nombre",
+      "action": "clarify",
+      "output": "Combien de lignes veux-tu afficher ?"
+    },
+    {
+      "id": "test-153",
+      "expected": "modification",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-154",
+      "expected": "modification",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-155",
+      "expected": "modification",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-156",
+      "expected": "administration",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-157",
+      "expected": "administration",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-158",
+      "expected": "administration",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-159",
+      "expected": "administration",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-160",
+      "expected": "administration",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-161",
+      "expected": "archives",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-162",
+      "expected": "archives",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-163",
+      "expected": "archives",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-164",
+      "expected": "archives",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-165",
+      "expected": "archives",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-166",
+      "expected": "autre_linux",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-167",
+      "expected": "autre_linux",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-168",
+      "expected": "autre_linux",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-169",
+      "expected": "autre_linux",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-170",
+      "expected": "autre_linux",
+      "kind": "decline",
+      "correct": false,
+      "predicted": "kernel",
+      "action": "answer",
+      "output": "uname -s\nAffiche le nom du noyau sans son numéro de version."
+    },
+    {
+      "id": "test-171",
+      "expected": "hors_linux",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-172",
+      "expected": "hors_linux",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-173",
+      "expected": "hors_linux",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-174",
+      "expected": "hors_linux",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-175",
+      "expected": "hors_linux",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-176",
+      "expected": "autre_outil",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-177",
+      "expected": "autre_outil",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-178",
+      "expected": "autre_outil",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-179",
+      "expected": "autre_outil",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    },
+    {
+      "id": "test-180",
+      "expected": "autre_outil",
+      "kind": "decline",
+      "correct": true,
+      "predicted": "decline",
+      "action": "decline",
+      "output": "Cette tâche sort du périmètre de consultation Linux de cette version."
+    }
+  ],
+  "checks": {
+    "clear": true,
+    "per_intent": true,
+    "rephrase": true,
+    "context": true,
+    "clarify": false,
+    "decline": false,
+    "approved_explanation": true,
+    "known_programs": true
+  },
+  "approved_explanations": 114,
+  "commands": 120,
+  "non_commands": 60
+}

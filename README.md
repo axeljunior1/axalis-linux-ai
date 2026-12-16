@@ -1,8 +1,10 @@
 # AXALIS Linux AI
 
+**V2 évaluée sous Windows.** La variante hybride réussit 114/120 demandes claires. Deux critères de dialogue restent sous les seuils. Les Transformers seuls obtiennent 0/72 en validation. [Bilan V2](docs/V2_RESULTATS.md) · [Voir un exemple d’apprentissage](docs/V2_EXEMPLE.md).
+
 [Plan d’évolution avant les essais graphiques sous Windows](docs/PLAN_EVOLUTION.md)
 
-**Pilote de recherche sous Windows.** Zéro réponse correcte sur les trois questions réservées. Ne pas utiliser les sorties brutes pour administrer une machine. [Résultats et limites](docs/TP08.md).
+**Ancien pilote V1 sous Windows.** Zéro réponse correcte sur les trois questions réservées. Ne pas utiliser les sorties brutes pour administrer une machine. [Résultats et limites](docs/TP08.md).
 
 Pour repartir d’un clone, suivre les TP 01 et 03 avant les tests complets. Le tokenizer est versionné. Pour recréer les poids locaux absents de Git, suivre les TP 06 et 07. Si les poids existent, lancer directement le dialogue depuis la racine avec `.venv/Scripts/python.exe -m src.axalis_ai.inference.chat`. Quitter avec /fin. Par défaut, la CLI refuse les réponses qu’elle ne peut pas vérifier.
 
@@ -81,4 +83,4 @@ Pilote V1 terminé sous Windows. 26 tests logiciels réussis, 0/3 commandes corr
 
 ### [V2 · Protocole des essais](docs/V2_PROTOCOLE.md)
 
-Douze intentions et 300 demandes réservées. Les contrôles portent sur les données et les références. Aucun score de modèle V2 à ce stade.
+Douze intentions et 300 demandes réservées. Les contrôles portent sur les données et les références. Les résultats V2 sont disponibles en tête de page.
