@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-16 · Gestion des branches
+
+Une branche locale par évolution et publication de main après vérification. Les branches historiques restent locales pour préserver la confidentialité. Voir les [consignes Git](../AGENTS.md).
+
 ## 2026-12-16 · GitHub
 
 Historique public avec adresse GitHub de confidentialité. Publier uniquement main, conserver les branches de travail antérieures en local.
