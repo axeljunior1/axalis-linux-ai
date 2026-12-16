@@ -1,0 +1,8 @@
+# Hypothèse de travail, poids d'entrée et de sortie partagés
+vocab_size: 4096
+context_length: 128
+d_model: 96
+n_layers: 3
+n_heads: 4
+d_ff: 384
+tie_embeddings: true

@@ -1,11 +1,9 @@
 # Reprise rapide · 16 décembre 2026
 
-**TP 01 en cours.** Dépôt Git local sur Windows, branche initiale main. Arborescence et documentation en place. Aucun dépôt distant configuré.
+**TP 01 validé sous Windows.** Python 3.12.10, PyTorch 2.16.0+cpu, deux tests réussis dans deux environnements. Depuis la racine, lancer `.venv/Scripts/python.exe -m unittest discover -s tests -v`. Voir le [bilan](TP01.md).
 
-**Acquis.** [Inventaire local](TP01.md) réalisé. Python 3.12 détecté par le lanceur Windows. Le manifeste des sources est vide. Aucun corpus importé, aucun modèle entraîné.
+**Suite · TP 02.** Définir un catalogue initial de commandes de consultation, leurs intentions et leurs critères de validation. Tracer les sources autorisées dans `data/sources.jsonl`, encore vide.
 
-**Prochaine action.** Vérifier l’interpréteur 3.12, préparer un environnement virtuel et tester une opération PyTorch sur CPU. Voir les [critères du TP 01](TP01.md#validation). La machine Linux d’entraînement reste à déterminer.
-
-**Limite.** Aucun résultat de performance disponible. Présenter les tests avant de commencer le TP 02.
+**Limites.** Git local uniquement. Aucune mesure Linux ou GPU, aucun entraînement. Les deux configurations sont des hypothèses à valider.
 
 [Journal](JOURNAL.md) · [Plan du dépôt](../README.md)

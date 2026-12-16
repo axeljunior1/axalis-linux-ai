@@ -31,3 +31,16 @@ Commencer par [l’état du projet](docs/ETAT.md). Les [règles de contribution]
 6. Mesurer la variante micro avant tout entraînement long.
 7. Affiner sur les dialogues puis tester en ligne de commande.
 8. Mesurer la qualité du modèle seul avant tout ajout d’un vérificateur.
+
+## Reproduire le TP 01 sur Windows
+
+Depuis la racine du dépôt, avec Python 3.12 et PowerShell, dans un dossier sans environnement existant, exécuter les commandes suivantes. Attendre la fin de chaque étape. Seule l’installation des paquets nécessite le réseau.
+
+```powershell
+py -3.12 -m venv .venv
+.venv/Scripts/python.exe -m pip install --no-compile -r requirements.txt
+.venv/Scripts/python.exe -m pip check
+.venv/Scripts/python.exe -m unittest discover -s tests -v
+```
+
+Le résultat attendu est `OK` pour deux tests. Pour relancer les tests, seule la dernière ligne est nécessaire. Le [compte rendu du TP 01](docs/TP01.md) détaille les mesures et les limites.

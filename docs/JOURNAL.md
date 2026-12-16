@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-16 · TP 01 validé
+
+Python 3.12 dans un environnement dédié pour éviter de modifier Python 3.8. Installation CPU reproductible et deux tests réussis dans deux environnements. Voir le [bilan](TP01.md).
+
 ## 2026-12-16 · Initialisation locale
 
 Création du dépôt avec `git init -b main` dans le dossier du projet. Le suivi courant est séparé du cahier des charges pour limiter les lectures à chaque reprise. Le [relevé du TP 01](TP01.md) distingue les versions de Python disponibles et celle effectivement interrogée.
