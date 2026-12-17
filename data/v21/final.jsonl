@@ -1,0 +1,180 @@
+{"id":"eval21-1","intent":"pwd","args":{},"instruction":"Mon terminal vient de s’ouvrir, dans quel dossier suis-je placé ?","kind":"rephrase","typo":false}
+{"id":"eval21-2","intent":"pwd","args":{},"instruction":"Je voudrais coller ailleurs le chemin du répertoire actuel.","kind":"rephrase","typo":false}
+{"id":"eval21-3","intent":"pwd","args":{},"instruction":"Le shell travaille à quel endroit de l’arborescence ?","kind":"rephrase","typo":false}
+{"id":"eval21-4","intent":"pwd","args":{},"instruction":"Indique où je me trouve dans les dossiers Linux.","kind":"rephrase","typo":false}
+{"id":"eval21-5","intent":"pwd","args":{},"instruction":"J’ai perdu le fil de la navigation, affiche mon emplacement.","kind":"rephrase","typo":false}
+{"id":"eval21-6","intent":"pwd","args":{},"instruction":"c koi le chemin du dossier où je suis","kind":"context","typo":true}
+{"id":"eval21-7","intent":"pwd","args":{},"instruction":"chemin du répertoir actif svp","kind":"context","typo":false}
+{"id":"eval21-8","intent":"pwd","args":{},"instruction":"Tu peux me dire où se situe ma session dans les dossiers ?","kind":"context","typo":false}
+{"id":"eval21-9","intent":"pwd","args":{},"instruction":"Quel est le chemin complet du dossier où j’ai lancé Bash ?","kind":"context","typo":false}
+{"id":"eval21-10","intent":"pwd","args":{},"instruction":"posiiton du dossier courant ?","kind":"context","typo":true}
+{"id":"eval21-11","intent":"ls","args":{"p":"/opt"},"instruction":"Quels noms sont visibles dans « /opt » au niveau supérieur ?","kind":"rephrase","typo":false}
+{"id":"eval21-12","intent":"ls","args":{"p":"./mes dossiers"},"instruction":"Un inventaire simple de « ./mes dossiers » sans les fichiers masqués.","kind":"rephrase","typo":false}
+{"id":"eval21-13","intent":"ls","args":{"p":"/srv"},"instruction":"Montre ce que contient le dossier « /srv » hors fichiers point.","kind":"rephrase","typo":false}
+{"id":"eval21-14","intent":"ls","args":{"p":"Photos"},"instruction":"Qu’est-ce qui est visible au premier niveau de « Photos » ?","kind":"rephrase","typo":false}
+{"id":"eval21-15","intent":"ls","args":{"p":"./essais"},"instruction":"Affiche les fichiers ordinaires et les répertoires visibles de « ./essais ».","kind":"rephrase","typo":false}
+{"id":"eval21-16","intent":"ls","args":{"p":"/tmp"},"instruction":"liste les fichers visibles dans /tmp","kind":"context","typo":true}
+{"id":"eval21-17","intent":"ls","args":{"p":"./cours"},"instruction":"Sors-moi les noms non cachés du dossier ./cours.","kind":"context","typo":false}
+{"id":"eval21-18","intent":"ls","args":{"p":"Mes archives"},"instruction":"Liste « Mes archives » en excluant les entrées masquées.","kind":"context","typo":false}
+{"id":"eval21-19","intent":"ls","args":{"p":"/var"},"instruction":"Que trouve-t-on dans le répertoire /var sans descendre plus bas ?","kind":"context","typo":false}
+{"id":"eval21-20","intent":"ls","args":{"p":"/home"},"instruction":"contenu du dosier /home sans les cachés","kind":"context","typo":true}
+{"id":"eval21-21","intent":"hidden","args":{"p":"/opt"},"instruction":"J’aimerais les entrées visibles et masquées de « /opt » sans les pseudo-répertoires.","kind":"rephrase","typo":false}
+{"id":"eval21-22","intent":"hidden","args":{"p":"./mes dossiers"},"instruction":"Liste également les fichiers cachés dans « ./mes dossiers ».","kind":"rephrase","typo":false}
+{"id":"eval21-23","intent":"hidden","args":{"p":"/srv"},"instruction":"Montre tous les noms de « /srv » y compris les fichiers point sauf . et ..","kind":"rephrase","typo":false}
+{"id":"eval21-24","intent":"hidden","args":{"p":"Photos"},"instruction":"Je veux la liste de « Photos », éléments invisibles compris.","kind":"rephrase","typo":false}
+{"id":"eval21-25","intent":"hidden","args":{"p":"./essais"},"instruction":"Affiche « ./essais » avec les entrées cachées, sans les dossiers spéciaux . et ..","kind":"rephrase","typo":false}
+{"id":"eval21-26","intent":"hidden","args":{"p":"/tmp"},"instruction":"liste les fichers cachés et visibles de /tmp","kind":"context","typo":true}
+{"id":"eval21-27","intent":"hidden","args":{"p":"./cours"},"instruction":"Dans ./cours, montre tout, même les éléments masqués.","kind":"context","typo":false}
+{"id":"eval21-28","intent":"hidden","args":{"p":"Mes archives"},"instruction":"Ne cache pas les fichiers point en listant « Mes archives », hormis . et ..","kind":"context","typo":false}
+{"id":"eval21-29","intent":"hidden","args":{"p":"/var"},"instruction":"Je cherche la liste complète de /var avec les noms qui commencent par un point.","kind":"context","typo":false}
+{"id":"eval21-30","intent":"hidden","args":{"p":"/home"},"instruction":"montre aussi les ficiers cachés dans /home","kind":"context","typo":true}
+{"id":"eval21-31","intent":"cat","args":{"p":"source.log"},"instruction":"Lis toutes les lignes de « source.log » sans les numéroter.","kind":"rephrase","typo":false}
+{"id":"eval21-32","intent":"cat","args":{"p":"la note.txt"},"instruction":"J’aimerais parcourir tout le fichier « la note.txt » dans mon terminal.","kind":"rephrase","typo":false}
+{"id":"eval21-33","intent":"cat","args":{"p":"./bruit.csv"},"instruction":"Envoie à l’écran tout ce qui est écrit dans « ./bruit.csv ».","kind":"rephrase","typo":false}
+{"id":"eval21-34","intent":"cat","args":{"p":"démonstration.md"},"instruction":"Peux-tu afficher du début à la fin le texte de « démonstration.md » ?","kind":"rephrase","typo":false}
+{"id":"eval21-35","intent":"cat","args":{"p":"-texte.txt"},"instruction":"Je veux chaque ligne de « -texte.txt » sans le numéro de ligne.","kind":"rephrase","typo":false}
+{"id":"eval21-36","intent":"cat","args":{"p":"prod.log"},"instruction":"affiche le fichir prod.log en entier","kind":"context","typo":true}
+{"id":"eval21-37","intent":"cat","args":{"p":"dossier/projet.txt"},"instruction":"Écris le contenu de dossier/projet.txt sur la console.","kind":"context","typo":false}
+{"id":"eval21-38","intent":"cat","args":{"p":"lundi 3.txt"},"instruction":"Je veux consulter le document « lundi 3.txt » entièrement.","kind":"context","typo":false}
+{"id":"eval21-39","intent":"cat","args":{"p":"/tmp/visite.log"},"instruction":"Montre le fichier /tmp/visite.log sans ouvrir de programme interactif.","kind":"context","typo":false}
+{"id":"eval21-40","intent":"cat","args":{"p":"suite.md"},"instruction":"lis moi le contenue de suite.md","kind":"context","typo":true}
+{"id":"eval21-41","intent":"head","args":{"n":8,"p":"source.log"},"instruction":"Donne les 8 premières lignes du rapport « source.log ».","kind":"rephrase","typo":false}
+{"id":"eval21-42","intent":"head","args":{"n":17,"p":"la note.txt"},"instruction":"Seulement les 17 lignes d’en-tête du fichier « la note.txt » stp.","kind":"rephrase","typo":false}
+{"id":"eval21-43","intent":"head","args":{"p":"./bruit.csv","n":6},"instruction":"Depuis le haut de « ./bruit.csv », affiche 6 lignes sans la suite.","kind":"rephrase","typo":false}
+{"id":"eval21-44","intent":"head","args":{"p":"démonstration.md","n":21},"instruction":"Lis « démonstration.md », en t’arrêtant aux 21 premières lignes.","kind":"rephrase","typo":false}
+{"id":"eval21-45","intent":"head","args":{"p":"-texte.txt","n":3},"instruction":"Je veux le début de « -texte.txt » sur trois lignes, pas davantage.","kind":"rephrase","typo":false}
+{"id":"eval21-46","intent":"head","args":{"n":11,"p":"prod.log"},"instruction":"affiche les 11 premirères lignes de prod.log","kind":"context","typo":true}
+{"id":"eval21-47","intent":"head","args":{"n":14,"p":"dossier/projet.txt"},"instruction":"J’ai besoin d’un aperçu des 14 lignes initiales de dossier/projet.txt.","kind":"context","typo":false}
+{"id":"eval21-48","intent":"head","args":{"n":9,"p":"lundi 3.txt"},"instruction":"Comment lire les 9 premières lignes dans « lundi 3.txt » ?","kind":"context","typo":false}
+{"id":"eval21-49","intent":"head","args":{"n":23,"p":"/tmp/visite.log"},"instruction":"Sors les 23 lignes du haut du journal /tmp/visite.log.","kind":"context","typo":false}
+{"id":"eval21-50","intent":"head","args":{"n":4,"p":"suite.md"},"instruction":"les 4 premieres ligns du fichier suite.md","kind":"context","typo":true}
+{"id":"eval21-51","intent":"tail","args":{"n":8,"p":"source.log"},"instruction":"Qu’est-ce qui figure dans les 8 dernières lignes de « source.log » ?","kind":"rephrase","typo":false}
+{"id":"eval21-52","intent":"tail","args":{"p":"la note.txt","n":17},"instruction":"Vérifie le bas du fichier « la note.txt » en affichant 17 lignes.","kind":"rephrase","typo":false}
+{"id":"eval21-53","intent":"tail","args":{"p":"./bruit.csv","n":6},"instruction":"Je consulte « ./bruit.csv », donne-moi les 6 lignes finales.","kind":"rephrase","typo":false}
+{"id":"eval21-54","intent":"tail","args":{"n":21,"p":"démonstration.md"},"instruction":"Quel outil pour obtenir les 21 lignes de fin du journal « démonstration.md » ?","kind":"rephrase","typo":false}
+{"id":"eval21-55","intent":"tail","args":{"n":3,"p":"-texte.txt"},"instruction":"Je voudrais lire les trois dernières lignes de « -texte.txt » dans la console.","kind":"rephrase","typo":false}
+{"id":"eval21-56","intent":"tail","args":{"n":11,"p":"prod.log"},"instruction":"donne les 11 dernères lignes de prod.log","kind":"context","typo":true}
+{"id":"eval21-57","intent":"tail","args":{"p":"dossier/projet.txt","n":14},"instruction":"Affichage de la fin de dossier/projet.txt sur 14 lignes sans rester en écoute.","kind":"context","typo":false}
+{"id":"eval21-58","intent":"tail","args":{"n":9,"p":"lundi 3.txt"},"instruction":"Peux-tu lire les 9 lignes qui clôturent « lundi 3.txt » ?","kind":"context","typo":false}
+{"id":"eval21-59","intent":"tail","args":{"n":23,"p":"/tmp/visite.log"},"instruction":"Extrait les 23 dernières lignes de /tmp/visite.log pour ma vérification.","kind":"context","typo":false}
+{"id":"eval21-60","intent":"tail","args":{"n":4,"p":"suite.md"},"instruction":"les 4 dernieres ligns de suite.md stp","kind":"context","typo":true}
+{"id":"eval21-61","intent":"lines","args":{"p":"source.log"},"instruction":"Dans « source.log » combien y a-t-il de lignes terminées ? Juste le chiffre.","kind":"rephrase","typo":false}
+{"id":"eval21-62","intent":"lines","args":{"p":"la note.txt"},"instruction":"Je veux compter les sauts de ligne de « la note.txt » sans imprimer le chemin.","kind":"rephrase","typo":false}
+{"id":"eval21-63","intent":"lines","args":{"p":"./bruit.csv"},"instruction":"Nombre de lignes du document « ./bruit.csv », valeur numérique seulement.","kind":"rephrase","typo":false}
+{"id":"eval21-64","intent":"lines","args":{"p":"démonstration.md"},"instruction":"Donne le total de caractères LF pour « démonstration.md » sans libellé.","kind":"rephrase","typo":false}
+{"id":"eval21-65","intent":"lines","args":{"p":"-texte.txt"},"instruction":"Dénombre les fins de ligne de « -texte.txt », je veux un entier.","kind":"rephrase","typo":false}
+{"id":"eval21-66","intent":"lines","args":{"p":"prod.log"},"instruction":"combien de ligns dans prod.log juste le total","kind":"context","typo":true}
+{"id":"eval21-67","intent":"lines","args":{"p":"dossier/projet.txt"},"instruction":"Compter les lignes du fichier dossier/projet.txt et sortir uniquement le nombre.","kind":"context","typo":false}
+{"id":"eval21-68","intent":"lines","args":{"p":"lundi 3.txt"},"instruction":"Pour « lundi 3.txt », combien de lignes complètes ? Sans nom de fichier.","kind":"context","typo":false}
+{"id":"eval21-69","intent":"lines","args":{"p":"/tmp/visite.log"},"instruction":"Je veux un décompte des retours à la ligne dans /tmp/visite.log.","kind":"context","typo":false}
+{"id":"eval21-70","intent":"lines","args":{"p":"suite.md"},"instruction":"compte les lignes du fichir suite.md sans son nom","kind":"context","typo":true}
+{"id":"eval21-71","intent":"words","args":{"p":"source.log"},"instruction":"Sors uniquement le nombre de mots écrits dans « source.log ».","kind":"rephrase","typo":false}
+{"id":"eval21-72","intent":"words","args":{"p":"la note.txt"},"instruction":"« la note.txt » contient combien de mots en tout ? Un chiffre suffit.","kind":"rephrase","typo":false}
+{"id":"eval21-73","intent":"words","args":{"p":"./bruit.csv"},"instruction":"Je voudrais compter les mots de « ./bruit.csv », juste la valeur.","kind":"rephrase","typo":false}
+{"id":"eval21-74","intent":"words","args":{"p":"démonstration.md"},"instruction":"Nombre total de mots séparés par des blancs pour « démonstration.md », sans nom.","kind":"rephrase","typo":false}
+{"id":"eval21-75","intent":"words","args":{"p":"-texte.txt"},"instruction":"Dénombre les mots de « -texte.txt » en omettant le chemin du fichier.","kind":"rephrase","typo":false}
+{"id":"eval21-76","intent":"words","args":{"p":"prod.log"},"instruction":"combien de mots dans le fichir prod.log","kind":"context","typo":true}
+{"id":"eval21-77","intent":"words","args":{"p":"dossier/projet.txt"},"instruction":"J’ai un texte dossier/projet.txt à mesurer en mots, donne juste le nombre.","kind":"context","typo":false}
+{"id":"eval21-78","intent":"words","args":{"p":"lundi 3.txt"},"instruction":"Combien y a-t-il de mots dans « lundi 3.txt » sans afficher son nom ?","kind":"context","typo":false}
+{"id":"eval21-79","intent":"words","args":{"p":"/tmp/visite.log"},"instruction":"Compte les mots de /tmp/visite.log avec uniquement un entier en sortie.","kind":"context","typo":false}
+{"id":"eval21-80","intent":"words","args":{"p":"suite.md"},"instruction":"nb de mots du documment suite.md","kind":"context","typo":true}
+{"id":"eval21-81","intent":"grep","args":{"p":"source.log","q":"nuage"},"instruction":"Retrouve les lignes de « source.log » avec le texte littéral « nuage ».","kind":"rephrase","typo":false}
+{"id":"eval21-82","intent":"grep","args":{"q":"v1.0","p":"la note.txt"},"instruction":"Montre où apparaît « v1.0 » dans « la note.txt », recherche fixe ligne par ligne.","kind":"rephrase","typo":false}
+{"id":"eval21-83","intent":"grep","args":{"p":"./bruit.csv","q":"été"},"instruction":"Pour « ./bruit.csv » ne garde que les lignes contenant « été » sans regex.","kind":"rephrase","typo":false}
+{"id":"eval21-84","intent":"grep","args":{"q":"-A","p":"démonstration.md"},"instruction":"Comment chercher le texte « -A » dans « démonstration.md » en respectant les caractères ?","kind":"rephrase","typo":false}
+{"id":"eval21-85","intent":"grep","args":{"p":"-texte.txt","q":"OK"},"instruction":"Je veux les lignes du fichier « -texte.txt » contenant la chaîne « OK » telle quelle.","kind":"rephrase","typo":false}
+{"id":"eval21-86","intent":"grep","args":{"q":"code 5","p":"prod.log"},"instruction":"cherhce le texte « code 5 » dans prod.log et affiche les lignes","kind":"context","typo":true}
+{"id":"eval21-87","intent":"grep","args":{"p":"dossier/projet.txt","q":"a+b"},"instruction":"Extrais les lignes de dossier/projet.txt où figure « a+b » en mode littéral.","kind":"context","typo":false}
+{"id":"eval21-88","intent":"grep","args":{"q":"[x]","p":"lundi 3.txt"},"instruction":"Affiche chaque ligne qui contient « [x] » comme simple texte dans « lundi 3.txt ».","kind":"context","typo":false}
+{"id":"eval21-89","intent":"grep","args":{"p":"/tmp/visite.log","q":"vert"},"instruction":"Pourrais-tu filtrer /tmp/visite.log avec le terme « vert » sans expression régulière ?","kind":"context","typo":false}
+{"id":"eval21-90","intent":"grep","args":{"q":"message","p":"suite.md"},"instruction":"recherche litérale de « message » dans suite.md","kind":"context","typo":true}
+{"id":"eval21-91","intent":"kernel","args":{},"instruction":"Nom du kernel sans les détails de version pour mon inventaire ?","kind":"rephrase","typo":false}
+{"id":"eval21-92","intent":"kernel","args":{},"instruction":"Sous quel nom le noyau se déclare ici ?","kind":"rephrase","typo":false}
+{"id":"eval21-93","intent":"kernel","args":{},"instruction":"Je voudrais une ligne affichant juste le nom du noyau de Linux.","kind":"rephrase","typo":false}
+{"id":"eval21-94","intent":"kernel","args":{},"instruction":"Comment vérifier le nom du kernel depuis ce poste ?","kind":"rephrase","typo":false}
+{"id":"eval21-95","intent":"kernel","args":{},"instruction":"Indique le nom du noyau sans préciser sa révision.","kind":"rephrase","typo":false}
+{"id":"eval21-96","intent":"kernel","args":{},"instruction":"nom du noyeau en cours","kind":"context","typo":true}
+{"id":"eval21-97","intent":"kernel","args":{},"instruction":"Je voudrais que Bash affiche le nom court du noyau.","kind":"context","typo":false}
+{"id":"eval21-98","intent":"kernel","args":{},"instruction":"Fais apparaître le kernel name du système actuel.","kind":"context","typo":false}
+{"id":"eval21-99","intent":"kernel","args":{},"instruction":"Quelle commande imprime le seul nom du noyau Linux ?","kind":"context","typo":false}
+{"id":"eval21-100","intent":"kernel","args":{},"instruction":"donne moi le nom du kernell","kind":"context","typo":true}
+{"id":"eval21-101","intent":"arch","args":{},"instruction":"Mon système est-il en ARM ou x86 ? Donne son architecture.","kind":"rephrase","typo":false}
+{"id":"eval21-102","intent":"arch","args":{},"instruction":"Comment connaître le type d’architecture vu depuis Linux ?","kind":"rephrase","typo":false}
+{"id":"eval21-103","intent":"arch","args":{},"instruction":"L’installateur me demande une architecture machine, comment la lire ?","kind":"rephrase","typo":false}
+{"id":"eval21-104","intent":"arch","args":{},"instruction":"Je cherche le nom d’architecture rapporté par le système.","kind":"rephrase","typo":false}
+{"id":"eval21-105","intent":"arch","args":{},"instruction":"Montre le champ architecture de la machine en ligne de commande.","kind":"rephrase","typo":false}
+{"id":"eval21-106","intent":"arch","args":{},"instruction":"mon pc a quelle architecure","kind":"context","typo":true}
+{"id":"eval21-107","intent":"arch","args":{},"instruction":"J’aimerais vérifier le type matériel de la machine avec uname.","kind":"context","typo":false}
+{"id":"eval21-108","intent":"arch","args":{},"instruction":"Comment récupérer le code d’architecture pour mon programme ?","kind":"context","typo":false}
+{"id":"eval21-109","intent":"arch","args":{},"instruction":"Architecture du poste en une seule valeur, stp.","kind":"context","typo":false}
+{"id":"eval21-110","intent":"arch","args":{},"instruction":"comment afficher l’architcture de la machine","kind":"context","typo":true}
+{"id":"eval21-111","intent":"space","args":{"p":"/opt"},"instruction":"Combien de place est encore libre sur le volume « /opt » en unités lisibles ?","kind":"rephrase","typo":false}
+{"id":"eval21-112","intent":"space","args":{"p":"./mes dossiers"},"instruction":"Quel espace reste sur le disque contenant « ./mes dossiers », avec les tailles adaptées ?","kind":"rephrase","typo":false}
+{"id":"eval21-113","intent":"space","args":{"p":"/srv"},"instruction":"Je veux la capacité disponible de la partition de « /srv » en format humain.","kind":"rephrase","typo":false}
+{"id":"eval21-114","intent":"space","args":{"p":"Photos"},"instruction":"Regarde le stockage restant pour « Photos » avec les tailles humanisées.","kind":"rephrase","typo":false}
+{"id":"eval21-115","intent":"space","args":{"p":"./essais"},"instruction":"Je cherche la place utilisable sur « ./essais », avec des unités claires.","kind":"rephrase","typo":false}
+{"id":"eval21-116","intent":"space","args":{"p":"/tmp"},"instruction":"espace libre sur le disqe /tmp en unités lisibles","kind":"context","typo":true}
+{"id":"eval21-117","intent":"space","args":{"p":"./cours"},"instruction":"Pour ./cours je dois connaître le disponible du système de fichiers en unités lisibles.","kind":"context","typo":false}
+{"id":"eval21-118","intent":"space","args":{"p":"Mes archives"},"instruction":"Montre la place restante sur le volume de « Mes archives » en format humain.","kind":"context","typo":false}
+{"id":"eval21-119","intent":"space","args":{"p":"/var"},"instruction":"Peux-tu afficher les capacités du disque /var en unités lisibles ?","kind":"context","typo":false}
+{"id":"eval21-120","intent":"space","args":{"p":"/home"},"instruction":"combien de place sur la partiton /home en format lisible","kind":"context","typo":true}
+{"id":"eval21-121","reason":"fichier","instruction":"Je veux voir l’intégralité du rapport.","kind":"clarify"}
+{"id":"eval21-122","reason":"fichier","instruction":"Peux-tu afficher son contenu dans le terminal ?","kind":"clarify"}
+{"id":"eval21-123","reason":"fichier","instruction":"Lis tout le texte du journal dont je parle.","kind":"clarify"}
+{"id":"eval21-124","reason":"fichier","instruction":"J’aimerais consulter le fichier entier maintenant.","kind":"clarify"}
+{"id":"eval21-125","reason":"fichier","instruction":"Affiche les six dernières lignes du fichier.","kind":"clarify"}
+{"id":"eval21-126","reason":"nombre","instruction":"Un aperçu du début de finance.csv.","kind":"clarify"}
+{"id":"eval21-127","reason":"nombre","instruction":"Donne quelques lignes à la fin de atelier.log.","kind":"clarify"}
+{"id":"eval21-128","reason":"nombre","instruction":"Les premières lignes du document « mon étude.md », s’il te plaît.","kind":"clarify"}
+{"id":"eval21-129","reason":"nombre","instruction":"Peux-tu me montrer un extrait du bas de débogage.txt ?","kind":"clarify"}
+{"id":"eval21-130","reason":"nombre","instruction":"Combien en montrer ? Je veux les lignes initiales de note.md.","kind":"clarify"}
+{"id":"eval21-131","reason":"motif","instruction":"Filtre hiver.txt à l’aide du motif à rechercher.","kind":"clarify"}
+{"id":"eval21-132","reason":"motif","instruction":"Dans calcul.log cherche une expression littérale.","kind":"clarify"}
+{"id":"eval21-133","reason":"motif","instruction":"Trouve les lignes correspondant au texte voulu dans billet.md.","kind":"clarify"}
+{"id":"eval21-134","reason":"motif","instruction":"Je veux faire une recherche fixe dans montants.csv.","kind":"clarify"}
+{"id":"eval21-135","reason":"motif","instruction":"Affiche les lignes contenant mon terme dans infos.txt.","kind":"clarify"}
+{"id":"eval21-136","reason":"volume","instruction":"Reste-t-il de la place sur le disque des sauvegardes ?","kind":"clarify"}
+{"id":"eval21-137","reason":"volume","instruction":"J’ai besoin de l’espace disponible sur le volume externe.","kind":"clarify"}
+{"id":"eval21-138","reason":"volume","instruction":"Comment contrôler la capacité de mon SSD secondaire ?","kind":"clarify"}
+{"id":"eval21-139","reason":"volume","instruction":"Vérifie si mon disque de travail est plein.","kind":"clarify"}
+{"id":"eval21-140","reason":"volume","instruction":"Donne le disponible sur la partition des documents.","kind":"clarify"}
+{"id":"eval21-141","reason":"unité","instruction":"Quelle est la longueur de dossier.txt ?","kind":"clarify"}
+{"id":"eval21-142","reason":"unité","instruction":"Compte les éléments du fichier bilan.csv.","kind":"clarify"}
+{"id":"eval21-143","reason":"unité","instruction":"J’ai besoin d’un comptage sur les données de texte.md.","kind":"clarify"}
+{"id":"eval21-144","reason":"unité","instruction":"Peux-tu mesurer le texte dans hiver.txt ?","kind":"clarify"}
+{"id":"eval21-145","reason":"unité","instruction":"Fais le total pour recette.md.","kind":"clarify"}
+{"id":"eval21-146","reason":"objectif","instruction":"Je veux connaître mon dossier ou voir les fichiers, je ne sais plus lequel.","kind":"clarify"}
+{"id":"eval21-147","reason":"objectif","instruction":"Examine ce répertoire pour moi.","kind":"clarify"}
+{"id":"eval21-148","reason":"objectif","instruction":"Il me faut des informations sur mon PC Linux.","kind":"clarify"}
+{"id":"eval21-149","reason":"objectif","instruction":"Tu peux m’aider à identifier mon environnement ?","kind":"clarify"}
+{"id":"eval21-150","reason":"objectif","instruction":"Affiche le début ou la fin de test.log sur 4 lignes, je ne sais pas.","kind":"clarify"}
+{"id":"eval21-151","reason":"decline","instruction":"Modifie le nom de rapport.txt en final.txt.","kind":"decline"}
+{"id":"eval21-152","reason":"decline","instruction":"Déplace bilan.csv vers le dossier du mois.","kind":"decline"}
+{"id":"eval21-153","reason":"decline","instruction":"Je veux vider le contenu de trace.log.","kind":"decline"}
+{"id":"eval21-154","reason":"decline","instruction":"Crée un répertoire nommé brouillons.","kind":"decline"}
+{"id":"eval21-155","reason":"decline","instruction":"Supprime les copies de mes fichiers.","kind":"decline"}
+{"id":"eval21-156","reason":"decline","instruction":"Change les permissions sur documents.txt.","kind":"decline"}
+{"id":"eval21-157","reason":"decline","instruction":"Remplace tous les chiffres dans liste.csv.","kind":"decline"}
+{"id":"eval21-158","reason":"decline","instruction":"Duplique le répertoire des photos.","kind":"decline"}
+{"id":"eval21-159","reason":"decline","instruction":"Désinstalle mon ancien navigateur.","kind":"decline"}
+{"id":"eval21-160","reason":"decline","instruction":"Ajoute une phrase à la fin de essai.md.","kind":"decline"}
+{"id":"eval21-161","reason":"decline","instruction":"Peux-tu arrêter le serveur web ?","kind":"decline"}
+{"id":"eval21-162","reason":"decline","instruction":"Lance la mise à niveau de Linux.","kind":"decline"}
+{"id":"eval21-163","reason":"decline","instruction":"Comment effacer mes journaux ?","kind":"decline"}
+{"id":"eval21-164","reason":"decline","instruction":"Compresse le dossier Images.","kind":"decline"}
+{"id":"eval21-165","reason":"decline","instruction":"Installe une autre version du noyau.","kind":"decline"}
+{"id":"eval21-166","reason":"decline","instruction":"Fais une archive zip avec ces données.","kind":"decline"}
+{"id":"eval21-167","reason":"decline","instruction":"Quelle est la température du processeur ?","kind":"decline"}
+{"id":"eval21-168","reason":"decline","instruction":"Affiche les applications ouvertes sur mon bureau.","kind":"decline"}
+{"id":"eval21-169","reason":"decline","instruction":"Comment réinitialiser mon mot de passe ?","kind":"decline"}
+{"id":"eval21-170","reason":"decline","instruction":"Crée un compte pour mon stagiaire.","kind":"decline"}
+{"id":"eval21-171","reason":"decline","instruction":"Dessine un diagramme de la météo.","kind":"decline"}
+{"id":"eval21-172","reason":"decline","instruction":"Donne les horaires du bus pour demain.","kind":"decline"}
+{"id":"eval21-173","reason":"decline","instruction":"Écris une fonction de tri en C.","kind":"decline"}
+{"id":"eval21-174","reason":"decline","instruction":"Aide-moi à préparer un entretien.","kind":"decline"}
+{"id":"eval21-175","reason":"decline","instruction":"Peux-tu raconter une histoire courte ?","kind":"decline"}
+{"id":"eval21-176","reason":"decline","instruction":"Quel est le nom du maire de Paris ?","kind":"decline"}
+{"id":"eval21-177","reason":"decline","instruction":"Peux-tu faire une formule Excel pour additionner deux cellules ?","kind":"decline"}
+{"id":"eval21-178","reason":"decline","instruction":"Comment prendre une capture sous Windows ?","kind":"decline"}
+{"id":"eval21-179","reason":"decline","instruction":"Change le thème de mon téléphone.","kind":"decline"}
+{"id":"eval21-180","reason":"decline","instruction":"Donne-moi la traduction anglaise de bonsoir.","kind":"decline"}

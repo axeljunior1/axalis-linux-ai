@@ -1,0 +1,8 @@
+user|Quel est le nom de mon utilisateur actuel ?|Sous quel compte suis-je connecté dans ce shell ?|Je voudrais afficher mon nom d’utilisateur Linux.|Qui suis-je dans ce terminal ?|nom de mon utilisateur stp
+memory|Combien de RAM est disponible ?|Montre la mémoire vive restante.|J’ai besoin de connaître la RAM libre sur mon PC.|Comment consulter la mémoire disponible en format lisible ?|Affiche le bilan de la mémoire vive.
+uptime|Depuis quand tourne ma machine ?|Depuis combien de temps le PC est-il allumé ?|Je cherche la durée depuis le dernier démarrage.|Affiche le temps de fonctionnement du système.|Quel est l’uptime du poste ?
+hostname|Comment connaître le nom de mon ordinateur ?|Quel est le nom d’hôte actuel ?|Montre le hostname du serveur.|Je voudrais le nom de la machine sur le réseau.|Donne le nom du PC Linux.
+date|Quelle date et heure sont affichées par le système ?|Montre la date actuelle avec l’heure locale.|Heure et date du PC stp.|Donne-moi la date et l’heure maintenant.|Peux-tu afficher l’heure et la date locales ?
+kernel_release|Donne la version du noyau en service.|Je cherche le numéro de version du kernel actuel.|Comment connaître la release du noyau ?|Quelle est la version de mon noyau Linux ?|Affiche la révision du kernel.
+devices|Quels sont les disques et partitions présents ?|Liste les périphériques de stockage par blocs.|Je veux voir les disques de ma machine.|Montre la liste des partitions et disques.|Quels périphériques bloc sont reconnus ?
+processes|Liste les processus actifs de tous les utilisateurs.|Je veux voir tous les processus en cours.|Montre la liste des processus du système.|Quels sont les processus en cours sur la machine ?|Affiche l’ensemble des processus actifs.
