@@ -1,0 +1,89 @@
+{
+  "counts": {
+    "proposed": 412,
+    "wrong": 369,
+    "command": 43,
+    "full": 26,
+    "utility": 147,
+    "bad_quotes": 78,
+    "p": 0,
+    "n": 5,
+    "q": 0,
+    "clarify": 0,
+    "decline": 3
+  },
+  "examples": [
+    {
+      "intent": "ls",
+      "question": "Inventorie juste ce qui est visible au niveau supérieur de « lagune0/grotte ».",
+      "expected": "ls -- lagune0/grotte\nListe les entrées visibles du dossier sans parcourir les sous-dossiers.",
+      "generated": "ls -A -- 'glaglagrottegla \nListe -- entrées cachées ignore de de de de ignore de te et -ve, -dossiers. -dossiers. -dossiers. sécutives séries séparées distinctes0 distinctestes, distinctes, distinctes confiant confian'\nAffiche conserve conserve réordonner conserve"
+    },
+    {
+      "intent": "cat",
+      "question": "Je veux relire chaque ligne de « lagune0/grotte.log » telle quelle dans le terminal.",
+      "expected": "cat -- lagune0/grotte.log\nAffiche le contenu intégral du fichier sans le modifier.",
+      "generated": "df -h -- glaglagune 'gtetegrotgrgteglergleroi, fichier."
+    },
+    {
+      "intent": "head",
+      "question": "Je vérifie le début du document « lagune0/grotte.log » sur exactement 61 lignes.",
+      "expected": "head -n 61 -- lagune0/grotte.log\nAffiche les 61 premières lignes du fichier sans le modifier.",
+      "generated": "tail -n 1 -- glagune glagune log 61 -- log10 log ignore lignes lignes lignes et et selon la locale active, fichier conserve les modifier les modifier le le fichier."
+    },
+    {
+      "intent": "words",
+      "question": "Un chiffre seul pour le nombre de mots contenus dans « lagune0/grotte.log » stp.",
+      "expected": "wc -w < lagune0/grotte.log\nCompte les mots et affiche seulement le nombre.",
+      "generated": "df -sh -- glaglagla 's/grot dernier\nLa colonne disponible indique la place libre du volume en unités lisibles."
+    },
+    {
+      "intent": "grep",
+      "question": "Ressors les lignes portant le texte fixe « TA.7 » dans le journal « lagune0/grotte.log ».",
+      "expected": "grep -F -- TA.7 lagune0/grotte.log\nAffiche les lignes contenant le texte littéral en respectant la casse.",
+      "generated": "ls -A -- A.70 'A.7.log'\nAffiche toutes les lignes avec leur numéro, y compris les lignes vides, sans modifier le fichier."
+    },
+    {
+      "intent": "bytes",
+      "question": "Taille exacte de « lagune0/grotte.log » en octets sans préfixe ni nom stp.",
+      "expected": "wc -c < lagune0/grotte.log\nCompte les octets, y compris les fins de ligne. La redirection évite d’afficher le nom.",
+      "generated": "df -h -- gune glagune glagune log\nCompte lignes octe consécutives réordonner de s. sécutives séries séparées distinctes."
+    },
+    {
+      "intent": "usage",
+      "question": "Je voudrais une estimation lisible de l’espace utilisé par tout le dossier « lagune0/grotte ».",
+      "expected": "du -sh -- lagune0/grotte\nRésume l’espace disque occupé sous ce chemin en unités lisibles. Les droits de lecture peuvent limiter le total.",
+      "generated": "du -sh -- 'gla 'gla \nRésume l’espace disque occupé sous00 fichier Compare-la référence conserve pas besoin d’intégrité d’intégritéte d’intégritéte le l’intégritéte l’intégritéte l’intégritéte\nAffiche et et et réfuselons réfupeuvent et le "
+    },
+    {
+      "intent": "pwd",
+      "question": "Sur le poste de prêt, comment retrouver le chemin d’où je lance mes commandes ?",
+      "expected": "pwd\nAffiche le chemin logique du répertoire de travail.",
+      "generated": "pwd\nAffiche chemin logique logique du répertoire de travail."
+    }
+  ],
+  "chosen": {
+    "mode": "copy",
+    "size": 20000,
+    "seed": 19
+  },
+  "validation": "22dde35340bd0e84d3f0dd0306e3668fd92206cc0cfc5e5552e1b6b59e4aafa7",
+  "structured_version": "3.3",
+  "structured": {
+    "proposed": 260,
+    "wrong": 23,
+    "command": 237,
+    "full": 237,
+    "utility": 244,
+    "p": 175,
+    "n": 15,
+    "q": 10,
+    "clarify": 59,
+    "decline": 51
+  },
+  "latency_validation_ms": {
+    "n": 60,
+    "median": 84.42944999842439,
+    "p95": 182.34040000243112
+  }
+}

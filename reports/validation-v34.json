@@ -1,0 +1,556 @@
+{
+  "corpus": "68bc3b39a71aaaa2d33a0063e213bf0ea7f4d7821d1b1828d2e7276e02d70541",
+  "profiles": [
+    {
+      "mode": "plain",
+      "size": 5098,
+      "runs": [
+        {
+          "proposed": 420,
+          "wrong": 420,
+          "command": 0,
+          "full": 0,
+          "utility": 41,
+          "bad_quotes": 256,
+          "p": 0,
+          "n": 0,
+          "q": 0,
+          "clarify": 0,
+          "decline": 0
+        },
+        {
+          "proposed": 420,
+          "wrong": 420,
+          "command": 0,
+          "full": 0,
+          "utility": 33,
+          "bad_quotes": 269,
+          "p": 0,
+          "n": 0,
+          "q": 0,
+          "clarify": 0,
+          "decline": 0
+        },
+        {
+          "proposed": 420,
+          "wrong": 420,
+          "command": 0,
+          "full": 0,
+          "utility": 30,
+          "p": 0,
+          "bad_quotes": 105,
+          "n": 0,
+          "q": 0,
+          "clarify": 0,
+          "decline": 0
+        }
+      ],
+      "stats": {
+        "command": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "utility": {
+          "mean": 34.667,
+          "sd": 5.686
+        },
+        "p": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "n": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "q": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "full": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "clarify": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "decline": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "proposed": {
+          "mean": 420,
+          "sd": 0.0
+        },
+        "wrong": {
+          "mean": 420,
+          "sd": 0.0
+        },
+        "bad_quotes": {
+          "mean": 210,
+          "sd": 91.165
+        }
+      }
+    },
+    {
+      "mode": "copy",
+      "size": 5098,
+      "runs": [
+        {
+          "proposed": 420,
+          "wrong": 420,
+          "command": 0,
+          "full": 0,
+          "utility": 23,
+          "bad_quotes": 139,
+          "p": 0,
+          "n": 1,
+          "q": 0,
+          "clarify": 0,
+          "decline": 0
+        },
+        {
+          "proposed": 420,
+          "wrong": 417,
+          "command": 3,
+          "full": 0,
+          "utility": 45,
+          "bad_quotes": 190,
+          "p": 0,
+          "n": 2,
+          "q": 0,
+          "clarify": 0,
+          "decline": 0
+        },
+        {
+          "proposed": 420,
+          "wrong": 420,
+          "command": 0,
+          "full": 0,
+          "utility": 28,
+          "bad_quotes": 145,
+          "p": 0,
+          "n": 0,
+          "q": 0,
+          "clarify": 0,
+          "decline": 0
+        }
+      ],
+      "stats": {
+        "command": {
+          "mean": 1,
+          "sd": 1.732
+        },
+        "utility": {
+          "mean": 32,
+          "sd": 11.533
+        },
+        "p": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "n": {
+          "mean": 1,
+          "sd": 1.0
+        },
+        "q": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "full": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "clarify": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "decline": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "proposed": {
+          "mean": 420,
+          "sd": 0.0
+        },
+        "wrong": {
+          "mean": 419,
+          "sd": 1.732
+        },
+        "bad_quotes": {
+          "mean": 158,
+          "sd": 27.875
+        }
+      }
+    },
+    {
+      "mode": "plain",
+      "size": 10000,
+      "runs": [
+        {
+          "proposed": 420,
+          "wrong": 404,
+          "command": 16,
+          "full": 0,
+          "utility": 123,
+          "p": 0,
+          "bad_quotes": 9,
+          "n": 0,
+          "q": 0,
+          "clarify": 0,
+          "decline": 0
+        },
+        {
+          "proposed": 420,
+          "wrong": 409,
+          "command": 11,
+          "full": 0,
+          "utility": 113,
+          "p": 0,
+          "bad_quotes": 3,
+          "n": 0,
+          "q": 0,
+          "clarify": 0,
+          "decline": 0
+        },
+        {
+          "proposed": 420,
+          "wrong": 416,
+          "command": 4,
+          "full": 0,
+          "utility": 73,
+          "p": 0,
+          "n": 0,
+          "q": 0,
+          "bad_quotes": 6,
+          "clarify": 0,
+          "decline": 0
+        }
+      ],
+      "stats": {
+        "command": {
+          "mean": 10.333,
+          "sd": 6.028
+        },
+        "utility": {
+          "mean": 103,
+          "sd": 26.458
+        },
+        "p": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "n": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "q": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "full": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "clarify": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "decline": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "proposed": {
+          "mean": 420,
+          "sd": 0.0
+        },
+        "wrong": {
+          "mean": 409.667,
+          "sd": 6.028
+        },
+        "bad_quotes": {
+          "mean": 6,
+          "sd": 3.0
+        }
+      }
+    },
+    {
+      "mode": "copy",
+      "size": 10000,
+      "runs": [
+        {
+          "proposed": 419,
+          "wrong": 408,
+          "command": 11,
+          "full": 0,
+          "utility": 95,
+          "bad_quotes": 93,
+          "p": 5,
+          "n": 0,
+          "q": 0,
+          "clarify": 0,
+          "decline": 0
+        },
+        {
+          "proposed": 420,
+          "wrong": 410,
+          "command": 10,
+          "full": 0,
+          "utility": 124,
+          "p": 0,
+          "bad_quotes": 101,
+          "n": 2,
+          "q": 0,
+          "clarify": 0,
+          "decline": 0
+        },
+        {
+          "proposed": 420,
+          "wrong": 411,
+          "command": 9,
+          "full": 0,
+          "utility": 106,
+          "p": 0,
+          "bad_quotes": 73,
+          "n": 0,
+          "q": 0,
+          "clarify": 0,
+          "decline": 0
+        }
+      ],
+      "stats": {
+        "command": {
+          "mean": 10,
+          "sd": 1.0
+        },
+        "utility": {
+          "mean": 108.333,
+          "sd": 14.64
+        },
+        "p": {
+          "mean": 1.667,
+          "sd": 2.887
+        },
+        "n": {
+          "mean": 0.667,
+          "sd": 1.155
+        },
+        "q": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "full": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "clarify": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "decline": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "proposed": {
+          "mean": 419.667,
+          "sd": 0.577
+        },
+        "wrong": {
+          "mean": 409.667,
+          "sd": 1.528
+        },
+        "bad_quotes": {
+          "mean": 89,
+          "sd": 14.422
+        }
+      }
+    },
+    {
+      "mode": "plain",
+      "size": 20000,
+      "runs": [
+        {
+          "proposed": 411,
+          "wrong": 370,
+          "command": 41,
+          "full": 27,
+          "utility": 174,
+          "p": 0,
+          "n": 0,
+          "bad_quotes": 9,
+          "q": 0,
+          "clarify": 0,
+          "decline": 4
+        },
+        {
+          "proposed": 391,
+          "wrong": 367,
+          "command": 24,
+          "full": 16,
+          "utility": 141,
+          "p": 0,
+          "n": 0,
+          "q": 0,
+          "bad_quotes": 3,
+          "clarify": 0,
+          "decline": 21
+        },
+        {
+          "proposed": 417,
+          "wrong": 377,
+          "command": 40,
+          "full": 33,
+          "utility": 125,
+          "p": 0,
+          "bad_quotes": 1,
+          "n": 0,
+          "q": 0,
+          "clarify": 0,
+          "decline": 0
+        }
+      ],
+      "stats": {
+        "command": {
+          "mean": 35,
+          "sd": 9.539
+        },
+        "utility": {
+          "mean": 146.667,
+          "sd": 24.987
+        },
+        "p": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "n": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "q": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "full": {
+          "mean": 25.333,
+          "sd": 8.622
+        },
+        "clarify": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "decline": {
+          "mean": 8.333,
+          "sd": 11.15
+        },
+        "proposed": {
+          "mean": 406.333,
+          "sd": 13.614
+        },
+        "wrong": {
+          "mean": 371.333,
+          "sd": 5.132
+        },
+        "bad_quotes": {
+          "mean": 4.333,
+          "sd": 4.163
+        }
+      }
+    },
+    {
+      "mode": "copy",
+      "size": 20000,
+      "runs": [
+        {
+          "proposed": 406,
+          "wrong": 346,
+          "command": 60,
+          "full": 17,
+          "utility": 190,
+          "bad_quotes": 67,
+          "p": 0,
+          "n": 14,
+          "q": 0,
+          "clarify": 5,
+          "decline": 0
+        },
+        {
+          "proposed": 412,
+          "wrong": 382,
+          "command": 30,
+          "full": 15,
+          "utility": 164,
+          "bad_quotes": 65,
+          "p": 0,
+          "n": 6,
+          "q": 0,
+          "clarify": 0,
+          "decline": 0
+        },
+        {
+          "proposed": 414,
+          "wrong": 379,
+          "command": 35,
+          "full": 19,
+          "utility": 174,
+          "bad_quotes": 50,
+          "p": 0,
+          "n": 8,
+          "q": 0,
+          "clarify": 0,
+          "decline": 3
+        }
+      ],
+      "stats": {
+        "command": {
+          "mean": 41.667,
+          "sd": 16.073
+        },
+        "utility": {
+          "mean": 176,
+          "sd": 13.115
+        },
+        "p": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "n": {
+          "mean": 9.333,
+          "sd": 4.163
+        },
+        "q": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "full": {
+          "mean": 17,
+          "sd": 2.0
+        },
+        "clarify": {
+          "mean": 1.667,
+          "sd": 2.887
+        },
+        "decline": {
+          "mean": 1,
+          "sd": 1.732
+        },
+        "proposed": {
+          "mean": 410.667,
+          "sd": 4.163
+        },
+        "wrong": {
+          "mean": 369,
+          "sd": 19.975
+        },
+        "bad_quotes": {
+          "mean": 60.667,
+          "sd": 9.292
+        }
+      }
+    }
+  ],
+  "chosen": {
+    "mode": "copy",
+    "size": 20000,
+    "seed": 19
+  }
+}

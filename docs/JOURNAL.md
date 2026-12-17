@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-17 · Bilan V3.4
+
+Six entraînements à budget apparié. Aucun chemin exact au test pour le Transformer avec copie. Moteurs existants conservés, priorité aux segments entiers. [Résultats et protocole](V34_RESULTATS.md).
+
 ## 2026-12-17 · Priorité au Transformer
 
 Mémoire différée. Le profil de 3,49 millions prend 505 s contre 113 s pour le micro sans gain sur les commandes exactes. [Cadre V3.4](V34.md) pour isoler les effets des données, de la copie et de la taille.

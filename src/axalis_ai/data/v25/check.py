@@ -37,7 +37,7 @@ def checked(row):
 
 def fixture(p, pattern):
     lines = ["Zulu", "été matin", "été matin", "Alpha", "Zulu", "motif "+pattern]
-    lines += [f"entrée {i}" for i in range(40)]
+    lines += [f"entrée {i}" for i in range(100)]
     content = "\n".join(lines)+"\n"
     blob = content.encode()
     directory, name = p.split("/")

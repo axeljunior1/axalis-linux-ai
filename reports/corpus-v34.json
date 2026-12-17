@@ -1,0 +1,40 @@
+{
+  "source": "64d74296d26c0de0ce7ebf8a36d77843cdd08587cfc14a419023f05720483f24",
+  "extra": "f1671ceae89ca58722fc3e59bfb40bce386cb54e05fa16ffa069a6954737576e",
+  "bpe": "9af61c5e6a7ed716eacebd04af871ccdac2efa71b754c76a5e13956ed7933f44",
+  "train": {
+    "sha": "9db038462e6b697fe52e6c847821d6f3c6576b2a49b1192a489e722543e0b8a0",
+    "rows": 20000,
+    "groups": 566,
+    "kinds": {
+      "command": 19670,
+      "clarify": 180,
+      "decline": 150
+    }
+  },
+  "validation": {
+    "sha": "539c4288c1cf4f6d82b96bd0f9f37aac8d72a66f05db10817ec9ed0772e07829",
+    "rows": 420,
+    "groups": 84,
+    "kinds": {
+      "command": 300,
+      "clarify": 60,
+      "decline": 60
+    }
+  },
+  "test": {
+    "sha": "d01dffc7c56acf6a7a11dc3a34a5de0506cd8edee77376dd023dd92fd7a6017e",
+    "rows": 420,
+    "groups": 84,
+    "kinds": {
+      "command": 300,
+      "clarify": 60,
+      "decline": 60
+    }
+  },
+  "tokens": {
+    "5098": 454564,
+    "10000": 926400,
+    "20000": 1890509
+  }
+}

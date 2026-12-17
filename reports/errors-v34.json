@@ -1,0 +1,55 @@
+{
+  "chosen": {
+    "mode": "copy",
+    "size": 20000,
+    "seed": 19
+  },
+  "counts": {
+    "fixed": {
+      "utility": 56,
+      "exact": 35,
+      "options_or_format": 18,
+      "syntax": 1
+    },
+    "variable": {
+      "syntax": 36,
+      "path": 84,
+      "utility": 70
+    }
+  },
+  "paths": {
+    "literal_substring": 0,
+    "invalid_utf8": 1,
+    "quoted_expected": 133
+  },
+  "samples": {
+    "variable-syntax": {
+      "expected": "ls -- estuaire0/porte",
+      "generated": "ls -- 'es/portetadonnéesporte"
+    },
+    "variable-path": {
+      "expected": "ls -- 'estuaire1/bilan nord'",
+      "generated": "ls -- 'es/bilan premier visibles '"
+    },
+    "variable-utility": {
+      "expected": "cat -- estuaire0/porte.txt",
+      "generated": "basename -sha -- es/porte.txt"
+    },
+    "fixed-utility": {
+      "expected": "pwd",
+      "generated": "ls -- ' ' '’vérifier'"
+    },
+    "fixed-exact": {
+      "expected": "pwd",
+      "generated": "pwd"
+    },
+    "fixed-options_or_format": {
+      "expected": "free -h",
+      "generated": "free -sh"
+    },
+    "fixed-syntax": {
+      "expected": "free -h",
+      "generated": "free -stat -- 'inerer vimoi"
+    }
+  }
+}
