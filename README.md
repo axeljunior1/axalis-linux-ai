@@ -1,5 +1,7 @@
 # AXALIS Linux AI
 
+**[V2.5 · Corpus et vérifications](docs/V25.md)**
+
 **[Hybride V2.1 · Résultats et limites](docs/V21.md)** · **[Feuille de route validée](docs/FEUILLE_DE_ROUTE.md)**
 
 20 intentions de consultation dans le mode hybride. Le mode neuronal reste en V2. Les données de test sont synthétiques.

@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-17 · Données V2.5
+
+Séparation par scénarios pour préparer une comparaison des modèles sur les mêmes exemples. Références externes hors entraînement. 5 098 exemples train et 5 027 commandes distinctes vérifiées sur les trois lots. 49 tests réussis. [Méthode et preuves](V25.md).
+
 ## 2026-12-17 · Hybride V2.1
 
 [Plan validé](FEUILLE_DE_ROUTE.md) et [bilan des deux lots](V21.md). 20 intentions et guide mis à jour. Transformer V2 conservé. Les essais manuels restent séparés des cas synthétiques.

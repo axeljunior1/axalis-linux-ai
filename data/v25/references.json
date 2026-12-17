@@ -1,0 +1,375 @@
+[
+  {
+    "file": "bash.html",
+    "url": "https://www.gnu.org/software/bash/manual/html_node/Bourne-Shell-Builtins.html",
+    "revision": "Bash 5.3",
+    "author": "Free Software Foundation, Inc.",
+    "license": "GFDL-1.3-or-later (voir mentions de la page)",
+    "fetched": "2026-12-17",
+    "sha256": "db00db487e3090307949707c4880e7a1037479f3ef7ea80f7615b6a6fb28e98e",
+    "bytes": 42257,
+    "use": "reference_only",
+    "options": {
+      "pwd": [
+        "-L",
+        "-P"
+      ]
+    }
+  },
+  {
+    "file": "bash-license.html",
+    "url": "https://www.gnu.org/software/bash/manual/html_node/Introduction.html",
+    "revision": "Bash 5.3",
+    "author": "Free Software Foundation, Inc.",
+    "license": "GFDL-1.3-or-later (voir mentions de la page)",
+    "fetched": "2026-12-17",
+    "sha256": "3d98cdc7f9c2bb50335bc070016ea04b63f3c4fa09fe0660e14f8effc32f5905",
+    "bytes": 2540,
+    "use": "reference_only",
+    "options": {}
+  },
+  {
+    "file": "coreutils.html",
+    "url": "https://www.gnu.org/software/coreutils/manual/html_node/head-invocation.html",
+    "revision": "Coreutils 9.12",
+    "author": "Free Software Foundation, Inc.",
+    "license": "GFDL-1.3-or-later (voir mentions de la page)",
+    "fetched": "2026-12-17",
+    "sha256": "c67bf0ff31c91b8ef4841acd242e1f520e9d0b0d1c862ee50454e8380051aa86",
+    "bytes": 9913,
+    "use": "reference_only",
+    "options": {
+      "head": [
+        "--lines",
+        "--bytes",
+        "--quiet",
+        "--verbose"
+      ]
+    }
+  },
+  {
+    "file": "gnu-license.html",
+    "url": "https://www.gnu.org/software/coreutils/manual/html_node/index.html",
+    "revision": "Coreutils 9.12",
+    "author": "Free Software Foundation, Inc.",
+    "license": "GFDL-1.3-or-later (voir mentions de la page)",
+    "fetched": "2026-12-17",
+    "sha256": "255c961dca4bbefef897acc81bbaab5dbebb1126c61393bf2ceee7e6ec4dfee6",
+    "bytes": 46537,
+    "use": "reference_only",
+    "options": {}
+  },
+  {
+    "file": "debian-head.html",
+    "url": "https://manpages.debian.org/bookworm/coreutils/head.1.en.html",
+    "revision": "Debian bookworm, coreutils 9.1",
+    "author": "Free Software Foundation, Inc.",
+    "license": "GPL-3.0-or-later (page head)",
+    "fetched": "2026-12-17",
+    "sha256": "2098eb0fd06b6ada520cf17ca0aa842524abef29894e9ac1469acefb76cba243",
+    "bytes": 23821,
+    "use": "reference_only",
+    "options": {
+      "head": [
+        "--lines",
+        "--bytes",
+        "--quiet",
+        "--verbose"
+      ]
+    }
+  },
+  {
+    "file": "tldr-license.md",
+    "url": "https://raw.githubusercontent.com/tldr-pages/tldr/351b676082e45e45752d2cdc1b5b65f261caf9c1/LICENSE.md",
+    "revision": "351b676082e45e45752d2cdc1b5b65f261caf9c1",
+    "author": "tldr-pages team et contributeurs",
+    "license": "CC-BY-4.0",
+    "fetched": "2026-12-17",
+    "sha256": "826498c9793c53709035760c33bd6681e48380d34031320447febe675420ef4d",
+    "bytes": 1572,
+    "use": "reference_only",
+    "options": {}
+  },
+  {
+    "file": "tldr-head.md",
+    "url": "https://raw.githubusercontent.com/tldr-pages/tldr/351b676082e45e45752d2cdc1b5b65f261caf9c1/pages/common/head.md",
+    "revision": "351b676082e45e45752d2cdc1b5b65f261caf9c1",
+    "author": "tldr-pages team et contributeurs",
+    "license": "CC-BY-4.0",
+    "fetched": "2026-12-17",
+    "sha256": "588ee6ce82a841a3941f6539ad1d12224fbc301377fd495a5403d43650fc4a6f",
+    "bytes": 171,
+    "use": "reference_only",
+    "options": {
+      "head": [
+        "-n"
+      ]
+    }
+  },
+  {
+    "file": "tldr-tail.md",
+    "url": "https://raw.githubusercontent.com/tldr-pages/tldr/351b676082e45e45752d2cdc1b5b65f261caf9c1/pages/common/tail.md",
+    "revision": "351b676082e45e45752d2cdc1b5b65f261caf9c1",
+    "author": "tldr-pages team et contributeurs",
+    "license": "CC-BY-4.0",
+    "fetched": "2026-12-17",
+    "sha256": "b208bcdcfdd66475cb10dcc10e568dcd66ccca2d1f9d2f5eb6fad27b7c84e40d",
+    "bytes": 1022,
+    "use": "reference_only",
+    "options": {
+      "tail": [
+        "--bytes",
+        "--follow",
+        "--lines",
+        "--retry",
+        "--sleep-interval",
+        "-F",
+        "-c",
+        "-f",
+        "-n",
+        "-s"
+      ]
+    }
+  },
+  {
+    "file": "tldr-wc.md",
+    "url": "https://raw.githubusercontent.com/tldr-pages/tldr/351b676082e45e45752d2cdc1b5b65f261caf9c1/pages/common/wc.md",
+    "revision": "351b676082e45e45752d2cdc1b5b65f261caf9c1",
+    "author": "tldr-pages team et contributeurs",
+    "license": "CC-BY-4.0",
+    "fetched": "2026-12-17",
+    "sha256": "97c17362b5ccfaea4084384f44e827bcae39b9abfcdcf4ef32b77a0059d3d5a3",
+    "bytes": 651,
+    "use": "reference_only",
+    "options": {
+      "wc": [
+        "--bytes",
+        "--chars",
+        "--lines",
+        "--max-line-length",
+        "--words",
+        "-L",
+        "-c",
+        "-l",
+        "-m",
+        "-w"
+      ]
+    }
+  },
+  {
+    "file": "tldr-ls.md",
+    "url": "https://raw.githubusercontent.com/tldr-pages/tldr/351b676082e45e45752d2cdc1b5b65f261caf9c1/pages/common/ls.md",
+    "revision": "351b676082e45e45752d2cdc1b5b65f261caf9c1",
+    "author": "tldr-pages team et contributeurs",
+    "license": "CC-BY-4.0",
+    "fetched": "2026-12-17",
+    "sha256": "395310868c4285d93a087111cf3f274c98a22e2662728d5ff205dac83a5cc1c1",
+    "bytes": 914,
+    "use": "reference_only",
+    "options": {
+      "ls": [
+        "--all",
+        "--classify",
+        "--directory",
+        "--human-readable",
+        "--recursive",
+        "--reverse",
+        "-F",
+        "-a",
+        "-d",
+        "-l",
+        "-lS",
+        "-lSR",
+        "-la",
+        "-lh",
+        "-lt",
+        "-ltr"
+      ]
+    }
+  },
+  {
+    "file": "tldr-cut.md",
+    "url": "https://raw.githubusercontent.com/tldr-pages/tldr/351b676082e45e45752d2cdc1b5b65f261caf9c1/pages/common/cut.md",
+    "revision": "351b676082e45e45752d2cdc1b5b65f261caf9c1",
+    "author": "tldr-pages team et contributeurs",
+    "license": "CC-BY-4.0",
+    "fetched": "2026-12-17",
+    "sha256": "d261706af1c6f28d4ab0cd5ab1860438867cb6721329c75692fb43fe6b47bd2e",
+    "bytes": 1164,
+    "use": "reference_only",
+    "options": {
+      "cut": [
+        "--characters",
+        "--fields",
+        "-c",
+        "-f"
+      ]
+    }
+  },
+  {
+    "file": "tldr-sort.md",
+    "url": "https://raw.githubusercontent.com/tldr-pages/tldr/351b676082e45e45752d2cdc1b5b65f261caf9c1/pages/common/sort.md",
+    "revision": "351b676082e45e45752d2cdc1b5b65f261caf9c1",
+    "author": "tldr-pages team et contributeurs",
+    "license": "CC-BY-4.0",
+    "fetched": "2026-12-17",
+    "sha256": "bbc4e37bdef48f92c9ff57c641f0040821445d82bf9abc89232a4e6b2f5f9d4a",
+    "bytes": 1141,
+    "use": "reference_only",
+    "options": {
+      "sort": [
+        "--field-separator",
+        "--ignore-case",
+        "--key",
+        "--numeric-sort",
+        "--output",
+        "--reverse",
+        "--unique",
+        "-f",
+        "-k",
+        "-n",
+        "-o",
+        "-r",
+        "-t",
+        "-u"
+      ]
+    }
+  },
+  {
+    "file": "tldr-grep.md",
+    "url": "https://raw.githubusercontent.com/tldr-pages/tldr/351b676082e45e45752d2cdc1b5b65f261caf9c1/pages/common/grep.md",
+    "revision": "351b676082e45e45752d2cdc1b5b65f261caf9c1",
+    "author": "tldr-pages team et contributeurs",
+    "license": "CC-BY-4.0",
+    "fetched": "2026-12-17",
+    "sha256": "52d86623fb673a28c25fc775fdfaa4b4776031ff5db53f3ab2ae220d90b74916",
+    "bytes": 1333,
+    "use": "reference_only",
+    "options": {
+      "grep": [
+        "--after-context",
+        "--before-context",
+        "--binary-files",
+        "--color",
+        "--context",
+        "--extended-regexp",
+        "--fixed-strings",
+        "--ignore-case",
+        "--line-number",
+        "--only-matching",
+        "--recursive",
+        "--with-filename",
+        "-Ei",
+        "-F",
+        "-Hn",
+        "-o",
+        "-rI"
+      ]
+    }
+  },
+  {
+    "file": "tldr-du.md",
+    "url": "https://raw.githubusercontent.com/tldr-pages/tldr/351b676082e45e45752d2cdc1b5b65f261caf9c1/pages/common/du.md",
+    "revision": "351b676082e45e45752d2cdc1b5b65f261caf9c1",
+    "author": "tldr-pages team et contributeurs",
+    "license": "CC-BY-4.0",
+    "fetched": "2026-12-17",
+    "sha256": "bd3ac019c1c97e704a619fcbbef8812c04394fd102e61417fa898e0e339e8f0e",
+    "bytes": 1383,
+    "use": "reference_only",
+    "options": {
+      "du": [
+        "--all",
+        "--human-readable",
+        "--max-depth",
+        "--summarize",
+        "--threshold",
+        "--total",
+        "-ah",
+        "-ch",
+        "-d",
+        "-h",
+        "-sh",
+        "-t"
+      ]
+    }
+  },
+  {
+    "file": "tldr-cat.md",
+    "url": "https://raw.githubusercontent.com/tldr-pages/tldr/351b676082e45e45752d2cdc1b5b65f261caf9c1/pages/common/cat.md",
+    "revision": "351b676082e45e45752d2cdc1b5b65f261caf9c1",
+    "author": "tldr-pages team et contributeurs",
+    "license": "CC-BY-4.0",
+    "fetched": "2026-12-17",
+    "sha256": "1a821bd3a5986f2b5185abb29040b52263aeba0bfc30db2690b107337a119ee7",
+    "bytes": 556,
+    "use": "reference_only",
+    "options": {
+      "cat": [
+        "-u"
+      ]
+    }
+  },
+  {
+    "file": "tldr-find.md",
+    "url": "https://raw.githubusercontent.com/tldr-pages/tldr/351b676082e45e45752d2cdc1b5b65f261caf9c1/pages/common/find.md",
+    "revision": "351b676082e45e45752d2cdc1b5b65f261caf9c1",
+    "author": "tldr-pages team et contributeurs",
+    "license": "CC-BY-4.0",
+    "fetched": "2026-12-17",
+    "sha256": "9f51066543d2cb5c3100cd68b5edb2461f3c662d8efa48aceddecb6fc81d57e9",
+    "bytes": 1251,
+    "use": "reference_only",
+    "options": {
+      "find": [
+        "-cvf",
+        "-daystart",
+        "-delete",
+        "-empty",
+        "-exec",
+        "-iname",
+        "-l",
+        "-maxdepth",
+        "-mtime",
+        "-name",
+        "-not",
+        "-or",
+        "-path",
+        "-print",
+        "-size",
+        "-type"
+      ]
+    }
+  },
+  {
+    "file": "tldr-basename.md",
+    "url": "https://raw.githubusercontent.com/tldr-pages/tldr/351b676082e45e45752d2cdc1b5b65f261caf9c1/pages/common/basename.md",
+    "revision": "351b676082e45e45752d2cdc1b5b65f261caf9c1",
+    "author": "tldr-pages team et contributeurs",
+    "license": "CC-BY-4.0",
+    "fetched": "2026-12-17",
+    "sha256": "ae464b8628a6f1f9028c05e4862d1cf25a2e17c8c869f011070225f5d1f5b9cb",
+    "bytes": 449,
+    "use": "reference_only",
+    "options": {
+      "basename": []
+    }
+  },
+  {
+    "file": "tldr-dirname.md",
+    "url": "https://raw.githubusercontent.com/tldr-pages/tldr/351b676082e45e45752d2cdc1b5b65f261caf9c1/pages/common/dirname.md",
+    "revision": "351b676082e45e45752d2cdc1b5b65f261caf9c1",
+    "author": "tldr-pages team et contributeurs",
+    "license": "CC-BY-4.0",
+    "fetched": "2026-12-17",
+    "sha256": "42f8ce48c8d70b479f006c23fb8896eb5492d588ca4de0a82d0ffea4333287bc",
+    "bytes": 591,
+    "use": "reference_only",
+    "options": {
+      "dirname": [
+        "--zero",
+        "-z"
+      ]
+    }
+  }
+]

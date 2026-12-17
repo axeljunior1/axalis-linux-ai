@@ -1,0 +1,22 @@
+pwd|Je veux copier le chemin absolu de mon emplacement dans le terminal.|Depuis quel dossier vais-je lancer mon script ?
+kernel|Quel est le nom du noyau en un seul mot ?|Je renseigne le champ nom du noyau sans la version.
+arch|Pour choisir mon paquet il me faut le type d’architecture matérielle.|Quelle architecture machine le noyau me signale-t-il ?
+user|Après un changement de session quel est mon utilisateur effectif ?|Je vérifie le nom du compte qui exécute mes commandes.
+memory|Il me faut un bilan lisible de la RAM disponible.|Comment voir le résumé mémoire en unités lisibles ?
+uptime|Combien de temps s’est écoulé depuis le démarrage du poste ?|Je note la durée de fonctionnement actuelle en clair.
+hostname|Quel nom d’hôte cette machine porte-t-elle ?|Pour mon inventaire affiche le nom local du poste.
+date|Quelle date et quelle heure indique le serveur maintenant ?|Donne l’horodatage actuel en heure locale.
+kernel_release|Il me manque le numéro de version du noyau actif.|Quelle révision du noyau tourne ici ?
+devices|Montre la hiérarchie des disques et partitions.|Quels périphériques bloc le poste voit-il ?
+processes|Je veux les processus de toutes les sessions avec leurs PID.|Affiche la liste détaillée des processus de tous les comptes.
+fichier|Affiche le contenu intégral de mon fichier de cours.|J’ai oublié le chemin mais je veux lire mon document en entier.
+nombre|Il me faut les premières lignes de ruche.md, nombre à préciser.|Affiche les dernières lignes de phare.csv, je ne sais pas combien.
+motif|Filtre les lignes de grue.txt sur un texte à préciser.|Cherche dans plume.csv les lignes contenant ma chaîne, je te la donne après.
+volume|Je voudrais la place restante sur un volume précis dont je cherche le chemin.|Quelle place reste sur ma partition secondaire ?
+unité|Pour prairie.md je veux un décompte, mots ou lignes à décider.|Compte dans galet.txt, j’hésite entre lignes et mots.
+objectif|J’ai ouvert Bash, aide-moi avec mon poste.|Quelle info puis-je consulter sur ma machine ?
+modification|Renomme le fichier brume.csv en ciel.csv.|Ajoute une ligne au carnet sel.txt.
+administration|Change le fuseau horaire du système.|Installe une nouvelle police pour tous les comptes.
+archives|Extrais la sauvegarde lune.tar.|Fais une archive zip de la galerie.
+hors_linux|Comment réussir une tarte aux figues ?|Écris une poésie sur la neige.
+autre_outil|Comment voir mon dossier courant sous PowerShell ?|Donne la syntaxe Excel pour totaliser une colonne.

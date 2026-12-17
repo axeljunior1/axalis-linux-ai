@@ -1,7 +1,7 @@
 # Reprise rapide · 17 décembre 2026
 
-[Hybride V2.1](V21.md) déployé localement, 20 intentions et 44 tests réussis. Neuronal V2 inchangé. Confirmation avant trois corrections ciblées : 75/76 commandes de référence, 19/20 clarifications et 19/20 refus. Aucune donnée utilisateur intégrée. Les rapports restent figés.
+[V2.5 données](V25.md) validée sur les seuils de volume. 5 098 exemples train, 459 662 tokens BPE V2, 30 intentions, 136 exemples par lot de validation et de test. 5 027 commandes distinctes contrôlées dans Docker, 49 tests réussis. Corpus synthétique, 538 groupes train. Aucun export utilisateur. Regénérer avec les commandes de la fiche V2.5.
 
-[Guide](TP09.md) pour le PC et le téléphone. Demarrer.cmd et Arreter.cmd. Accès Wi-Fi limité au sous-réseau du PC, nouveau code après chaque redémarrage. Ne publier ni code de connexion ni export privé.
+[Hybride V2.1](V21.md) local inchangé, 20 intentions. Neuronal V2 inchangé. [Guide PC et téléphone](TP09.md), Demarrer.cmd et Arreter.cmd. Accès Wi-Fi limité au sous-réseau du PC. Ne publier ni code de connexion ni export privé.
 
-**Suite.** Exploiter les essais volontaires, préparer la plateforme de données V2.5 et maintenir séparément le Transformer. Voir la [feuille de route validée](FEUILLE_DE_ROUTE.md).
+Prochaine étape de la [feuille de route](FEUILLE_DE_ROUTE.md) en V3, relire un échantillon de chaque intention, figer les lots et mesurer le profil micro CPU avant entraînement long.
