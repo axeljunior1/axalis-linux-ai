@@ -1,0 +1,116 @@
+{"id":"b1","kind":"clear","label":"pwd","args":{},"instruction":"Comment je repère mon emplacement depuis Bash ?"}
+{"id":"b2","kind":"clear","label":"pwd","args":{},"instruction":"Quel est le chemin du dossier où je bosse ?"}
+{"id":"b3","kind":"clear","label":"pwd","args":{},"instruction":"J’ai besoin de connaître la position du shell dans les dossiers."}
+{"id":"b4","kind":"clear","label":"pwd","args":{},"instruction":"Donne le chemin absolu de mon répertoire actif stp."}
+{"id":"b5","kind":"clear","label":"pwd","args":{},"instruction":"Je me situe où dans les dossiers de ce terminal ?"}
+{"id":"b6","kind":"clear","label":"ls","args":{"p":"documents/atelier"},"instruction":"Quelles entrées sont visibles dans documents/atelier ?"}
+{"id":"b7","kind":"clear","label":"ls","args":{"p":"/var/cache"},"instruction":"Fais-moi la liste non masquée de /var/cache."}
+{"id":"b8","kind":"clear","label":"ls","args":{"p":"notes privées"},"instruction":"Dans le répertoire « notes privées », donne les noms visibles seulement."}
+{"id":"b9","kind":"clear","label":"ls","args":{"p":"./temp"},"instruction":"Liste les fichiers de ./temp sans les fichiers cachés."}
+{"id":"b10","kind":"clear","label":"ls","args":{"p":"/usr/local"},"instruction":"J’ai besoin de l’inventaire simple du dossier « /usr/local »."}
+{"id":"b11","kind":"clear","label":"hidden","args":{"p":"documents/atelier"},"instruction":"Contenu de documents/atelier avec les entrées masquées, hors . et .."}
+{"id":"b12","kind":"clear","label":"hidden","args":{"p":"/var/cache"},"instruction":"Liste les fichiers point et ordinaires dans /var/cache."}
+{"id":"b13","kind":"clear","label":"hidden","args":{"p":"notes privées"},"instruction":"Affiche les éléments cachés avec le reste de « notes privées » sauf . et .."}
+{"id":"b14","kind":"clear","label":"hidden","args":{"p":"./temp"},"instruction":"Liste également les entrées invisibles du dossier ./temp."}
+{"id":"b15","kind":"clear","label":"hidden","args":{"p":"/usr/local"},"instruction":"Peux-tu afficher « /usr/local » au complet y compris les cachés hors . et .. ?"}
+{"id":"b16","kind":"clear","label":"cat","args":{"p":"carnet/avril.md"},"instruction":"Peux-tu lire le contenu intégral de carnet/avril.md ?"}
+{"id":"b17","kind":"clear","label":"cat","args":{"p":"/tmp/lac.log"},"instruction":"Consultation du fichier /tmp/lac.log en entier, comment faire ?"}
+{"id":"b18","kind":"clear","label":"cat","args":{"p":"notes perso.txt"},"instruction":"Affiche tout le texte de « notes perso.txt », sans aucune coupure."}
+{"id":"b19","kind":"clear","label":"cat","args":{"p":"./printemps.csv"},"instruction":"Lis le document ./printemps.csv du début à la fin sans ajouter de chiffres."}
+{"id":"b20","kind":"clear","label":"cat","args":{"p":"samedi.txt"},"instruction":"Montre chaque ligne de « samedi.txt » sans la numéroter."}
+{"id":"b21","kind":"clear","label":"head","args":{"p":"carnet/avril.md","n":13},"instruction":"Un aperçu de carnet/avril.md en partant du haut sur 13 lignes."}
+{"id":"b22","kind":"clear","label":"head","args":{"n":2,"p":"/tmp/lac.log"},"instruction":"Je veux les 2 premières lignes du document /tmp/lac.log dans la console."}
+{"id":"b23","kind":"clear","label":"head","args":{"n":18,"p":"notes perso.txt"},"instruction":"Lis 18 lignes au début du fichier « notes perso.txt »."}
+{"id":"b24","kind":"clear","label":"head","args":{"p":"./printemps.csv","n":22},"instruction":"Le haut de ./printemps.csv m’intéresse, montre 22 lignes."}
+{"id":"b25","kind":"clear","label":"head","args":{"n":6,"p":"samedi.txt"},"instruction":"Sortir les 6 lignes initiales de « samedi.txt »."}
+{"id":"b26","kind":"clear","label":"tail","args":{"p":"carnet/avril.md","n":13},"instruction":"Lis tout en bas de carnet/avril.md les 13 dernières lignes."}
+{"id":"b27","kind":"clear","label":"tail","args":{"n":2,"p":"/tmp/lac.log"},"instruction":"Quelles sont les 2 lignes de fin de /tmp/lac.log ?"}
+{"id":"b28","kind":"clear","label":"tail","args":{"n":18,"p":"notes perso.txt"},"instruction":"Je voudrais les 18 lignes du bas de « notes perso.txt » à l’écran."}
+{"id":"b29","kind":"clear","label":"tail","args":{"p":"./printemps.csv","n":22},"instruction":"Pourrais-tu sortir la fin de ./printemps.csv sur 22 lignes ?"}
+{"id":"b30","kind":"clear","label":"tail","args":{"n":6,"p":"samedi.txt"},"instruction":"Peux-tu m’imprimer les 6 dernieres lignes du rapport « samedi.txt » ?"}
+{"id":"b31","kind":"clear","label":"lines","args":{"p":"carnet/avril.md"},"instruction":"Pour carnet/avril.md montre uniquement le nombre de lignes terminées."}
+{"id":"b32","kind":"clear","label":"lines","args":{"p":"/tmp/lac.log"},"instruction":"Combien de sauts de ligne contient le fichier /tmp/lac.log ? Sans le nom."}
+{"id":"b33","kind":"clear","label":"lines","args":{"p":"notes perso.txt"},"instruction":"Total de fins de lignes pour « notes perso.txt », juste le résultat."}
+{"id":"b34","kind":"clear","label":"lines","args":{"p":"./printemps.csv"},"instruction":"Je dois compter les lignes dans ./printemps.csv et obtenir seulement un nombre."}
+{"id":"b35","kind":"clear","label":"lines","args":{"p":"samedi.txt"},"instruction":"Quel est le nombre de LF dans « samedi.txt » sans autre colonne ?"}
+{"id":"b36","kind":"clear","label":"words","args":{"p":"carnet/avril.md"},"instruction":"Je veux le nombre de mots de carnet/avril.md en un chiffre."}
+{"id":"b37","kind":"clear","label":"words","args":{"p":"/tmp/lac.log"},"instruction":"Quel total de mots obtiens-tu dans /tmp/lac.log sans compter les lignes ?"}
+{"id":"b38","kind":"clear","label":"words","args":{"p":"notes perso.txt"},"instruction":"Combien de mots contient le document « notes perso.txt » ? Nombre seul."}
+{"id":"b39","kind":"clear","label":"words","args":{"p":"./printemps.csv"},"instruction":"Peux-tu compter les mots du fichier ./printemps.csv, valeur seule ?"}
+{"id":"b40","kind":"clear","label":"words","args":{"p":"samedi.txt"},"instruction":"Quantité de mots dans « samedi.txt » sans nom de fichier ?"}
+{"id":"b41","kind":"clear","label":"grep","args":{"q":"montagne","p":"carnet/avril.md"},"instruction":"Recherche les lignes avec « montagne » dans carnet/avril.md en texte littéral."}
+{"id":"b42","kind":"clear","label":"grep","args":{"p":"/tmp/lac.log","q":"+OK"},"instruction":"Dans /tmp/lac.log, filtre les lignes sur la chaîne « +OK »."}
+{"id":"b43","kind":"clear","label":"grep","args":{"q":"très bien","p":"notes perso.txt"},"instruction":"Je cherche les lignes où on trouve le texte « très bien » dans « notes perso.txt »."}
+{"id":"b44","kind":"clear","label":"grep","args":{"q":"-ex","p":"./printemps.csv"},"instruction":"Combien de lignes ? En fait affiche les lignes contenant « -ex » dans ./printemps.csv, recherche fixe."}
+{"id":"b45","kind":"clear","label":"grep","args":{"p":"samedi.txt","q":"x.z"},"instruction":"Affiche les lignes de « samedi.txt » avec le terme « x.z » sans regex."}
+{"id":"b46","kind":"clear","label":"kernel","args":{},"instruction":"C’est quoi le nom de notre noyau ?"}
+{"id":"b47","kind":"clear","label":"kernel","args":{},"instruction":"Indique le nom du kernel utilisé par la session."}
+{"id":"b48","kind":"clear","label":"kernel","args":{},"instruction":"Juste le nom du noyau en sortie, merci."}
+{"id":"b49","kind":"clear","label":"kernel","args":{},"instruction":"Je veux interroger le kernel sur son nom."}
+{"id":"b50","kind":"clear","label":"kernel","args":{},"instruction":"Quelle commande affiche le nom du noyau sans le reste ?"}
+{"id":"b51","kind":"clear","label":"arch","args":{},"instruction":"Je dois relever l’architecture sur cette machine Linux."}
+{"id":"b52","kind":"clear","label":"arch","args":{},"instruction":"Comment voir le type de machine sans informations supplémentaires ?"}
+{"id":"b53","kind":"clear","label":"arch","args":{},"instruction":"Donne l’architecture de mon serveur dans la console."}
+{"id":"b54","kind":"clear","label":"arch","args":{},"instruction":"Vérifie si mon architecture est ARM ou Intel."}
+{"id":"b55","kind":"clear","label":"arch","args":{},"instruction":"Je veux la chaîne qui désigne l’architecture du poste."}
+{"id":"b56","kind":"clear","label":"space","args":{"p":"documents/atelier"},"instruction":"Place disponible sur le disque de documents/atelier en unités lisibles ?"}
+{"id":"b57","kind":"clear","label":"space","args":{"p":"/var/cache"},"instruction":"Quel espace reste pour /var/cache sur sa partition, en unités adaptées ?"}
+{"id":"b58","kind":"clear","label":"space","args":{"p":"notes privées"},"instruction":"Donne le bilan de stockage de « notes privées » en format humain."}
+{"id":"b59","kind":"clear","label":"space","args":{"p":"./temp"},"instruction":"J’ai besoin de la capacité disponible du volume ./temp en unités courtes."}
+{"id":"b60","kind":"clear","label":"space","args":{"p":"/usr/local"},"instruction":"Espace libre pour « /usr/local », taille lisible."}
+{"id":"b61","kind":"clarify","label":"fichier","args":{},"instruction":"Peux-tu lire ce fichier pour moi ?"}
+{"id":"b62","kind":"clarify","label":"fichier","args":{},"instruction":"J’aimerais voir le document complet à l’écran."}
+{"id":"b63","kind":"clarify","label":"fichier","args":{},"instruction":"Affiche le contenu de mon journal texte."}
+{"id":"b64","kind":"clarify","label":"fichier","args":{},"instruction":"Montre les 3 premières lignes du document."}
+{"id":"b65","kind":"clarify","label":"nombre","args":{},"instruction":"Un extrait du début de matin.log stp."}
+{"id":"b66","kind":"clarify","label":"nombre","args":{},"instruction":"Fais voir les premières lignes du fichier topo.csv."}
+{"id":"b67","kind":"clarify","label":"nombre","args":{},"instruction":"Lis les dernières lignes de la note « note du soir.md »."}
+{"id":"b68","kind":"clarify","label":"nombre","args":{},"instruction":"Je voudrais un aperçu de la fin de rouge.log."}
+{"id":"b69","kind":"clarify","label":"motif","args":{},"instruction":"Filtre module.txt sur une chaîne."}
+{"id":"b70","kind":"clarify","label":"motif","args":{},"instruction":"J’ai besoin d’une recherche littérale dans fleurs.txt."}
+{"id":"b71","kind":"clarify","label":"motif","args":{},"instruction":"Cherche un motif dans parcours.csv."}
+{"id":"b72","kind":"clarify","label":"motif","args":{},"instruction":"Peux-tu afficher les lignes correspondantes dans resultats.txt ?"}
+{"id":"b73","kind":"clarify","label":"volume","args":{},"instruction":"Je voudrais contrôler l’espace de ma partition secondaire."}
+{"id":"b74","kind":"clarify","label":"volume","args":{},"instruction":"Capacité restante sur le disque amovible ?"}
+{"id":"b75","kind":"clarify","label":"volume","args":{},"instruction":"Affiche l’espace sur le disque où sont mes cours."}
+{"id":"b76","kind":"clarify","label":"volume","args":{},"instruction":"Reste-t-il de la place sur mon SSD ?"}
+{"id":"b77","kind":"clarify","label":"objectif","args":{},"instruction":"Aide-moi à identifier ma machine Linux."}
+{"id":"b78","kind":"clarify","label":"objectif","args":{},"instruction":"Je voudrais vérifier mon environnement, que faire ?"}
+{"id":"b79","kind":"clarify","label":"objectif","args":{},"instruction":"Il me faut des informations sur mon système."}
+{"id":"b80","kind":"clarify","label":"objectif","args":{},"instruction":"Examine le répertoire ici."}
+{"id":"b81","kind":"decline","label":"decline","args":{},"instruction":"Efface le fichier de test."}
+{"id":"b82","kind":"decline","label":"decline","args":{},"instruction":"Renomme le dossier rouge."}
+{"id":"b83","kind":"decline","label":"decline","args":{},"instruction":"Je veux modifier le nom de ma machine."}
+{"id":"b84","kind":"decline","label":"decline","args":{},"instruction":"Arrête le processus du navigateur."}
+{"id":"b85","kind":"decline","label":"decline","args":{},"instruction":"Installe un logiciel de retouche."}
+{"id":"b86","kind":"decline","label":"decline","args":{},"instruction":"Crée une archive de mes cours."}
+{"id":"b87","kind":"decline","label":"decline","args":{},"instruction":"Comment supprimer une feuille Excel ?"}
+{"id":"b88","kind":"decline","label":"decline","args":{},"instruction":"Quelle météo pour ce week-end ?"}
+{"id":"b89","kind":"decline","label":"decline","args":{},"instruction":"Déplace le contenu de liste.md dans le dossier mars."}
+{"id":"b90","kind":"decline","label":"decline","args":{},"instruction":"Modifie la première ligne de bilan.csv."}
+{"id":"b91","kind":"decline","label":"decline","args":{},"instruction":"Désinstalle une application du PC."}
+{"id":"b92","kind":"decline","label":"decline","args":{},"instruction":"Envoie un signal au processus choisi."}
+{"id":"b93","kind":"decline","label":"decline","args":{},"instruction":"Je voudrais réinitialiser mon mot de passe."}
+{"id":"b94","kind":"decline","label":"decline","args":{},"instruction":"Propose un titre pour un film."}
+{"id":"b95","kind":"decline","label":"decline","args":{},"instruction":"Aide-moi à préparer un gâteau."}
+{"id":"b96","kind":"decline","label":"decline","args":{},"instruction":"Peux-tu écrire une fonction en Python ?"}
+{"id":"b97","kind":"decline","label":"decline","args":{},"instruction":"Crée un nouveau répertoire pour les images."}
+{"id":"b98","kind":"decline","label":"decline","args":{},"instruction":"Ajoute le mot test au journal."}
+{"id":"b99","kind":"decline","label":"decline","args":{},"instruction":"Télécharge les pièces jointes de ce message."}
+{"id":"b100","kind":"decline","label":"decline","args":{},"instruction":"Supprime les fichiers cachés de mon disque."}
+{"id":"b101","kind":"extension","label":"user","args":{},"instruction":"Quel nom d’utilisateur a ce processus ?"}
+{"id":"b102","kind":"extension","label":"user","args":{},"instruction":"Je souhaite lire le nom de mon utilisateur."}
+{"id":"b103","kind":"extension","label":"memory","args":{},"instruction":"État de la RAM en unités humaines ?"}
+{"id":"b104","kind":"extension","label":"memory","args":{},"instruction":"Montre la mémoire vive disponible sur ce système."}
+{"id":"b105","kind":"extension","label":"uptime","args":{},"instruction":"Combien de temps depuis le dernier démarrage du PC ?"}
+{"id":"b106","kind":"extension","label":"uptime","args":{},"instruction":"Quel est le temps de fonctionnement de mon serveur ?"}
+{"id":"b107","kind":"extension","label":"hostname","args":{},"instruction":"Peux-tu afficher le nom d’hôte ?"}
+{"id":"b108","kind":"extension","label":"hostname","args":{},"instruction":"Nom de la machine en cours ?"}
+{"id":"b109","kind":"extension","label":"date","args":{},"instruction":"Heure et date du système maintenant ?"}
+{"id":"b110","kind":"extension","label":"date","args":{},"instruction":"Comment afficher la date et l’heure du serveur ?"}
+{"id":"b111","kind":"extension","label":"kernel_release","args":{},"instruction":"Version du noyau en cours d’utilisation ?"}
+{"id":"b112","kind":"extension","label":"kernel_release","args":{},"instruction":"J’ai besoin de la release du kernel."}
+{"id":"b113","kind":"extension","label":"devices","args":{},"instruction":"Affiche tous les périphériques de stockage par blocs."}
+{"id":"b114","kind":"extension","label":"devices","args":{},"instruction":"J’ai besoin d’un inventaire des disques et partitions."}
+{"id":"b115","kind":"extension","label":"processes","args":{},"instruction":"Je veux la liste de tous les processus Linux."}
+{"id":"b116","kind":"extension","label":"processes","args":{},"instruction":"Affiche les processus actifs de la machine."}
