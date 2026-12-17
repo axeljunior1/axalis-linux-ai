@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-17 · Hybride V2.1
+
+[Plan validé](FEUILLE_DE_ROUTE.md) et [bilan des deux lots](V21.md). 20 intentions et guide mis à jour. Transformer V2 conservé. Les essais manuels restent séparés des cas synthétiques.
+
 ## 2026-12-17 · TP 09
 
 Axel souhaite essayer les moteurs graphiquement avant V2.1. [Interface locale](TP09.md) et guide intégrés. Comparaison et évaluation manuelles, sans exécution ou apprentissage automatique.

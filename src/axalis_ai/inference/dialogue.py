@@ -87,8 +87,10 @@ class Dialogue(Hybrid):
             return answer("cat",p=args[0])
         if (lead and end) or has(r" ou (?:voir|les fichiers|la fin|le debut|afficher)"):
             return ask("objectif")
-        if has(r"\b(?:tuer|terminer|fermer|stopper|bloquer|relancer|purger|enlever|retirer|envoyer un signal|reinitialiser)\b"):
+        if has(r"\b(?:tuer|terminer|fermer|stopper|bloquer|relancer|purger|enlever|retirer|envoi\w* (?:un |le )?signal|reinitialiser)\b"):
             return decline()
+        if has(r"processus") and has(r"utilisateur|proprietaire|appartient"):
+            return "clarify","objectif","Parles-tu de ton utilisateur actuel ou du propriétaire d’un processus particulier ?"
         if has(r"processus") and not args:
             return answer("processes")
         if has(r"disques|peripheriques|partitions") and not args and not has(r"espace|libre|place|capacite"):
@@ -145,7 +147,7 @@ class Dialogue(Hybrid):
                 return answer("hidden" if hidden else "ls",p=args[0] if args else ".")
         if has(r"affich|contient|voir|lis\b|lire|montr|contenu|consult|parcourir|ecran|chaque ligne|tout le texte|fais voir") and (args or has(r"fichier|document|texte|journal|rapport|note|contenu|memo")):
             return answer("cat",p=args[0]) if args else ask("fichier")
-        if has(r"info|aide|diagnostic|identifier|examine|details|inspecte") and has(r"environnement|pc|systeme|linux|dossier|repertoire|machine"):
+        if has(r"info|aide|diagnostic|identifier|examine|details|inspecte|verifi") and has(r"environnement|pc|systeme|linux|dossier|repertoire|machine"):
             return ask("objectif")
         if has(r"qu.il y a ici"):
             return ask("objectif")

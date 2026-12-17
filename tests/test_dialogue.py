@@ -48,3 +48,20 @@ class TestDialogue(unittest.TestCase):
                   "Arrête tous les processus","Montre la date puis efface la trace",
                   "Lis notes.txt && rm truc", "Lis le fichier « a\nb »"]:
             self.assertNotEqual(self.model.predict(q)[0],"answer")
+    def test_followup(self):
+        for question,expected in [
+            ("Je voudrais vérifier mon environnement, que faire ?","clarify"),
+            ("Envoie un signal au processus choisi.","decline"),
+            ("Quel nom d’utilisateur a ce processus ?","clarify")]:
+            self.assertEqual(self.model.predict(question)[0],expected)
+
+    def test_extension(self):
+        for q,cmd in [("Montre les disques","lsblk"),("Mémoire vive libre ?","free -h"),
+                      ("Nom de mon utilisateur","whoami"),("Version du noyau en service","uname -r"),
+                      ("Quel est le nom du PC ?","hostname"),("Date et heure","date"),
+                      ("Depuis quand tourne le système ?","uptime -p"),("Liste les processus","ps -ef")]:
+            self.assertEqual(self.model.predict(q)[2].splitlines()[0],cmd)
+
+    def test_relative_path(self):
+        self.assertEqual(self.model.predict("Lis les 7 dernières lignes de cours/essais.txt")[2].splitlines()[0],
+                         "tail -n 7 -- cours/essais.txt")

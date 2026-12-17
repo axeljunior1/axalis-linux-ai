@@ -1,5 +1,7 @@
-# Reprise rapide · TP 09
+# Reprise rapide · 17 décembre 2026
 
-[Interface de test locale](TP09.md) créée à la demande d’Axel pour recueillir ses retours avant V2.1. Double-cliquer sur Demarrer.cmd puis ouvrir Guide. Arreter.cmd coupe les accès. 37 tests passent. Simulation mobile réussie sur le PC, connexion physique à vérifier après traitement du blocage Windows.
+[Hybride V2.1](V21.md) déployé localement, 20 intentions et 44 tests réussis. Neuronal V2 inchangé. Confirmation avant trois corrections ciblées : 75/76 commandes de référence, 19/20 clarifications et 19/20 refus. Aucune donnée utilisateur intégrée. Les rapports restent figés.
 
-Préserver les deux pistes : mieux clarifier et refuser avec l’hybride, puis enrichir et entraîner le Transformer autonome. Aucun changement de poids ou de seuils pendant le TP 09. [Bilan V2](V2_RESULTATS.md).
+[Guide](TP09.md) pour le PC et le téléphone. Demarrer.cmd et Arreter.cmd. Accès Wi-Fi limité au sous-réseau du PC, nouveau code après chaque redémarrage. Ne publier ni code de connexion ni export privé.
+
+**Suite.** Exploiter les essais volontaires, préparer la plateforme de données V2.5 et maintenir séparément le Transformer. Voir la [feuille de route validée](FEUILLE_DE_ROUTE.md).

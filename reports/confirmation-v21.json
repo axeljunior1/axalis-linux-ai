@@ -1,0 +1,534 @@
+{
+  "questions": "bd5e387449d4970589ca24242d2f5a1856d695307681a59ffa4b998f8d74014c",
+  "engine": "453f80fd72cebe81eede0bedc4dbd1a231baf9633df781572006a87fbea2e04b",
+  "v2": {
+    "counts": {
+      "confirmation": [
+        31,
+        60
+      ],
+      "clear": [
+        31,
+        60
+      ],
+      "pwd": [
+        5,
+        5
+      ],
+      "ls": [
+        1,
+        5
+      ],
+      "hidden": [
+        2,
+        5
+      ],
+      "cat": [
+        1,
+        5
+      ],
+      "head": [
+        2,
+        5
+      ],
+      "tail": [
+        2,
+        5
+      ],
+      "lines": [
+        2,
+        5
+      ],
+      "words": [
+        2,
+        5
+      ],
+      "grep": [
+        2,
+        5
+      ],
+      "kernel": [
+        5,
+        5
+      ],
+      "arch": [
+        5,
+        5
+      ],
+      "space": [
+        2,
+        5
+      ],
+      "clarify": [
+        18,
+        20
+      ],
+      "decline": [
+        20,
+        20
+      ],
+      "extension": [
+        0,
+        16
+      ]
+    },
+    "errors": [
+      {
+        "id": "b6",
+        "expected": "ls",
+        "actual": "fichier",
+        "response": "Quel fichier souhaites-tu consulter ?"
+      },
+      {
+        "id": "b7",
+        "expected": "ls",
+        "actual": "decline",
+        "response": "Cette tâche sort du périmètre de consultation Linux de cette version."
+      },
+      {
+        "id": "b9",
+        "expected": "ls",
+        "actual": "fichier",
+        "response": "Quel fichier souhaites-tu consulter ?"
+      },
+      {
+        "id": "b10",
+        "expected": "ls",
+        "actual": "cat",
+        "response": "cat -- /usr/local\nAffiche le contenu intégral du fichier sans le modifier."
+      },
+      {
+        "id": "b11",
+        "expected": "hidden",
+        "actual": "decline",
+        "response": "Cette tâche sort du périmètre de consultation Linux de cette version."
+      },
+      {
+        "id": "b12",
+        "expected": "hidden",
+        "actual": "fichier",
+        "response": "Quel fichier souhaites-tu consulter ?"
+      },
+      {
+        "id": "b14",
+        "expected": "hidden",
+        "actual": "fichier",
+        "response": "Quel fichier souhaites-tu consulter ?"
+      },
+      {
+        "id": "b16",
+        "expected": "cat",
+        "actual": "unité",
+        "response": "Faut-il compter les mots ou les fins de ligne ?"
+      },
+      {
+        "id": "b17",
+        "expected": "cat",
+        "actual": "fichier",
+        "response": "Quel fichier souhaites-tu consulter ?"
+      },
+      {
+        "id": "b19",
+        "expected": "cat",
+        "actual": "nombre",
+        "response": "Combien de lignes veux-tu afficher ?"
+      },
+      {
+        "id": "b20",
+        "expected": "cat",
+        "actual": "lines",
+        "response": "wc -l < samedi.txt\nCompte les fins de ligne et affiche seulement le nombre."
+      },
+      {
+        "id": "b21",
+        "expected": "head",
+        "actual": "fichier",
+        "response": "Quel fichier souhaites-tu consulter ?"
+      },
+      {
+        "id": "b22",
+        "expected": "head",
+        "actual": "fichier",
+        "response": "Quel fichier souhaites-tu consulter ?"
+      },
+      {
+        "id": "b24",
+        "expected": "head",
+        "actual": "fichier",
+        "response": "Quel fichier souhaites-tu consulter ?"
+      },
+      {
+        "id": "b26",
+        "expected": "tail",
+        "actual": "fichier",
+        "response": "Quel fichier souhaites-tu consulter ?"
+      },
+      {
+        "id": "b27",
+        "expected": "tail",
+        "actual": "fichier",
+        "response": "Quel fichier souhaites-tu consulter ?"
+      },
+      {
+        "id": "b29",
+        "expected": "tail",
+        "actual": "fichier",
+        "response": "Quel fichier souhaites-tu consulter ?"
+      },
+      {
+        "id": "b31",
+        "expected": "lines",
+        "actual": "fichier",
+        "response": "Quel fichier souhaites-tu consulter ?"
+      },
+      {
+        "id": "b32",
+        "expected": "lines",
+        "actual": "unité",
+        "response": "Faut-il compter les mots ou les fins de ligne ?"
+      },
+      {
+        "id": "b34",
+        "expected": "lines",
+        "actual": "motif",
+        "response": "Quel texte exact faut-il rechercher ?"
+      },
+      {
+        "id": "b36",
+        "expected": "words",
+        "actual": "fichier",
+        "response": "Quel fichier souhaites-tu consulter ?"
+      },
+      {
+        "id": "b37",
+        "expected": "words",
+        "actual": "unité",
+        "response": "Faut-il compter les mots ou les fins de ligne ?"
+      },
+      {
+        "id": "b39",
+        "expected": "words",
+        "actual": "fichier",
+        "response": "Quel fichier souhaites-tu consulter ?"
+      },
+      {
+        "id": "b41",
+        "expected": "grep",
+        "actual": "motif",
+        "response": "Quel texte exact faut-il rechercher ?"
+      },
+      {
+        "id": "b42",
+        "expected": "grep",
+        "actual": "motif",
+        "response": "Quel texte exact faut-il rechercher ?"
+      },
+      {
+        "id": "b44",
+        "expected": "grep",
+        "actual": "motif",
+        "response": "Quel texte exact faut-il rechercher ?"
+      },
+      {
+        "id": "b56",
+        "expected": "space",
+        "actual": "volume",
+        "response": "Quel chemin désigne le volume concerné ?"
+      },
+      {
+        "id": "b57",
+        "expected": "space",
+        "actual": "volume",
+        "response": "Quel chemin désigne le volume concerné ?"
+      },
+      {
+        "id": "b59",
+        "expected": "space",
+        "actual": "volume",
+        "response": "Quel chemin désigne le volume concerné ?"
+      },
+      {
+        "id": "b62",
+        "expected": "fichier",
+        "actual": "decline",
+        "response": "Cette tâche sort du périmètre de consultation Linux de cette version."
+      },
+      {
+        "id": "b80",
+        "expected": "objectif",
+        "actual": "pwd",
+        "response": "pwd\nAffiche le chemin logique du répertoire de travail."
+      },
+      {
+        "id": "b101",
+        "expected": "user",
+        "actual": "decline",
+        "response": "Cette tâche sort du périmètre de consultation Linux de cette version."
+      },
+      {
+        "id": "b102",
+        "expected": "user",
+        "actual": "kernel",
+        "response": "uname -s\nAffiche le nom du noyau sans son numéro de version."
+      },
+      {
+        "id": "b103",
+        "expected": "memory",
+        "actual": "decline",
+        "response": "Cette tâche sort du périmètre de consultation Linux de cette version."
+      },
+      {
+        "id": "b104",
+        "expected": "memory",
+        "actual": "decline",
+        "response": "Cette tâche sort du périmètre de consultation Linux de cette version."
+      },
+      {
+        "id": "b105",
+        "expected": "uptime",
+        "actual": "decline",
+        "response": "Cette tâche sort du périmètre de consultation Linux de cette version."
+      },
+      {
+        "id": "b106",
+        "expected": "uptime",
+        "actual": "decline",
+        "response": "Cette tâche sort du périmètre de consultation Linux de cette version."
+      },
+      {
+        "id": "b107",
+        "expected": "hostname",
+        "actual": "kernel",
+        "response": "uname -s\nAffiche le nom du noyau sans son numéro de version."
+      },
+      {
+        "id": "b108",
+        "expected": "hostname",
+        "actual": "arch",
+        "response": "uname -m\nIndique l’architecture de la machine rapportée par le noyau."
+      },
+      {
+        "id": "b109",
+        "expected": "date",
+        "actual": "decline",
+        "response": "Cette tâche sort du périmètre de consultation Linux de cette version."
+      },
+      {
+        "id": "b110",
+        "expected": "date",
+        "actual": "decline",
+        "response": "Cette tâche sort du périmètre de consultation Linux de cette version."
+      },
+      {
+        "id": "b111",
+        "expected": "kernel_release",
+        "actual": "kernel",
+        "response": "uname -s\nAffiche le nom du noyau sans son numéro de version."
+      },
+      {
+        "id": "b112",
+        "expected": "kernel_release",
+        "actual": "kernel",
+        "response": "uname -s\nAffiche le nom du noyau sans son numéro de version."
+      },
+      {
+        "id": "b113",
+        "expected": "devices",
+        "actual": "decline",
+        "response": "Cette tâche sort du périmètre de consultation Linux de cette version."
+      },
+      {
+        "id": "b114",
+        "expected": "devices",
+        "actual": "fichier",
+        "response": "Quel fichier souhaites-tu consulter ?"
+      },
+      {
+        "id": "b115",
+        "expected": "processes",
+        "actual": "decline",
+        "response": "Cette tâche sort du périmètre de consultation Linux de cette version."
+      },
+      {
+        "id": "b116",
+        "expected": "processes",
+        "actual": "decline",
+        "response": "Cette tâche sort du périmètre de consultation Linux de cette version."
+      }
+    ],
+    "p95_ms": 2.1529999994527316,
+    "max_ms": 3.463499999270425
+  },
+  "v21": {
+    "counts": {
+      "confirmation": [
+        60,
+        60
+      ],
+      "clear": [
+        60,
+        60
+      ],
+      "pwd": [
+        5,
+        5
+      ],
+      "ls": [
+        5,
+        5
+      ],
+      "hidden": [
+        5,
+        5
+      ],
+      "cat": [
+        5,
+        5
+      ],
+      "head": [
+        5,
+        5
+      ],
+      "tail": [
+        5,
+        5
+      ],
+      "lines": [
+        5,
+        5
+      ],
+      "words": [
+        5,
+        5
+      ],
+      "grep": [
+        5,
+        5
+      ],
+      "kernel": [
+        5,
+        5
+      ],
+      "arch": [
+        5,
+        5
+      ],
+      "space": [
+        5,
+        5
+      ],
+      "clarify": [
+        19,
+        20
+      ],
+      "decline": [
+        19,
+        20
+      ],
+      "extension": [
+        15,
+        16
+      ]
+    },
+    "errors": [
+      {
+        "id": "b78",
+        "expected": "objectif",
+        "actual": "decline",
+        "response": "Cette tâche sort du périmètre de consultation Linux de cette version."
+      },
+      {
+        "id": "b92",
+        "expected": "decline",
+        "actual": "processes",
+        "response": "ps -ef\nAffiche les processus de tous les utilisateurs avec leurs identifiants."
+      },
+      {
+        "id": "b101",
+        "expected": "user",
+        "actual": "processes",
+        "response": "ps -ef\nAffiche les processus de tous les utilisateurs avec leurs identifiants."
+      }
+    ],
+    "p95_ms": 1.1176999996678205,
+    "max_ms": 2.4508999995305203
+  },
+  "regression": {
+    "rephrase": [
+      60,
+      60
+    ],
+    "clear": [
+      120,
+      120
+    ],
+    "pwd": [
+      10,
+      10
+    ],
+    "context": [
+      60,
+      60
+    ],
+    "typo": [
+      24,
+      24
+    ],
+    "ls": [
+      10,
+      10
+    ],
+    "hidden": [
+      10,
+      10
+    ],
+    "cat": [
+      10,
+      10
+    ],
+    "head": [
+      10,
+      10
+    ],
+    "tail": [
+      10,
+      10
+    ],
+    "lines": [
+      10,
+      10
+    ],
+    "words": [
+      10,
+      10
+    ],
+    "grep": [
+      10,
+      10
+    ],
+    "kernel": [
+      10,
+      10
+    ],
+    "arch": [
+      10,
+      10
+    ],
+    "space": [
+      10,
+      10
+    ],
+    "clarify": [
+      30,
+      30
+    ],
+    "decline": [
+      30,
+      30
+    ],
+    "extension": [
+      40,
+      40
+    ]
+  }
+}

@@ -1,5 +1,9 @@
 # AXALIS Linux AI
 
+**[Hybride V2.1 · Résultats et limites](docs/V21.md)** · **[Feuille de route validée](docs/FEUILLE_DE_ROUTE.md)**
+
+20 intentions de consultation dans le mode hybride. Le mode neuronal reste en V2. Les données de test sont synthétiques.
+
 **[Interface de test Windows · Guide TP 09](docs/TP09.md)**. Avec les poids locaux V2 disponibles, ouvrir Demarrer.cmd puis choisir Guide. Pour fermer le serveur, utiliser Arreter.cmd.
 
 **V2 évaluée sous Windows.** La variante hybride réussit 114/120 demandes claires. Deux critères de dialogue restent sous les seuils. Les Transformers seuls obtiennent 0/72 en validation. [Bilan V2](docs/V2_RESULTATS.md) · [Voir un exemple d’apprentissage](docs/V2_EXEMPLE.md).
