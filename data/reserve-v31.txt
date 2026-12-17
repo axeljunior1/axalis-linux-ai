@@ -1,0 +1,19 @@
+ls|Dans {p}, donne la liste des noms visibles sans explorer plus bas.|Quels fichiers non cachés trouve-t-on à la racine de {p} ?
+hidden|Je voudrais voir même les entrées masquées dans {p}, hormis les deux points de navigation.|Liste aussi les fichiers cachés de {p} sans les entrées . et ..
+cat|Lis-moi le fichier {p} en entier sur le terminal.|Comment imprimer tout le contenu de {p} à l’écran ?
+head|Je veux un aperçu limité aux {n} premières lignes du document {p}.|De {p} je veux voir les {n} lignes du début.
+tail|Donne les {n} dernières lignes que contient {p}.|Dans {p} montre seulement les {n} lignes de fin.
+words|Indique combien de mots contient {p}, sans ajouter son nom.|Je souhaite obtenir un total de mots pour {p} et rien de plus.
+lines|Retourne le nombre de caractères de fin de ligne dans {p}, sans le nom.|Quel est le total des sauts de ligne de {p} ? Le chiffre seul.
+grep|Extrais les lignes de {p} où se trouve la chaîne exacte {q}.|Cherche le texte littéral {q} dans {p} et restitue chaque ligne correspondante.
+space|Sur le volume qui accueille {p}, combien de place reste disponible en unités lisibles ?|Quel espace reste libre sur le système de fichiers de {p} en format humain ?
+bytes|Pourrais-tu mesurer {p} en octets et renvoyer le nombre seul ?|Sans son nom, donne la taille du fichier {p} en octets.
+sort|J’aimerais voir les lignes de {p} triées, y compris les répétitions.|Peux-tu trier les lignes de {p} sans toucher au fichier ?
+unique|Je souhaite afficher les lignes triées de {p} en éliminant les doublons.|Trie les lignes de {p} et ne garde chaque valeur qu’une fois.
+runs|Dans {p} compte les répétitions consécutives de lignes sans trier.|Affiche les effectifs par groupe de lignes identiques adjacentes de {p}.
+stat|Quelles sont les métadonnées de {p}, dates et droits compris ?|Donne les informations de statut du fichier {p}.
+usage|Quel volume total occupe le dossier {p} sur disque en unités lisibles ?|Je voudrais un résumé lisible de la place prise par le répertoire {p}.
+hash|Calcule le condensé SHA256 associé à {p}.|Comment établir une empreinte SHA-256 pour {p} ?
+basename|Isole le nom final de {p} extension comprise.|Renvoie le dernier élément du chemin {p} sans ses dossiers.
+dirname|Je voudrais extraire la partie dossier du chemin {p}.|Quel est le chemin du répertoire parent de {p} ?
+numbered|Numérote à l’écran chaque ligne de {p}, même les vides.|Pour lire {p}, fais précéder toutes ses lignes de leur numéro.

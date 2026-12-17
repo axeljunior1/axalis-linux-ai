@@ -15,6 +15,7 @@ import segno
 import torch
 from src.axalis_ai.training.v2 import CK, ROOT, restore, tokenizer
 from src.axalis_ai.inference.dialogue import Dialogue
+from src.axalis_ai.inference import pointer
 
 STATIC = {"/": ("index.html","text/html; charset=utf-8"),
           "/app.js": ("app.js","text/javascript; charset=utf-8"),
@@ -39,12 +40,19 @@ class Engine:
         path,self.version=neural_checkpoint()
         self.model=restore(path)
         self.tok=tokenizer()
+        self.pointer=pointer.load() if pointer.PATH.is_file() else None
         self.lock=threading.Lock()
 
     def reply(self, q, mode):
         if mode=="hybrid":
             kind,label,text=self.hybrid.predict(q)
             return dict(kind=kind,text=text,version="hybrid-2.1",intent=label)
+        if mode=="pointer":
+            if self.pointer is None:
+                raise ValueError("Poids V3.1 indisponibles.")
+            kind,label,text=self.pointer.predict(q)
+            return dict(kind="structured" if kind=="answer" else kind,text=text,
+                        version="pointer-3.1",intent=label)
         ids=self.tok.prompt(q)
         if len(ids)>176:
             raise ValueError("Question trop longue pour le modèle neuronal. Raccourcis-la.")
@@ -88,7 +96,7 @@ class Handler(BaseHTTPRequestHandler):
             name,mime=STATIC[path]
             return self.send((ROOT/"web"/name).read_bytes(),mime=mime)
         if path=="/status":
-            return self.send(dict(local=self.local(),wifi=bool(self.server.network)))
+            return self.send(dict(local=self.local(),wifi=bool(self.server.network),pointer=bool(getattr(getattr(self.server,"engine",None),"pointer",None))))
         if self.local() and self.server.network and path=="/pair":
             link=self.server.link+"#"+self.server.key
             buf=io.BytesIO()
@@ -129,7 +137,7 @@ class Handler(BaseHTTPRequestHandler):
         if not self.local() and not hmac.compare_digest(self.headers.get("X-Axalis","").encode(),self.server.key.encode()):
             return self.send({},401)
         q,mode=data.get("q"),data.get("mode")
-        if not isinstance(q,str) or not 1<=len(q.strip())<=500 or mode not in ("hybrid","neural"):
+        if not isinstance(q,str) or not 1<=len(q.strip())<=500 or mode not in ("hybrid","neural","pointer"):
             return self.send(dict(error="Écris une question de 1 à 500 caractères."),400)
         engine=self.server.engine
         if not engine.lock.acquire(timeout=3):

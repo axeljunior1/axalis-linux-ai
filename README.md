@@ -1,5 +1,7 @@
 # AXALIS Linux AI
 
+**[Copie V3.1 · Troisième moteur expérimental](docs/V31.md)**
+
 **[V2.5 · Corpus et vérifications](docs/V25.md)**
 
 **[Hybride V2.1 · Résultats et limites](docs/V21.md)** · **[Feuille de route validée](docs/FEUILLE_DE_ROUTE.md)**

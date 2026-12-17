@@ -1,7 +1,7 @@
 # Reprise rapide · 17 décembre 2026
 
-[V3](V3.md) entraînée sur CPU avec le [corpus V2.5](V25.md). Micro retenu en mode neuronal expérimental, 458 592 paramètres, perte de validation 0,947. Une commande exacte sur 125 et aucun chemin reproduit sur 114 questions paramétrées. Le petit obtient zéro commande exacte. Ne pas exécuter les sorties.
+[Copie V3.1](V31.md) intégrée en troisième mode. Réseau de classification et de sélection des arguments, commandes par gabarits. Le [Transformer V3](V3.md) reste accessible en mode Neuronal. Hybride V2.1 par défaut. [Guide Windows](TP09.md), serveur local et Wi-Fi. Ne publier ni poids, ni codes, ni exports.
 
-[Hybride V2.1](V21.md) par défaut, 55/125 sur ce test élargi à 30 intentions. Deux moteurs vérifiés sur le serveur local. 52 tests réussis. [Guide PC et téléphone](TP09.md), Demarrer.cmd et Arreter.cmd. Ne publier ni code de connexion, ni export privé, ni poids.
+124/152 commandes sur la réserve ciblée, 71/125 sur le test précédent. Limites sur les motifs et les formulations numériques. 57 tests réussis et trois questions vérifiées sur les trois moteurs par HTTP local.
 
-Avant la [suite prévue](FEUILLE_DE_ROUTE.md), traiter la copie des chemins et des nombres avec de nouveaux scénarios réservés. Ne pas augmenter la taille du modèle sur ce seul corpus.
+Suite proposée avant la mémoire de la [feuille de route](FEUILLE_DE_ROUTE.md), utiliser le contexte des segments et isoler la contribution des données augmentées. Préparer une réserve indépendante.

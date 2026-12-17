@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-17 · Copie V3.1
+
+Ajout séparé du moteur structuré pour préserver le Transformer brut. 17/19 substitutions de dossier réussies, 71/125 commandes sur le lot précédent. [Protocole, résultats et limites](V31.md).
+
 ## 2026-12-17 · Comparaison V3
 
 Le micro minimise la perte de validation. Il reste expérimental car aucun chemin du test élargi ne figure dans les commandes générées. Hybride par défaut, poids locaux et rapports séparés. [Mesures et protocole](V3.md).

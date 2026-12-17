@@ -2,7 +2,7 @@ const $=s=>document.querySelector(s), el=(tag,text,cls)=>{let e=document.createE
 const panel=$('#panel'),body=$('#body'),input=$('textarea'),send=$('#send'),thread=$('#thread')
 let mode='hybrid',busy=false,local=false,ready=false,records=[],key=sessionStorage.getItem('access')||''
 if(location.hash){key=location.hash.slice(1);sessionStorage.setItem('access',key);history.replaceState(null,'','/')}
-const title=(m,v)=>m==='hybrid'?'Hybride V2.1':v.startsWith('neural-3-')?'Neuronal V3 · '+(v.endsWith('micro')?'micro':'petit'):'Neuronal V2'
+const title=(m,v)=>m==='pointer'?'Copie V3.1':m==='hybrid'?'Hybride V2.1':v.startsWith('neural-3-')?'Neuronal V3 · '+(v.endsWith('micro')?'micro':'petit'):'Neuronal V2'
 function button(txt,fn,cls){let b=el('button',txt,cls);b.type='button';b.onclick=fn;return b}
 function show(name){$('#heading').textContent=name;body.replaceChildren();if(!panel.open)panel.showModal();panel.scrollTop=0}
 $('#dismiss').onclick=()=>panel.close()
@@ -12,7 +12,7 @@ function update(){send.disabled=busy||!input.value.trim()||!ready;$('#new').disa
 function choose(m){
  mode=m
  document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(m===b.dataset.mode)))
- let msg=m==='neural'?'Modèle expérimental. Vérifie le chemin proposé, il peut être inventé. Ne les exécute pas.':'Décris ta tâche en français. Axalis te propose une commande et l’explique.'
+ let msg=m==='pointer'?'Mets les chemins entre guillemets. Vérifie la tâche et les arguments avant de noter la réponse.':m==='neural'?'Modèle expérimental. Vérifie le chemin proposé, il peut être inventé. Ne les exécute pas.':'Décris ta tâche en français. Axalis te propose une commande et l’explique.'
  $('#intro').textContent=msg
  notice(!thread.hidden&&m==='neural'?msg:'')
 }
@@ -61,7 +61,10 @@ function render(a,rec){
  let d=rec.result,meta=el('div',null,'meta')
  meta.innerHTML='<svg><use href="#logo"/></svg>';meta.append(el('span',title(rec.mode,d.version)),el('small',d.ms.toLocaleString('fr-FR')+' ms'))
  a.replaceChildren(meta)
- if(d.kind==='answer'){
+ if(d.kind==='structured'){
+  const [cmd,...detail]=d.text.split('\n')
+  a.append(el('h3','Commande expérimentale · ne pas exécuter'),el('pre',cmd),el('p',detail.join('\n'),'answer'))
+ }else if(d.kind==='answer'){
  let [cmd,...rest]=d.text.split('\n'),pre=el('pre'),b=button('Copier',()=>copy(cmd,b))
  pre.append(el('code',cmd),b);a.append(pre,el('p',rest.join('\n'),'answer'))
  }else{if(d.kind==='raw')a.append(el('h3','Sortie brute · chemin à vérifier · ne pas exécuter'));a.append(el('p',d.text,'answer'))}
@@ -87,5 +90,5 @@ async function ask(q){
 }
 $('#composer').onsubmit=e=>{e.preventDefault();let q=input.value.trim();if(!busy&&q&&ready){if(local||key)input.value='';ask(q)}}
 input.oninput=update;input.onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing&&!matchMedia('(pointer:coarse)').matches){e.preventDefault();$('#composer').requestSubmit()}}
-fetch('/status').then(r=>r.json()).then(d=>{local=d.local;ready=true;$('#mobile').hidden=!(local&&d.wifi);$('#state').classList.add('ok');$('#state').textContent=local?'PC local':'Wi-Fi local';if(!local&&!key)connect();update()}).catch(()=>{$('#state').textContent='Hors connexion';notice('Relance Axalis sur le PC, puis actualise la page.')})
+fetch('/status').then(r=>r.json()).then(d=>{local=d.local;ready=true;$('[data-mode="pointer"]').hidden=!d.pointer;$('#mobile').hidden=!(local&&d.wifi);$('#state').classList.add('ok');$('#state').textContent=local?'PC local':'Wi-Fi local';if(!local&&!key)connect();update()}).catch(()=>{$('#state').textContent='Hors connexion';notice('Relance Axalis sur le PC, puis actualise la page.')})
 update()

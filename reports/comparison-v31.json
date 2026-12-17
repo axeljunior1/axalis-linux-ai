@@ -1,0 +1,132 @@
+{
+  "sha256": "19c0f75a8d4e79f2af33a18e312065f84ed24a3c0064a26aae7682e0493fe605",
+  "fresh": {
+    "v31": {
+      "correct": {
+        "command": 124,
+        "p": 132,
+        "n": 16,
+        "number_command": 16,
+        "q": 4
+      },
+      "total": {
+        "command": 152,
+        "p": 152,
+        "n": 16,
+        "number_command": 16,
+        "q": 8
+      },
+      "ms": 0.73
+    },
+    "hybrid": {
+      "correct": {
+        "command": 72,
+        "p": 124,
+        "n": 16,
+        "number_command": 16,
+        "q": 8
+      },
+      "total": {
+        "command": 152,
+        "p": 152,
+        "n": 16,
+        "number_command": 16,
+        "q": 8
+      },
+      "ms": 0.98
+    },
+    "micro": {
+      "correct": {
+        "command": 0,
+        "p": 0,
+        "n": 0,
+        "number_command": 0,
+        "q": 0
+      },
+      "total": {
+        "command": 152,
+        "p": 152,
+        "n": 16,
+        "number_command": 16,
+        "q": 8
+      },
+      "ms": 155.97
+    }
+  },
+  "changed": {
+    "v31": {
+      "correct": {
+        "command": 17,
+        "p": 17,
+        "n": 2,
+        "number_command": 2,
+        "q": 1
+      },
+      "total": {
+        "command": 19,
+        "p": 19,
+        "n": 2,
+        "number_command": 2,
+        "q": 1
+      },
+      "ms": 1.07
+    },
+    "hybrid": {
+      "correct": {
+        "command": 7,
+        "p": 15,
+        "n": 2,
+        "number_command": 2,
+        "q": 1
+      },
+      "total": {
+        "command": 19,
+        "p": 19,
+        "n": 2,
+        "number_command": 2,
+        "q": 1
+      },
+      "ms": 0.91
+    },
+    "micro": {
+      "correct": {
+        "command": 0,
+        "p": 0,
+        "n": 2,
+        "number_command": 0,
+        "q": 0
+      },
+      "total": {
+        "command": 19,
+        "p": 19,
+        "n": 2,
+        "number_command": 2,
+        "q": 1
+      },
+      "ms": 146.7
+    }
+  },
+  "previous": {
+    "v31": {
+      "correct": {
+        "command": 71,
+        "p": 81,
+        "n": 3,
+        "number_command": 3,
+        "q": 3,
+        "clarify": 5,
+        "decline": 5
+      },
+      "total": {
+        "command": 125,
+        "p": 114,
+        "n": 12,
+        "number_command": 12,
+        "q": 6,
+        "clarify": 6,
+        "decline": 5
+      },
+      "ms": 0.66
+    }
+  }
+}
