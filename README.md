@@ -4,7 +4,7 @@
 
 **[Hybride V2.1 · Résultats et limites](docs/V21.md)** · **[Feuille de route validée](docs/FEUILLE_DE_ROUTE.md)**
 
-20 intentions de consultation dans le mode hybride. Le mode neuronal reste en V2. Les données de test sont synthétiques.
+20 intentions de consultation dans le mode hybride. Le [modèle neuronal expérimental V3](docs/V3.md) peut inventer des chemins. Il se charge si ses poids sont disponibles. Les données de test sont synthétiques.
 
 **[Interface de test Windows · Guide TP 09](docs/TP09.md)**. Avec les poids locaux V2 disponibles, ouvrir Demarrer.cmd puis choisir Guide. Pour fermer le serveur, utiliser Arreter.cmd.
 

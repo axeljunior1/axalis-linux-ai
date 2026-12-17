@@ -1,0 +1,53 @@
+{
+  "profile": "micro",
+  "config": {
+    "vocab_size": 1024,
+    "context_length": 256,
+    "d_model": 96,
+    "n_layers": 3,
+    "n_heads": 4,
+    "d_ff": 384,
+    "tie_embeddings": true
+  },
+  "seed": 73,
+  "threads": 4,
+  "batch": 24,
+  "corpus": "4bb4362b931b05b02e6079cf45a3273707706a963543ea1f3b0dbcce1b60f446",
+  "parameters": 458592,
+  "epochs": [
+    {
+      "validation_loss": 2.178390149380946,
+      "full_matches": 0,
+      "lr": 0.001,
+      "seconds": 29.07942439999897,
+      "tokens_s": 15982.43464544011,
+      "process_peak_mib": 414.41796875
+    },
+    {
+      "validation_loss": 1.406810414558798,
+      "full_matches": 0,
+      "lr": 0.00075,
+      "seconds": 28.433860099999947,
+      "tokens_s": 16345.300932250168,
+      "process_peak_mib": 415.125
+    },
+    {
+      "validation_loss": 1.0579203028647433,
+      "full_matches": 0,
+      "lr": 0.0004,
+      "seconds": 28.382004199998846,
+      "tokens_s": 16375.164936379613,
+      "process_peak_mib": 415.125
+    },
+    {
+      "validation_loss": 0.9469890328150175,
+      "full_matches": 0,
+      "lr": 0.0002,
+      "seconds": 27.527042699999583,
+      "tokens_s": 16883.7606373171,
+      "process_peak_mib": 416.75390625
+    }
+  ],
+  "pilot_seconds": 1.3439416000001074,
+  "selected_epoch": 4
+}

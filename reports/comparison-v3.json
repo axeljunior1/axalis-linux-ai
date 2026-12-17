@@ -1,0 +1,106 @@
+{
+  "selected": "micro",
+  "corpus": "4bb4362b931b05b02e6079cf45a3273707706a963543ea1f3b0dbcce1b60f446",
+  "scores": {
+    "hybrid": {
+      "correct": {
+        "utility": 51,
+        "literal_path": 79,
+        "variable": 48,
+        "command": 55,
+        "full": 56,
+        "typo": 15,
+        "fixed": 7,
+        "clarify": 5,
+        "decline": 5
+      },
+      "total": {
+        "variable": 114,
+        "utility": 114,
+        "literal_path": 114,
+        "command": 125,
+        "full": 136,
+        "typo": 34,
+        "fixed": 11,
+        "clarify": 6,
+        "decline": 5
+      },
+      "ms_per_request": 1.394514705880818
+    },
+    "v2-v1-73": {
+      "correct": {
+        "utility": 15,
+        "literal_path": 0,
+        "variable": 0,
+        "command": 0,
+        "full": 0,
+        "typo": 0,
+        "fixed": 0,
+        "clarify": 0,
+        "decline": 0
+      },
+      "total": {
+        "variable": 114,
+        "utility": 114,
+        "literal_path": 114,
+        "command": 125,
+        "full": 136,
+        "typo": 34,
+        "fixed": 11,
+        "clarify": 6,
+        "decline": 5
+      },
+      "ms_per_request": 468.03018308823727
+    },
+    "v3-micro": {
+      "correct": {
+        "utility": 54,
+        "literal_path": 0,
+        "variable": 0,
+        "command": 1,
+        "full": 0,
+        "typo": 0,
+        "fixed": 1,
+        "clarify": 0,
+        "decline": 0
+      },
+      "total": {
+        "variable": 114,
+        "utility": 114,
+        "literal_path": 114,
+        "command": 125,
+        "full": 136,
+        "typo": 34,
+        "fixed": 11,
+        "clarify": 6,
+        "decline": 5
+      },
+      "ms_per_request": 165.82203088234886
+    },
+    "v3-v1": {
+      "correct": {
+        "utility": 47,
+        "literal_path": 0,
+        "variable": 0,
+        "command": 0,
+        "full": 0,
+        "typo": 0,
+        "fixed": 0,
+        "clarify": 0,
+        "decline": 0
+      },
+      "total": {
+        "variable": 114,
+        "utility": 114,
+        "literal_path": 114,
+        "command": 125,
+        "full": 136,
+        "typo": 34,
+        "fixed": 11,
+        "clarify": 6,
+        "decline": 5
+      },
+      "ms_per_request": 475.262039705887
+    }
+  }
+}

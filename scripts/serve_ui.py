@@ -21,11 +21,23 @@ STATIC = {"/": ("index.html","text/html; charset=utf-8"),
           "/style.css": ("style.css","text/css; charset=utf-8")}
 
 
+def neural_checkpoint():
+    report = ROOT/"reports/comparison-v3.json"
+    if report.is_file():
+        profile = json.loads(report.read_bytes())["selected"]
+        if profile in ("micro","v1"):
+            path = CK/f"v3-{profile}.pt"
+            if path.is_file():
+                return path, "neural-3-"+profile
+    return CK/"v2-v1-73.pt", "neural-2"
+
+
 class Engine:
     def __init__(self):
         torch.set_num_threads(2)
         self.hybrid=Dialogue(torch.load(CK/"v2-hybrid.pt",map_location="cpu",weights_only=True))
-        self.model=restore(CK/"v2-v1-73.pt")
+        path,self.version=neural_checkpoint()
+        self.model=restore(path)
         self.tok=tokenizer()
         self.lock=threading.Lock()
 
@@ -37,7 +49,7 @@ class Engine:
         if len(ids)>176:
             raise ValueError("Question trop longue pour le modèle neuronal. Raccourcis-la.")
         raw=self.tok.decode(self.model.generate(ids,80),errors="replace")
-        return dict(kind="raw",version="neural-2",text="".join(c for c in raw if c.isprintable() or c=="\n") or "Réponse vide.")
+        return dict(kind="raw",version=self.version,text="".join(c for c in raw if c.isprintable() or c=="\n") or "Réponse vide.")
 
 
 class Handler(BaseHTTPRequestHandler):

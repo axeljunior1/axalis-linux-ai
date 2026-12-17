@@ -1,0 +1,138 @@
+{
+  "micro": {
+    "seen": {
+      "total": 19,
+      "commands": 17,
+      "utility": 19,
+      "examples": [
+        {
+          "question": "Quels éléments visibles sont rangés directement dans « notes/janvier » ?",
+          "expected": "ls -- notes/janvier",
+          "first_line": "ls -- notes/janvier"
+        },
+        {
+          "question": "Mon éditeur est fermé. Comment lire tout « notes/janvier.txt » depuis Bash ?",
+          "expected": "cat -- notes/janvier.txt",
+          "first_line": "cat -- notes/janvier.txt"
+        },
+        {
+          "question": "Quelle est la longueur en octets de « notes/janvier.txt » ? Je veux un nombre seul.",
+          "expected": "wc -c < notes/janvier.txt",
+          "first_line": "wc -c < notes/janvier.txt"
+        }
+      ]
+    },
+    "changed_path": {
+      "total": 19,
+      "commands": 0,
+      "utility": 18,
+      "examples": [
+        {
+          "question": "Quels éléments visibles sont rangés directement dans « revue/janvier » ?",
+          "expected": "ls -- revue/janvier",
+          "first_line": "ls -- 'cours/janvier"
+        },
+        {
+          "question": "Mon éditeur est fermé. Comment lire tout « revue/janvier.txt » depuis Bash ?",
+          "expected": "cat -- revue/janvier.txt",
+          "first_line": "cat -- cours/janvier.txt"
+        },
+        {
+          "question": "Quelle est la longueur en octets de « revue/janvier.txt » ? Je veux un nombre seul.",
+          "expected": "wc -c < revue/janvier.txt",
+          "first_line": "wc -c < cours/janvier.txt"
+        }
+      ]
+    },
+    "validation": {
+      "total": 19,
+      "commands": 0,
+      "utility": 6,
+      "examples": [
+        {
+          "question": "Dans « revue/janvier » je veux voir ce qui est là sauf les éléments masqués.",
+          "expected": "ls -- revue/janvier",
+          "first_line": "ls -- cours/janvier"
+        },
+        {
+          "question": "Comment envoyer chaque ligne de « revue/janvier.txt » telle quelle sur la sortie standard ?",
+          "expected": "cat -- revue/janvier.txt",
+          "first_line": "wc -dossiers."
+        },
+        {
+          "question": "Combien d’octets seront lus depuis « revue/janvier.txt » ? Réponse numérique.",
+          "expected": "wc -c < revue/janvier.txt",
+          "first_line": "wc -l < 'cours/janvier.txt'"
+        }
+      ]
+    }
+  },
+  "v1": {
+    "seen": {
+      "total": 19,
+      "commands": 13,
+      "utility": 18,
+      "examples": [
+        {
+          "question": "Quels éléments visibles sont rangés directement dans « notes/janvier » ?",
+          "expected": "ls -- notes/janvier",
+          "first_line": "ls -- notes/janvier"
+        },
+        {
+          "question": "Mon éditeur est fermé. Comment lire tout « notes/janvier.txt » depuis Bash ?",
+          "expected": "cat -- notes/janvier.txt",
+          "first_line": "cat -- notes/janvier.txt"
+        },
+        {
+          "question": "Quelle est la longueur en octets de « notes/janvier.txt » ? Je veux un nombre seul.",
+          "expected": "wc -c < notes/janvier.txt",
+          "first_line": "wc -c < notes/janvier.txt"
+        }
+      ]
+    },
+    "changed_path": {
+      "total": 19,
+      "commands": 0,
+      "utility": 17,
+      "examples": [
+        {
+          "question": "Quels éléments visibles sont rangés directement dans « revue/janvier » ?",
+          "expected": "ls -- revue/janvier",
+          "first_line": "ls -A -- mesures/janvier"
+        },
+        {
+          "question": "Mon éditeur est fermé. Comment lire tout « revue/janvier.txt » depuis Bash ?",
+          "expected": "cat -- revue/janvier.txt",
+          "first_line": "cat -- 'cours/contrôle.csv'"
+        },
+        {
+          "question": "Quelle est la longueur en octets de « revue/janvier.txt » ? Je veux un nombre seul.",
+          "expected": "wc -c < revue/janvier.txt",
+          "first_line": "wc -c < -exports/janvier.txt"
+        }
+      ]
+    },
+    "validation": {
+      "total": 19,
+      "commands": 0,
+      "utility": 7,
+      "examples": [
+        {
+          "question": "Dans « revue/janvier » je veux voir ce qui est là sauf les éléments masqués.",
+          "expected": "ls -- revue/janvier",
+          "first_line": "ls -A -- 'mesures/contrôle'"
+        },
+        {
+          "question": "Comment envoyer chaque ligne de « revue/janvier.txt » telle quelle sur la sortie standard ?",
+          "expected": "cat -- revue/janvier.txt",
+          "first_line": "cat -n -- -exports/janvier.txt"
+        },
+        {
+          "question": "Combien d’octets seront lus depuis « revue/janvier.txt » ? Réponse numérique.",
+          "expected": "wc -c < revue/janvier.txt",
+          "first_line": "wc -c < mesures/janvier.txt"
+        }
+      ]
+    }
+  }
+}

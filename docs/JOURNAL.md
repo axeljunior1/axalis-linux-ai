@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-17 · Comparaison V3
+
+Le micro minimise la perte de validation. Il reste expérimental car aucun chemin du test élargi ne figure dans les commandes générées. Hybride par défaut, poids locaux et rapports séparés. [Mesures et protocole](V3.md).
+
 ## 2026-12-17 · Données V2.5
 
 Séparation par scénarios pour préparer une comparaison des modèles sur les mêmes exemples. Références externes hors entraînement. 5 098 exemples train et 5 027 commandes distinctes vérifiées sur les trois lots. 49 tests réussis. [Méthode et preuves](V25.md).

@@ -2,7 +2,7 @@ const $=s=>document.querySelector(s), el=(tag,text,cls)=>{let e=document.createE
 const panel=$('#panel'),body=$('#body'),input=$('textarea'),send=$('#send'),thread=$('#thread')
 let mode='hybrid',busy=false,local=false,ready=false,records=[],key=sessionStorage.getItem('access')||''
 if(location.hash){key=location.hash.slice(1);sessionStorage.setItem('access',key);history.replaceState(null,'','/')}
-const title=m=>m==='hybrid'?'Hybride V2.1':'Neuronal V2'
+const title=(m,v)=>m==='hybrid'?'Hybride V2.1':v.startsWith('neural-3-')?'Neuronal V3 · '+(v.endsWith('micro')?'micro':'petit'):'Neuronal V2'
 function button(txt,fn,cls){let b=el('button',txt,cls);b.type='button';b.onclick=fn;return b}
 function show(name){$('#heading').textContent=name;body.replaceChildren();if(!panel.open)panel.showModal();panel.scrollTop=0}
 $('#dismiss').onclick=()=>panel.close()
@@ -12,7 +12,7 @@ function update(){send.disabled=busy||!input.value.trim()||!ready;$('#new').disa
 function choose(m){
  mode=m
  document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(m===b.dataset.mode)))
- let msg=m==='neural'?'Modèle expérimental. Les réponses peuvent être incohérentes. Ne les exécute pas.':'Décris ta tâche en français. Axalis te propose une commande et l’explique.'
+ let msg=m==='neural'?'Modèle expérimental. Vérifie le chemin proposé, il peut être inventé. Ne les exécute pas.':'Décris ta tâche en français. Axalis te propose une commande et l’explique.'
  $('#intro').textContent=msg
  notice(!thread.hidden&&m==='neural'?msg:'')
 }
@@ -59,12 +59,12 @@ async function copy(txt,b){
 }
 function render(a,rec){
  let d=rec.result,meta=el('div',null,'meta')
- meta.innerHTML='<svg><use href="#logo"/></svg>';meta.append(el('span',title(rec.mode)),el('small',d.ms.toLocaleString('fr-FR')+' ms'))
+ meta.innerHTML='<svg><use href="#logo"/></svg>';meta.append(el('span',title(rec.mode,d.version)),el('small',d.ms.toLocaleString('fr-FR')+' ms'))
  a.replaceChildren(meta)
  if(d.kind==='answer'){
  let [cmd,...rest]=d.text.split('\n'),pre=el('pre'),b=button('Copier',()=>copy(cmd,b))
  pre.append(el('code',cmd),b);a.append(pre,el('p',rest.join('\n'),'answer'))
- }else{if(d.kind==='raw')a.append(el('h3','Sortie brute · ne pas exécuter'));a.append(el('p',d.text,'answer'))}
+ }else{if(d.kind==='raw')a.append(el('h3','Sortie brute · chemin à vérifier · ne pas exécuter'));a.append(el('p',d.text,'answer'))}
  let tools=el('div',null,'tools')
  for(let label of ['Correct','Incorrect','À préciser']){
  let b=button(label,()=>{rec.note=rec.note===label?null:label;tools.querySelectorAll('[aria-pressed]').forEach(x=>x.setAttribute('aria-pressed',String(x.textContent===rec.note)))})
