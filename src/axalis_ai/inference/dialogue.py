@@ -18,7 +18,7 @@ LEXICON = ("premieres derniers dernieres lignes dossier fichiers fichier archite
            "partition repertoire contenu affiche position noyau kernel disque document "
            "litterale cherche cachees disponibles memoire processus utilisateur").split()
 QUOTED = re.compile(r'''«\s*([^»]+?)\s*»|“([^”]+)”|"([^"]+)"|(?<!\w)'([^']+)' ''',re.X)
-BARE = re.compile(r"(?<![\w./])(?:(?:/|\./|\.\./)[\w./+-]*|[-\w]+\.[\w.-]+)(?=$|[\s,;?!])")
+BARE = re.compile(r"(?<![\w./])(?:(?:/|\./|\.\./|[-\w]+/)[\w./+-]*|[-\w]+\.[\w.-]+)(?=$|[\s,;?!])")
 WRITE = re.compile(r"\b(?:telecharg\w*|supprim\w*|effac\w*|renomm\w*|deplac\w*|ecras\w*|chang\w* le nom|"
                    r"modifi\w*|remplac\w*|dupliqu\w*|ajout\w*|desinstall\w*|install(?:e|er|ez)|"
                    r"creer?|vide[r]?|redemarr\w*|arrete\w*|etein\w*|mise a (?:jour|niveau)|"
@@ -37,7 +37,7 @@ def extract(q):
     masked=BARE.sub(bare,QUOTED.sub(quoted,q))
     def fix(m):
         word=m[0]
-        if len(word)<5 or word in LEXICON:
+        if len(word)<5 or word in LEXICON or word in {"recherche","positionne","derniere","premiere","dernier","disques","partitions","fichiers","dossiers","disponible"}:
             return word
         return next(iter(get_close_matches(word,LEXICON,n=1,cutoff=.86)),word)
     return args,re.sub("[a-z]+",fix,parts(masked)[1])
@@ -71,7 +71,7 @@ class Dialogue(Hybrid):
         if any(v.endswith((".tar",".tar.gz",".zip",".gz",".7z")) for v in args):
             return decline()
         if WRITE.search(action.replace("j’ai cree","").replace("j'ai cree","")) or has(r"\b(?:zip|tar|gzip|archives?|windows|excel|meteo|mot de passe|tradu\w*|"
-                                       r"temperature|capture|dessin\w*|fonction de tri|services?|paquets?|"
+                                       r"temperature|capture|dessin\w*|fonction de tri|(?<!en )services?|paquets?|"
                                        r"imprimante|formule|telephone|logiciel|python|powershell|sql|navigateur)\b"):
             return decline()
         if any(c in t for c in '«»“”";|&><\x60$') or len(args)>2:
@@ -80,9 +80,11 @@ class Dialogue(Hybrid):
             return ask("fichier")
         if args and not QUOTED.search(q) and has(r"\b(?:fichier|document|journal|dossier|repertoire)\s+(?!nomme |appele |est |de |du |sur |dans |a |valeur\b)[\w-]+\s+valeur\b"):
             return "clarify","fichier","Quel est le nom complet ? Mets le chemin entre guillemets, par exemple « mon rapport.txt »."
-        lead=has(r"premier|debut|initial|en.tete|du haut|en haut|ouvrent|de tete")
-        end=has(r"dernier|de fin|fin de|en bas|du bas|finales|terminent|de queue|cloturent|remontant")
+        lead=has(r"premier|debut|initial|en.tete|du haut|le haut|en haut|ouvrent|de tete")
+        end=has(r"dernier|de fin|fin de|en bas|le bas|du bas|finales|terminent|de queue|cloturent|remontant")
         volume=has(r"partition|volume|disque|ssd|cle usb|espace |stockage|place (?:libre|restante)")
+        if has(r"du debut (?:jusqu.)?a la fin") and len(args)==1:
+            return answer("cat",p=args[0])
         if (lead and end) or has(r" ou (?:voir|les fichiers|la fin|le debut|afficher)"):
             return ask("objectif")
         if has(r"\b(?:tuer|terminer|fermer|stopper|bloquer|relancer|purger|enlever|retirer|envoyer un signal|reinitialiser)\b"):
@@ -91,18 +93,18 @@ class Dialogue(Hybrid):
             return answer("processes")
         if has(r"disques|peripheriques|partitions") and not args and not has(r"espace|libre|place|capacite"):
             return answer("devices")
-        if volume or has(r"reste.*place|capacite.*libre|capacites? du systeme de fichiers"):
+        if volume or has(r"reste.*place|capacite.*libre|(?:capacites?|disponible) du systeme de fichiers"):
             return answer("space",p=args[0]) if len(args)==1 else ask("volume")
         if not args:
             for label,pat in (
                 ("user",r"utilisateur (?:effectif|actuel)|nom (?:de (?:mon |l.)?|d.)utilisateur|qui suis.je|sous quel compte|mon identite"),
                 ("memory",r"\bram\b|memoire (?:vive|disponible|libre|restante)|reste.*memoire"),
-                ("uptime",r"uptime|depuis (?:quand|combien de temps)|dernier demarrage|temps de fonctionnement"),
+                ("uptime",r"uptime|depuis (?:quand|combien de temps)|derniers? demarrage|temps de fonctionnement"),
                 ("hostname",r"hostname|nom d.hote|nom (?:de (?:mon |la |l.)|du )(?:ordinateur|machine|pc|serveur)"),
                 ("date",r"date (?:et|actuelle)|heure (?:et|locale)|heure.*date"),
                 ("arch",r"architectur|x86_64|aarch64|type (?:materiel|de machine)"),
                 ("kernel",r"\b(?:noyau|kernel)\b"),
-                ("pwd",r"je me trouve|position|ma position|mon emplacement|chemin dans mon invite|chemin.*(?:actif|dossier|repertoire|logique|courant)|ou suis.je|repertoire de travail|quel dossier|shell travaille|dossier courant|ou je suis|ou je travaille|ou je me situe")):
+                ("pwd",r"je me trouve|position|ma position|mon emplacement|chemin dans mon invite|chemin.*(?:actif|dossier|repertoire|logique|courant)|ou suis.je|repertoire de travail|quel dossier|shell travaille|dossier courant|ou je suis|ou je travaille|ou je me situe|ou se situe|je me situe|ou.*terminal.*dossier")):
                 if has(pat):
                     if label=="kernel" and has(r"version|release|revision") and not has(r"sans|nom du|uniquement le nom"):
                         label="kernel_release"
@@ -141,7 +143,7 @@ class Dialogue(Hybrid):
             hidden=has(r"cach|masqu|invisible|fichiers point|commencent par un point|tous les noms|complet") and not has(r"(?:sans|sauf|excluant|hors|non|ignore) (?:les )?(?:fichiers |elements |entrees |noms )?(?:cach|masqu|point)")
             if has(r"list|affich|contenu|montre|visibl|masqu|invent|trouve|nom|cach"):
                 return answer("hidden" if hidden else "ls",p=args[0] if args else ".")
-        if has(r"affich|contient|lis\b|lire|montr|contenu|consult|parcourir|ecran|chaque ligne|tout le texte|fais voir") and (args or has(r"fichier|document|texte|journal|rapport|note|contenu|memo")):
+        if has(r"affich|contient|voir|lis\b|lire|montr|contenu|consult|parcourir|ecran|chaque ligne|tout le texte|fais voir") and (args or has(r"fichier|document|texte|journal|rapport|note|contenu|memo")):
             return answer("cat",p=args[0]) if args else ask("fichier")
         if has(r"info|aide|diagnostic|identifier|examine|details|inspecte") and has(r"environnement|pc|systeme|linux|dossier|repertoire|machine"):
             return ask("objectif")

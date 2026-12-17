@@ -60,7 +60,7 @@ def score(model,items):
             errors.append(dict(id=item["id"],expected=item.get("intent",item.get("reason")),
                                actual=label,response=text))
     return dict(counts={g:[hits[g],n] for g,n in totals.items()},errors=errors,
-                p95_ms=sorted(times)[208],max_ms=max(times))
+                p95_ms=sorted(times)[(95*len(times)-1)//100],max_ms=max(times))
 
 
 if __name__=="__main__":

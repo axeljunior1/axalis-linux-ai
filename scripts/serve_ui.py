@@ -14,7 +14,7 @@ from urllib.parse import urlsplit
 import segno
 import torch
 from src.axalis_ai.training.v2 import CK, ROOT, restore, tokenizer
-from src.axalis_ai.inference.hybrid import Hybrid
+from src.axalis_ai.inference.dialogue import Dialogue
 
 STATIC = {"/": ("index.html","text/html; charset=utf-8"),
           "/app.js": ("app.js","text/javascript; charset=utf-8"),
@@ -24,7 +24,7 @@ STATIC = {"/": ("index.html","text/html; charset=utf-8"),
 class Engine:
     def __init__(self):
         torch.set_num_threads(2)
-        self.hybrid=Hybrid(torch.load(CK/"v2-hybrid.pt",map_location="cpu",weights_only=True))
+        self.hybrid=Dialogue(torch.load(CK/"v2-hybrid.pt",map_location="cpu",weights_only=True))
         self.model=restore(CK/"v2-v1-73.pt")
         self.tok=tokenizer()
         self.lock=threading.Lock()
@@ -32,12 +32,12 @@ class Engine:
     def reply(self, q, mode):
         if mode=="hybrid":
             kind,label,text=self.hybrid.predict(q)
-            return dict(kind=kind,text=text)
+            return dict(kind=kind,text=text,version="hybrid-2.1",intent=label)
         ids=self.tok.prompt(q)
         if len(ids)>176:
             raise ValueError("Question trop longue pour le modèle neuronal. Raccourcis-la.")
         raw=self.tok.decode(self.model.generate(ids,80),errors="replace")
-        return dict(kind="raw",text="".join(c for c in raw if c.isprintable() or c=="\n") or "Réponse vide.")
+        return dict(kind="raw",version="neural-2",text="".join(c for c in raw if c.isprintable() or c=="\n") or "Réponse vide.")
 
 
 class Handler(BaseHTTPRequestHandler):

@@ -2,7 +2,7 @@ const $=s=>document.querySelector(s), el=(tag,text,cls)=>{let e=document.createE
 const panel=$('#panel'),body=$('#body'),input=$('textarea'),send=$('#send'),thread=$('#thread')
 let mode='hybrid',busy=false,local=false,ready=false,records=[],key=sessionStorage.getItem('access')||''
 if(location.hash){key=location.hash.slice(1);sessionStorage.setItem('access',key);history.replaceState(null,'','/')}
-const title=m=>m==='hybrid'?'Hybride':'Neuronal'
+const title=m=>m==='hybrid'?'Hybride V2.1':'Neuronal V2'
 function button(txt,fn,cls){let b=el('button',txt,cls);b.type='button';b.onclick=fn;return b}
 function show(name){$('#heading').textContent=name;body.replaceChildren();if(!panel.open)panel.showModal();panel.scrollTop=0}
 $('#dismiss').onclick=()=>panel.close()
