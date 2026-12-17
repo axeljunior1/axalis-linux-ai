@@ -1,0 +1,79 @@
+{
+  "parent": "3444008d731b3099dfe4ff19fb0ef8249257e66ffc3e05c026d147fb1dadf80c",
+  "extra": "043cd437459a53a41f63e51c18a9b15b9034ccd230af1b7ee9406789e6278fbd",
+  "runs": [
+    {
+      "seed": 73,
+      "params": 325653,
+      "epochs": [
+        {
+          "exact": 116,
+          "paths": 138,
+          "seconds": 10.812330000000657,
+          "peak_mib": 417.3671875
+        },
+        {
+          "exact": 119,
+          "paths": 142,
+          "seconds": 10.44706210000004,
+          "peak_mib": 435.3203125
+        }
+      ],
+      "pilot_s": 1.182557899999665,
+      "selected": 2,
+      "best": [
+        119,
+        142
+      ]
+    },
+    {
+      "seed": 42,
+      "params": 325653,
+      "epochs": [
+        {
+          "exact": 156,
+          "paths": 184,
+          "seconds": 10.734863300000143,
+          "peak_mib": 435.3203125
+        },
+        {
+          "exact": 151,
+          "paths": 186,
+          "seconds": 10.737663300002168,
+          "peak_mib": 435.3203125
+        }
+      ],
+      "pilot_s": 1.0842818000019179,
+      "selected": 1,
+      "best": [
+        156,
+        184
+      ]
+    },
+    {
+      "seed": 19,
+      "params": 325653,
+      "epochs": [
+        {
+          "exact": 120,
+          "paths": 181,
+          "seconds": 10.570943200000329,
+          "peak_mib": 435.3203125
+        },
+        {
+          "exact": 128,
+          "paths": 180,
+          "seconds": 10.649005200000829,
+          "peak_mib": 435.3203125
+        }
+      ],
+      "pilot_s": 1.071268699997745,
+      "selected": 2,
+      "best": [
+        128,
+        180
+      ]
+    }
+  ],
+  "chosen": 19
+}

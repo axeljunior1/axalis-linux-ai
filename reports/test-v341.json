@@ -1,0 +1,326 @@
+{
+  "prefix": "adapt341",
+  "adapt": "a77485cb1e1079746439d7991439389d29a6bb07da5ead264cb663a9c2159647",
+  "training": "3444008d731b3099dfe4ff19fb0ef8249257e66ffc3e05c026d147fb1dadf80c",
+  "chosen": 19,
+  "validation": {
+    "command": {
+      "mean": 134.33333333333334,
+      "sd": 19.295940851208403
+    },
+    "span_p": {
+      "mean": 168.66666666666666,
+      "sd": 23.180451534284945
+    }
+  },
+  "p95_ms": 6.721999998262618,
+  "median_ms": 2.3387500004901085,
+  "segments": {
+    "counts": {
+      "command": 102,
+      "utility": 121,
+      "p": 181,
+      "span_p": 181,
+      "n": 20,
+      "span_n": 20,
+      "q": 4,
+      "span_q": 5
+    },
+    "errors": [
+      {
+        "question": "J’ai besoin des noms non cachés directement dans le répertoire falaise/rubis.",
+        "expected": "ls -- falaise/rubis",
+        "line": "sort -- falaise/rubis"
+      },
+      {
+        "question": "J’ai besoin des noms non cachés directement dans le répertoire \"lot 5 falaise/épice\".",
+        "expected": "ls -- 'lot 5 falaise/épice'",
+        "line": "sort -- 'lot 5 falaise/épice'"
+      },
+      {
+        "question": "J’ai besoin des noms non cachés directement dans le répertoire “-zone-falaise/série 56”.",
+        "expected": "ls -- '-zone-falaise/série 56'",
+        "line": "basename -- '-zone-falaise/série 56'"
+      },
+      {
+        "question": "J’ai besoin des noms non cachés directement dans le répertoire « falaise/l'ami ».",
+        "expected": "ls -- 'falaise/l'\"'\"'ami'",
+        "line": "sort -- 'falaise/l'\"'\"'ami'"
+      },
+      {
+        "question": "J’ai besoin des noms non cachés directement dans le répertoire \"lot 5 falaise/corail-8\".",
+        "expected": "ls -- 'lot 5 falaise/corail-8'",
+        "line": "sort -- 'lot 5 falaise/corail-8'"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "question": "J’ai besoin des noms non cachés directement dans le répertoire falaise/rubis.",
+      "generated": "sort -- falaise/rubis",
+      "expected": "ls -- falaise/rubis"
+    },
+    {
+      "question": "Fais apparaître toutes les entrées de \"lot 5 falaise/page7\" même masquées sauf . et ..",
+      "generated": "ls -A -- 'lot 5 falaise/page7'",
+      "expected": "ls -A -- 'lot 5 falaise/page7'"
+    },
+    {
+      "question": "Je souhaite consulter exactement les 54 lignes qui ouvrent \"lot 5 falaise/corail-8.txt\".",
+      "generated": "tail -n 54 -- 'lot 5 falaise/corail-8.txt'",
+      "expected": "head -n 54 -- 'lot 5 falaise/corail-8.txt'"
+    },
+    {
+      "question": "Renvoie un entier qui représente le nombre de mots de \"lot 5 falaise/épice.txt\" sans citer le nom.",
+      "generated": "wc -w < 'lot 5 falaise/épice.txt'",
+      "expected": "wc -w < 'lot 5 falaise/épice.txt'"
+    },
+    {
+      "question": "Peux-tu afficher juste le compte des fins de ligne présentes dans “-zone-falaise/test-jour.csv” ?",
+      "generated": "wc -l -- -zone-falaise/test-jour.csv",
+      "expected": "wc -l < -zone-falaise/test-jour.csv"
+    },
+    {
+      "question": "Je vérifie le stockage disponible sur le volume de “-zone-falaise/été bleu”, format humain stp.",
+      "generated": "df -h -- '-zone-falaise/été'",
+      "expected": "df -h -- '-zone-falaise/été bleu'"
+    },
+    {
+      "question": "Montre “-zone-falaise/série 56.md” avec ses lignes classées dans l’ordre sans enlever les doubles.",
+      "generated": "uniq -u -- '-zone-falaise/série 56.md'",
+      "expected": "sort -- '-zone-falaise/série 56.md'"
+    },
+    {
+      "question": "En triant falaise/bloc.md peux-tu garder une seule ligne de chaque sorte ?",
+      "generated": "wc -l < falaise/bloc.md",
+      "expected": "sort -u -- falaise/bloc.md"
+    },
+    {
+      "question": "Donne une vue des métadonnées du fichier falaise/rose.log avec les permissions.",
+      "generated": "stat -- falaise/rose.log",
+      "expected": "stat -- falaise/rose.log"
+    },
+    {
+      "question": "Produis une empreinte de contrôle avec SHA256 pour le document « falaise/l'ami.csv ».",
+      "generated": "sha256sum -- 'falaise/l'\"'\"'ami.csv'",
+      "expected": "sha256sum -- 'falaise/l'\"'\"'ami.csv'"
+    },
+    {
+      "question": "J’extrais de falaise/rubis.log la partie répertoire sans le dernier composant, comment faire ?",
+      "generated": "dirname -- falaise/rubis.log",
+      "expected": "dirname -- falaise/rubis.log"
+    },
+    {
+      "question": "Pour contrôler \"lot 5 falaise/page7.txt\", affiche un numéro en face de toute ligne même vide.",
+      "generated": "cat -n -- 'lot 5 falaise/page7.txt'",
+      "expected": "cat -n -- 'lot 5 falaise/page7.txt'"
+    }
+  ],
+  "assistant-3.3": {
+    "counts": {
+      "command": 158,
+      "utility": 170,
+      "p": 158,
+      "n": 20,
+      "q": 10
+    },
+    "errors": [
+      {
+        "question": "J’ai besoin des noms non cachés directement dans le répertoire falaise/rubis.",
+        "expected": "ls -- falaise/rubis",
+        "line": "ls -- falaise/rubis."
+      },
+      {
+        "question": "J’ai besoin des noms non cachés directement dans le répertoire falaise/rose.",
+        "expected": "ls -- falaise/rose",
+        "line": "ls -- falaise/rose."
+      },
+      {
+        "question": "J’ai besoin des noms non cachés directement dans le répertoire falaise/bloc.",
+        "expected": "ls -- falaise/bloc",
+        "line": "ls -- falaise/bloc."
+      },
+      {
+        "question": "Sur la sortie standard affiche l’intégralité de mon document falaise/rubis.log.",
+        "expected": "cat -- falaise/rubis.log",
+        "line": "cat -- falaise/rubis.log."
+      },
+      {
+        "question": "Sur la sortie standard affiche l’intégralité de mon document falaise/rose.log.",
+        "expected": "cat -- falaise/rose.log",
+        "line": "cat -- falaise/rose.log."
+      }
+    ]
+  },
+  "token_copy": {
+    "counts": {
+      "command": 0,
+      "utility": 80,
+      "p": 0,
+      "bad_quotes": 79,
+      "n": 4,
+      "q": 0
+    },
+    "errors": [
+      {
+        "question": "J’ai besoin des noms non cachés directement dans le répertoire falaise/rubis.",
+        "expected": "ls -- falaise/rubis",
+        "line": "ls -A -- ' ' ' '"
+      },
+      {
+        "question": "J’ai besoin des noms non cachés directement dans le répertoire \"lot 5 falaise/épice\".",
+        "expected": "ls -- 'lot 5 falaise/épice'",
+        "line": "ls -A -- 'l'\"'\"'laise/épice - cachées le fa' ignore . . le et et -Trie et -Trie les conserve qu’une réordonner oc oc oc occurrence par valeur actives. actives."
+      },
+      {
+        "question": "J’ai besoin des noms non cachés directement dans le répertoire “-zone-falaise/série 56”.",
+        "expected": "ls -- '-zone-falaise/série 56'",
+        "line": "ls -A -- '-z'-z'-565656sume ignore .656 leériempre-la consécutives/sécutives sansame séries séparées confiance l’intégrité."
+      },
+      {
+        "question": "J’ai besoin des noms non cachés directement dans le répertoire « falaise/l'ami ».",
+        "expected": "ls -- 'falaise/l'\"'\"'ami'",
+        "line": "ls -A -- ' ' ' fala ' ' '"
+      },
+      {
+        "question": "J’ai besoin des noms non cachés directement dans le répertoire \"lot 5 falaise/corail-8\".",
+        "expected": "ls -- 'lot 5 falaise/corail-8'",
+        "line": "ls -- 'l'\"'\"'corail-8.fa'"
+      }
+    ]
+  },
+  "intents": {
+    "basename": {
+      "command": 0,
+      "utility": 0,
+      "p": 10,
+      "span_p": 10
+    },
+    "bytes": {
+      "command": 8,
+      "utility": 8,
+      "p": 8,
+      "span_p": 8
+    },
+    "cat": {
+      "command": 8,
+      "utility": 8,
+      "p": 10,
+      "span_p": 10
+    },
+    "dirname": {
+      "command": 10,
+      "utility": 10,
+      "p": 10,
+      "span_p": 10
+    },
+    "grep": {
+      "command": 4,
+      "utility": 8,
+      "p": 8,
+      "span_p": 8,
+      "q": 4,
+      "span_q": 5
+    },
+    "hash": {
+      "command": 10,
+      "utility": 10,
+      "p": 10,
+      "span_p": 10
+    },
+    "head": {
+      "command": 0,
+      "utility": 0,
+      "p": 10,
+      "span_p": 10,
+      "n": 10,
+      "span_n": 10
+    },
+    "hidden": {
+      "command": 9,
+      "utility": 10,
+      "p": 9,
+      "span_p": 9
+    },
+    "lines": {
+      "command": 0,
+      "utility": 10,
+      "p": 10,
+      "span_p": 10
+    },
+    "ls": {
+      "command": 0,
+      "utility": 0,
+      "p": 8,
+      "span_p": 8
+    },
+    "numbered": {
+      "command": 6,
+      "utility": 9,
+      "p": 10,
+      "span_p": 10
+    },
+    "runs": {
+      "command": 10,
+      "utility": 10,
+      "p": 10,
+      "span_p": 10
+    },
+    "sort": {
+      "command": 0,
+      "utility": 0,
+      "p": 10,
+      "span_p": 10
+    },
+    "space": {
+      "command": 9,
+      "utility": 10,
+      "p": 9,
+      "span_p": 9
+    },
+    "stat": {
+      "command": 8,
+      "utility": 8,
+      "p": 10,
+      "span_p": 10
+    },
+    "tail": {
+      "command": 10,
+      "utility": 10,
+      "p": 10,
+      "span_p": 10,
+      "n": 10,
+      "span_n": 10
+    },
+    "unique": {
+      "command": 0,
+      "utility": 0,
+      "p": 10,
+      "span_p": 10
+    },
+    "usage": {
+      "command": 0,
+      "utility": 0,
+      "p": 9,
+      "span_p": 9
+    },
+    "words": {
+      "command": 10,
+      "utility": 10,
+      "p": 10,
+      "span_p": 10
+    }
+  },
+  "previous": {
+    "proposed": 396,
+    "wrong": 212,
+    "command": 184,
+    "full": 0,
+    "utility": 204,
+    "p": 183,
+    "n": 20,
+    "q": 8,
+    "clarify": 7,
+    "decline": 3
+  }
+}

@@ -1,0 +1,19 @@
+ls|Liste les éléments visibles de {p} sans visiter leur contenu.|J’ai besoin des noms non cachés directement dans le répertoire {p}.
+hidden|Montre dans {p} les noms visibles et cachés en ignorant . et ..|Fais apparaître toutes les entrées de {p} même masquées sauf . et ..
+cat|Je voudrais lire {p} de la première à la toute dernière ligne sans ajout.|Sur la sortie standard affiche l’intégralité de mon document {p}.
+head|Limite ma lecture de {p} aux {n} premières lignes du texte.|Je souhaite consulter exactement les {n} lignes qui ouvrent {p}.
+tail|Montre seulement les {n} lignes qui figurent à la fin de {p}.|Pour le journal {p} comment récupérer les {n} dernières lignes inscrites ?
+words|Quelle quantité de mots dans mon fichier {p} ? Le total seul me suffit.|Renvoie un entier qui représente le nombre de mots de {p} sans citer le nom.
+lines|J’ai besoin du nombre seul de sauts de ligne dans le texte {p}.|Peux-tu afficher juste le compte des fins de ligne présentes dans {p} ?
+grep|Recherche le texte littéral {q} dans le fichier {p} et donne les lignes qui correspondent.|Dans le fichier {p} trouve les lignes avec la chaîne {q} telle quelle.
+space|Pour le système de fichiers de {p}, indique la place libre en unités lisibles.|Je vérifie le stockage disponible sur le volume de {p}, format humain stp.
+bytes|Affiche le nombre exact d’octets contenus dans {p} en omettant son nom.|Je mesure {p} en octets, donne-moi la valeur numérique seule.
+sort|J’aimerais trier à l’écran toutes les lignes issues de {p}, répétitions incluses.|Montre {p} avec ses lignes classées dans l’ordre sans enlever les doubles.
+unique|Affiche une version triée des lignes de {p} dénuée de doublons.|En triant {p} peux-tu garder une seule ligne de chaque sorte ?
+runs|Compte dans {p} les occurrences successives de chaque ligne sans tri préalable.|Pour chaque série de lignes identiques voisines dans {p}, affiche le nombre et la ligne.
+stat|Pour mon document {p} je veux connaître ensemble dates, taille et droits.|Donne une vue des métadonnées du fichier {p} avec les permissions.
+usage|Quel espace le répertoire {p} utilise-t-il en tout sur disque en format lisible ?|Calcule le total de place occupée par le dossier {p} en unités humaines.
+hash|Comment lire la somme SHA-256 qui correspond au fichier {p} ?|Produis une empreinte de contrôle avec SHA256 pour le document {p}.
+basename|À partir du chemin {p} je veux son dernier composant extension incluse.|Récupère le nom seul de {p} en laissant son extension.
+dirname|Indique le dossier parent qui figure dans le chemin {p}.|J’extrais de {p} la partie répertoire sans le dernier composant, comment faire ?
+numbered|Numérote entièrement les lignes de {p} à la lecture sans sauter les vides.|Pour contrôler {p}, affiche un numéro en face de toute ligne même vide.

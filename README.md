@@ -1,5 +1,7 @@
 # AXALIS Linux AI
 
+**[V3.4.1 · Apprentissage des bornes et copie de segments](docs/V341.md)**
+
 **[V3.4 · Expérience de copie par attention et limites](docs/V34_RESULTATS.md)**
 
 **[Copie V3.3 · Incertitude et clarifications](docs/V33.md)** · [Contexte et nombres](docs/V32.md) · [Version précédente](docs/V31.md)

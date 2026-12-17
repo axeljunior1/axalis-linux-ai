@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-17 · Copie de segments V3.4.1
+
+181/190 chemins mais 102/190 commandes au test. Garder les moteurs actuels et travailler la reconnaissance des tâches. [Protocole et résultats](V341.md).
+
 ## 2026-12-17 · Bilan V3.4
 
 Six entraînements à budget apparié. Aucun chemin exact au test pour le Transformer avec copie. Moteurs existants conservés, priorité aux segments entiers. [Résultats et protocole](V34_RESULTATS.md).

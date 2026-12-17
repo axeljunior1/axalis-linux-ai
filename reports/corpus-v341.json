@@ -1,0 +1,26 @@
+{
+  "source": "2e6a2ec16f19e988deb3675eed2a58043eca1a21bd3bacaffdaef12100f55654",
+  "train": {
+    "rows": 20000,
+    "sha": "71ac288fd226976fa72ee3df115998dd3f9a10bb18600206336c775a90f8aba2",
+    "kinds": {
+      "command": 19670,
+      "clarify": 180,
+      "decline": 150
+    }
+  },
+  "validation": {
+    "rows": 190,
+    "sha": "cb97f2859515a9eaa677e7666ff89b77180d5484fe3109b91943440d4266e53b",
+    "kinds": {
+      "command": 190
+    }
+  },
+  "test": {
+    "rows": 190,
+    "sha": "eca3fbcdaa491759d42ce3ab2d4b8950f8dceb9590bd628fa46067c969609e16",
+    "kinds": {
+      "command": 190
+    }
+  }
+}
