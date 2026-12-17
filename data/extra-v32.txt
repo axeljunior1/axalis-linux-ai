@@ -1,0 +1,28 @@
+grep|Filtre {p} pour ne lire que les lignes contenant littéralement {q}.
+grep|Peux-tu chercher le texte {q} tel quel dans {p} ?
+grep|Dans le fichier {p} cherche la chaîne exacte {q} et affiche les lignes.
+grep|Quels résultats pour le motif fixe {q} dans le document {p} ?
+grep|Je voudrais trouver {q} sans expression régulière dans {p}.
+grep|Fais une recherche littérale dans {p} avec comme motif {q}.
+grep|Le texte à chercher est {q}, le fichier est {p}. Montre les lignes.
+grep|Avec {p} comme fichier, garde les lignes comportant la séquence {q}.
+head|Jette un œil au début de {p}, limite à {n} lignes.
+head|Montre les {n} lignes du haut du fichier {p}.
+head|De {p}, lis juste les {n} premières lignes.
+head|Donne un aperçu de {n} lignes en tête de {p}.
+head|Sur {n} lignes, je voudrais consulter le début de {p}.
+tail|Montre la fin du fichier {p}, limite à {n} lignes.
+tail|Affiche les {n} lignes du bas de {p} pour moi.
+tail|Je veux les {n} lignes finales de {p} à l’écran.
+tail|Tu peux lire les {n} dernières lignes dans {p} ?
+tail|Affiche la fin de {p} en gardant {n} lignes.
+cat|Lis tout ce qu’il y a dans {p} sans le modifier.
+words|Je veux juste savoir combien de mots il y a dans {p}.
+lines|Ça fait combien de fins de ligne dans {p} ? Seulement le nombre.
+bytes|Le poids de {p} en octets, en chiffre seul stp.
+hidden|Affiche tout le dossier {p} même ce qui est caché, sauf . et ..
+ls|Liste ce qui est visible dans {p} au premier niveau.
+sort|Je peux voir les lignes de {p} dans l’ordre sans réécrire le fichier ?
+unique|Affiche {p} trié sans doublons de lignes.
+hash|C’est quoi la somme SHA-256 de {p} ?
+numbered|Numérote les lignes de {p} lors de la lecture même si elles sont vides.

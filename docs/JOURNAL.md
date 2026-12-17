@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-17 · Contexte V3.2
+
+Quatre profils comparés à volume constant. Contexte et données enrichies retenus en mode Copie expérimental. Deux régressions de dialogue à traiter. [Résultats et protocole](V32.md).
+
 ## 2026-12-17 · Copie V3.1
 
 Ajout séparé du moteur structuré pour préserver le Transformer brut. 17/19 substitutions de dossier réussies, 71/125 commandes sur le lot précédent. [Protocole, résultats et limites](V31.md).

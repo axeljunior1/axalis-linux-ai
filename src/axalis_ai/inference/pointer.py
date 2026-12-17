@@ -68,7 +68,7 @@ class Pointer(nn.Module):
         if WRITE.search(clean(text)) or any(not c.isprintable() for c in question):
             return "decline","decline",DECLINE
         scores,roles = self(torch.tensor(ids),torch.tensor([0]),
-                            torch.tensor(values,dtype=torch.float).reshape(-1,5))
+                            torch.tensor(values,dtype=torch.float).reshape(-1,self.role[0].in_features))
         key = LABELS[int(scores.argmax())]
         if key=="decline":
             return "decline",key,DECLINE

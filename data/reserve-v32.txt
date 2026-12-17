@@ -1,0 +1,24 @@
+grep|Tu peux me sortir de {p} les lignes qui ont exactement le texte {q} ?
+grep|J’ai besoin des lignes avec le motif littéral {q} dans le fichier {p}.
+grep|Sur {p}, retrouve toutes les lignes contenant la chaîne {q} sans regex.
+grep|Je cherche {q} au sens littéral parmi les lignes du document {p}.
+grep|Ouvre {p} en lecture et garde juste les lignes où apparaît le texte brut {q}.
+grep|Pour la chaîne exacte {q}, montre les lignes correspondantes dans {p}.
+head|Il me faudrait les {n} lignes du haut de {p}, tu fais comment ?
+head|Peux-tu prendre le début de {p} sur {n} lignes seulement ?
+head|Le fichier {p} est long, affiche-moi les {n} premières lignes stp.
+head|Juste les {n} lignes au début du document {p}, merci.
+tail|Possible de voir la fin de {p} sur {n} lignes ?
+tail|J’ai besoin des {n} lignes du bas dans {p}.
+tail|Pour {p} je veux juste les {n} dernières lignes, tu peux ?
+tail|Récupère les {n} lignes tout à la fin de {p} stp.
+cat|Tu peux me montrer tout ce qu’il y a dans le fichier {p} ?
+words|Je suis à combien de mots dans {p} ? Donne le chiffre seul.
+lines|Juste le nombre de fins de ligne pour {p}, ça ferait combien ?
+bytes|J’ai besoin du poids en octets de {p}, sans afficher son nom.
+hidden|Dans le dossier {p}, affiche aussi ce qui est caché sauf . et ..
+ls|Tu vois quoi comme entrées visibles directement sous {p} ?
+sort|On peut afficher les lignes de {p} dans l’ordre trié sans modifier le contenu ?
+unique|Je veux voir {p} trié sans lignes en double, comment je fais ?
+hash|Ça donne quoi le SHA-256 du fichier {p} ?
+numbered|En lisant {p} je voudrais les numéros sur chaque ligne même vide.

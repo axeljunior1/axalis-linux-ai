@@ -1,0 +1,577 @@
+{
+  "sha256": "0c41578f51048e086963bff48c7a2e0be45d4490dc413a20ecb30022331cdd91",
+  "scores": {
+    "v31": {
+      "all": {
+        "correct": {
+          "command": 34,
+          "p": 37,
+          "q": 9,
+          "n": 10,
+          "number_command": 10
+        },
+        "total": {
+          "command": 144,
+          "p": 144,
+          "q": 36,
+          "n": 48,
+          "number_command": 48
+        },
+        "ms": 0.75
+      },
+      "grep": {
+        "correct": {
+          "command": 6,
+          "p": 9,
+          "q": 9
+        },
+        "total": {
+          "command": 36,
+          "p": 36,
+          "q": 36
+        },
+        "ms": 0.75
+      },
+      "digits": {
+        "correct": {
+          "command": 10,
+          "p": 10,
+          "n": 10,
+          "number_command": 10
+        },
+        "total": {
+          "command": 24,
+          "p": 24,
+          "n": 24,
+          "number_command": 24
+        },
+        "ms": 0.76
+      },
+      "words": {
+        "correct": {
+          "command": 0,
+          "p": 0,
+          "n": 0,
+          "number_command": 0
+        },
+        "total": {
+          "command": 24,
+          "p": 24,
+          "n": 24,
+          "number_command": 24
+        },
+        "ms": 0.7
+      },
+      "other": {
+        "correct": {
+          "command": 18,
+          "p": 18
+        },
+        "total": {
+          "command": 60,
+          "p": 60
+        },
+        "ms": 0.73
+      },
+      "previous": {
+        "correct": {
+          "command": 71,
+          "p": 81,
+          "n": 3,
+          "number_command": 3,
+          "q": 3,
+          "clarify": 5,
+          "decline": 5
+        },
+        "total": {
+          "command": 125,
+          "p": 114,
+          "n": 12,
+          "number_command": 12,
+          "q": 6,
+          "clarify": 6,
+          "decline": 5
+        },
+        "ms": 0.87
+      },
+      "reserve31": {
+        "correct": {
+          "command": 124,
+          "p": 132,
+          "n": 16,
+          "number_command": 16,
+          "q": 4
+        },
+        "total": {
+          "command": 152,
+          "p": 152,
+          "n": 16,
+          "number_command": 16,
+          "q": 8
+        },
+        "ms": 0.72
+      }
+    },
+    "shape-base": {
+      "all": {
+        "correct": {
+          "command": 35,
+          "p": 42,
+          "q": 15,
+          "n": 12,
+          "number_command": 10
+        },
+        "total": {
+          "command": 144,
+          "p": 144,
+          "q": 36,
+          "n": 48,
+          "number_command": 48
+        },
+        "ms": 0.79
+      },
+      "grep": {
+        "correct": {
+          "command": 10,
+          "p": 15,
+          "q": 15
+        },
+        "total": {
+          "command": 36,
+          "p": 36,
+          "q": 36
+        },
+        "ms": 0.95
+      },
+      "digits": {
+        "correct": {
+          "command": 10,
+          "p": 12,
+          "n": 12,
+          "number_command": 10
+        },
+        "total": {
+          "command": 24,
+          "p": 24,
+          "n": 24,
+          "number_command": 24
+        },
+        "ms": 0.73
+      },
+      "words": {
+        "correct": {
+          "command": 0,
+          "p": 0,
+          "n": 0,
+          "number_command": 0
+        },
+        "total": {
+          "command": 24,
+          "p": 24,
+          "n": 24,
+          "number_command": 24
+        },
+        "ms": 0.8
+      },
+      "other": {
+        "correct": {
+          "command": 15,
+          "p": 15
+        },
+        "total": {
+          "command": 60,
+          "p": 60
+        },
+        "ms": 0.64
+      },
+      "previous": {
+        "correct": {
+          "command": 80,
+          "p": 97,
+          "n": 7,
+          "number_command": 4,
+          "q": 3,
+          "clarify": 5,
+          "decline": 4
+        },
+        "total": {
+          "command": 125,
+          "p": 114,
+          "n": 12,
+          "number_command": 12,
+          "q": 6,
+          "clarify": 6,
+          "decline": 5
+        },
+        "ms": 0.69
+      },
+      "reserve31": {
+        "correct": {
+          "command": 132,
+          "p": 144,
+          "n": 16,
+          "number_command": 16,
+          "q": 8
+        },
+        "total": {
+          "command": 152,
+          "p": 152,
+          "n": 16,
+          "number_command": 16,
+          "q": 8
+        },
+        "ms": 0.7
+      }
+    },
+    "shape-extra": {
+      "all": {
+        "correct": {
+          "command": 55,
+          "p": 58,
+          "q": 10,
+          "n": 18,
+          "number_command": 15
+        },
+        "total": {
+          "command": 144,
+          "p": 144,
+          "q": 36,
+          "n": 48,
+          "number_command": 48
+        },
+        "ms": 0.7
+      },
+      "grep": {
+        "correct": {
+          "command": 10,
+          "p": 10,
+          "q": 10
+        },
+        "total": {
+          "command": 36,
+          "p": 36,
+          "q": 36
+        },
+        "ms": 0.77
+      },
+      "digits": {
+        "correct": {
+          "command": 15,
+          "p": 18,
+          "n": 18,
+          "number_command": 15
+        },
+        "total": {
+          "command": 24,
+          "p": 24,
+          "n": 24,
+          "number_command": 24
+        },
+        "ms": 1.04
+      },
+      "words": {
+        "correct": {
+          "command": 0,
+          "p": 0,
+          "n": 0,
+          "number_command": 0
+        },
+        "total": {
+          "command": 24,
+          "p": 24,
+          "n": 24,
+          "number_command": 24
+        },
+        "ms": 0.89
+      },
+      "other": {
+        "correct": {
+          "command": 30,
+          "p": 30
+        },
+        "total": {
+          "command": 60,
+          "p": 60
+        },
+        "ms": 0.61
+      },
+      "previous": {
+        "correct": {
+          "command": 80,
+          "p": 93,
+          "n": 9,
+          "number_command": 6,
+          "q": 2,
+          "clarify": 4,
+          "decline": 4
+        },
+        "total": {
+          "command": 125,
+          "p": 114,
+          "n": 12,
+          "number_command": 12,
+          "q": 6,
+          "clarify": 6,
+          "decline": 5
+        },
+        "ms": 0.7
+      },
+      "reserve31": {
+        "correct": {
+          "command": 128,
+          "p": 136,
+          "n": 16,
+          "number_command": 16,
+          "q": 8
+        },
+        "total": {
+          "command": 152,
+          "p": 152,
+          "n": 16,
+          "number_command": 16,
+          "q": 8
+        },
+        "ms": 0.76
+      }
+    },
+    "context-base": {
+      "all": {
+        "correct": {
+          "command": 77,
+          "p": 83,
+          "q": 23,
+          "n": 36,
+          "number_command": 30
+        },
+        "total": {
+          "command": 144,
+          "p": 144,
+          "q": 36,
+          "n": 48,
+          "number_command": 48
+        },
+        "ms": 0.89
+      },
+      "grep": {
+        "correct": {
+          "command": 23,
+          "p": 23,
+          "q": 23
+        },
+        "total": {
+          "command": 36,
+          "p": 36,
+          "q": 36
+        },
+        "ms": 1.11
+      },
+      "digits": {
+        "correct": {
+          "command": 15,
+          "p": 18,
+          "n": 18,
+          "number_command": 15
+        },
+        "total": {
+          "command": 24,
+          "p": 24,
+          "n": 24,
+          "number_command": 24
+        },
+        "ms": 0.87
+      },
+      "words": {
+        "correct": {
+          "command": 15,
+          "p": 18,
+          "n": 18,
+          "number_command": 15
+        },
+        "total": {
+          "command": 24,
+          "p": 24,
+          "n": 24,
+          "number_command": 24
+        },
+        "ms": 0.95
+      },
+      "other": {
+        "correct": {
+          "command": 24,
+          "p": 24
+        },
+        "total": {
+          "command": 60,
+          "p": 60
+        },
+        "ms": 0.82
+      },
+      "previous": {
+        "correct": {
+          "command": 80,
+          "p": 97,
+          "n": 7,
+          "number_command": 4,
+          "q": 3,
+          "clarify": 4,
+          "decline": 4
+        },
+        "total": {
+          "command": 125,
+          "p": 114,
+          "n": 12,
+          "number_command": 12,
+          "q": 6,
+          "clarify": 6,
+          "decline": 5
+        },
+        "ms": 0.86
+      },
+      "reserve31": {
+        "correct": {
+          "command": 132,
+          "p": 144,
+          "n": 16,
+          "number_command": 16,
+          "q": 8
+        },
+        "total": {
+          "command": 152,
+          "p": 152,
+          "n": 16,
+          "number_command": 16,
+          "q": 8
+        },
+        "ms": 0.98
+      }
+    },
+    "context-extra": {
+      "all": {
+        "correct": {
+          "command": 88,
+          "p": 94,
+          "q": 28,
+          "n": 36,
+          "number_command": 30
+        },
+        "total": {
+          "command": 144,
+          "p": 144,
+          "q": 36,
+          "n": 48,
+          "number_command": 48
+        },
+        "ms": 0.87
+      },
+      "grep": {
+        "correct": {
+          "command": 28,
+          "p": 28,
+          "q": 28
+        },
+        "total": {
+          "command": 36,
+          "p": 36,
+          "q": 36
+        },
+        "ms": 0.88
+      },
+      "digits": {
+        "correct": {
+          "command": 15,
+          "p": 18,
+          "n": 18,
+          "number_command": 15
+        },
+        "total": {
+          "command": 24,
+          "p": 24,
+          "n": 24,
+          "number_command": 24
+        },
+        "ms": 0.85
+      },
+      "words": {
+        "correct": {
+          "command": 15,
+          "p": 18,
+          "n": 18,
+          "number_command": 15
+        },
+        "total": {
+          "command": 24,
+          "p": 24,
+          "n": 24,
+          "number_command": 24
+        },
+        "ms": 0.83
+      },
+      "other": {
+        "correct": {
+          "command": 30,
+          "p": 30
+        },
+        "total": {
+          "command": 60,
+          "p": 60
+        },
+        "ms": 0.71
+      },
+      "retrieval": {
+        "correct": {
+          "command": 0,
+          "p": 0,
+          "q": 0,
+          "n": 1,
+          "number_command": 0
+        },
+        "total": {
+          "command": 144,
+          "p": 144,
+          "q": 36,
+          "n": 48,
+          "number_command": 48
+        },
+        "ms": 0.98
+      },
+      "previous": {
+        "correct": {
+          "command": 80,
+          "p": 93,
+          "n": 9,
+          "number_command": 6,
+          "q": 2,
+          "clarify": 4,
+          "decline": 4
+        },
+        "total": {
+          "command": 125,
+          "p": 114,
+          "n": 12,
+          "number_command": 12,
+          "q": 6,
+          "clarify": 6,
+          "decline": 5
+        },
+        "ms": 0.82
+      },
+      "reserve31": {
+        "correct": {
+          "command": 128,
+          "p": 136,
+          "n": 16,
+          "number_command": 16,
+          "q": 8
+        },
+        "total": {
+          "command": 152,
+          "p": 152,
+          "n": 16,
+          "number_command": 16,
+          "q": 8
+        },
+        "ms": 0.86
+      }
+    }
+  }
+}

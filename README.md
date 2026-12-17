@@ -1,6 +1,6 @@
 # AXALIS Linux AI
 
-**[Copie V3.1 · Troisième moteur expérimental](docs/V31.md)**
+**[Copie V3.2 · Contexte et nombres](docs/V32.md)** · [Version précédente](docs/V31.md)
 
 **[V2.5 · Corpus et vérifications](docs/V25.md)**
 

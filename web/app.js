@@ -2,7 +2,7 @@ const $=s=>document.querySelector(s), el=(tag,text,cls)=>{let e=document.createE
 const panel=$('#panel'),body=$('#body'),input=$('textarea'),send=$('#send'),thread=$('#thread')
 let mode='hybrid',busy=false,local=false,ready=false,records=[],key=sessionStorage.getItem('access')||''
 if(location.hash){key=location.hash.slice(1);sessionStorage.setItem('access',key);history.replaceState(null,'','/')}
-const title=(m,v)=>m==='pointer'?'Copie V3.1':m==='hybrid'?'Hybride V2.1':v.startsWith('neural-3-')?'Neuronal V3 · '+(v.endsWith('micro')?'micro':'petit'):'Neuronal V2'
+const title=(m,v)=>m==='pointer'?'Copie V'+v.split('-')[1]:m==='hybrid'?'Hybride V2.1':v.startsWith('neural-3-')?'Neuronal V3 · '+(v.endsWith('micro')?'micro':'petit'):'Neuronal V2'
 function button(txt,fn,cls){let b=el('button',txt,cls);b.type='button';b.onclick=fn;return b}
 function show(name){$('#heading').textContent=name;body.replaceChildren();if(!panel.open)panel.showModal();panel.scrollTop=0}
 $('#dismiss').onclick=()=>panel.close()
@@ -90,5 +90,5 @@ async function ask(q){
 }
 $('#composer').onsubmit=e=>{e.preventDefault();let q=input.value.trim();if(!busy&&q&&ready){if(local||key)input.value='';ask(q)}}
 input.oninput=update;input.onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing&&!matchMedia('(pointer:coarse)').matches){e.preventDefault();$('#composer').requestSubmit()}}
-fetch('/status').then(r=>r.json()).then(d=>{local=d.local;ready=true;$('[data-mode="pointer"]').hidden=!d.pointer;$('#mobile').hidden=!(local&&d.wifi);$('#state').classList.add('ok');$('#state').textContent=local?'PC local':'Wi-Fi local';if(!local&&!key)connect();update()}).catch(()=>{$('#state').textContent='Hors connexion';notice('Relance Axalis sur le PC, puis actualise la page.')})
+fetch('/status').then(r=>r.json()).then(d=>{local=d.local;ready=true;const copyMode=$('[data-mode="pointer"]');copyMode.hidden=!d.pointer;if(d.copy_version)copyMode.textContent='Copie '+d.copy_version;$('#mobile').hidden=!(local&&d.wifi);$('#state').classList.add('ok');$('#state').textContent=local?'PC local':'Wi-Fi local';if(!local&&!key)connect();update()}).catch(()=>{$('#state').textContent='Hors connexion';notice('Relance Axalis sur le PC, puis actualise la page.')})
 update()

@@ -1,0 +1,91 @@
+{
+  "extra_sha": "f1671ceae89ca58722fc3e59bfb40bce386cb54e05fa16ffa069a6954737576e",
+  "extra": 672,
+  "base": 9886,
+  "profiles": {
+    "shape-base": {
+      "seed": 73,
+      "train": 10558,
+      "paths": 5292,
+      "parameters": 178931,
+      "validation": [
+        55,
+        65,
+        66,
+        67,
+        68,
+        71,
+        70,
+        70,
+        71,
+        71
+      ],
+      "selected_epoch": 6,
+      "seconds": 12.94169840000177,
+      "peak_mib": 320.31640625
+    },
+    "shape-extra": {
+      "seed": 73,
+      "train": 10558,
+      "paths": 5340,
+      "parameters": 178931,
+      "validation": [
+        63,
+        65,
+        67,
+        69,
+        69,
+        70,
+        71,
+        72,
+        69,
+        69
+      ],
+      "selected_epoch": 8,
+      "seconds": 12.060126899999887,
+      "peak_mib": 321.83984375
+    },
+    "context-base": {
+      "seed": 73,
+      "train": 10558,
+      "paths": 5292,
+      "parameters": 178931,
+      "validation": [
+        55,
+        65,
+        66,
+        67,
+        68,
+        71,
+        70,
+        70,
+        71,
+        71
+      ],
+      "selected_epoch": 6,
+      "seconds": 12.097680400001991,
+      "peak_mib": 323.328125
+    },
+    "context-extra": {
+      "seed": 73,
+      "train": 10558,
+      "paths": 5340,
+      "parameters": 178931,
+      "validation": [
+        63,
+        65,
+        67,
+        69,
+        69,
+        70,
+        71,
+        72,
+        69,
+        69
+      ],
+      "selected_epoch": 8,
+      "seconds": 12.001773399999365,
+      "peak_mib": 323.328125
+    }
+  }
+}
