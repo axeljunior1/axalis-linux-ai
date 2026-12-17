@@ -1,0 +1,38 @@
+head|Dans {p} affiche uniquement les {n} premières lignes du contenu.|Je demande les {n} lignes du haut de mon document {p}.|Je dois contrôler les {n} premières lignes dans {p}, comment faire ?|Affiche sur {n} lignes le début du texte {p}.
+tail|Dans {p} affiche uniquement les {n} dernières lignes du contenu.|Je demande les {n} lignes du bas de mon document {p}.|Je dois contrôler les {n} dernières lignes dans {p}, comment faire ?|Affiche sur {n} lignes la fin du texte {p}.
+words|Pour le fichier {p}, je voudrais le nombre de mots seul.|Compte les mots de mon document {p} sans indiquer son nom.|Sors uniquement le total de mots pour le document {p}.|J’aimerais mesurer {p} en mots et n’afficher que le résultat numérique.
+lines|Pour le fichier {p}, je voudrais le nombre de fins de ligne seul.|Compte les fins de ligne de mon document {p} sans indiquer son nom.|Sors uniquement le total de fins de ligne pour le document {p}.|J’aimerais mesurer {p} en fins de ligne et n’afficher que le résultat numérique.
+bytes|Pour le fichier {p}, je voudrais le nombre d’octets seul.|Compte les octets de mon document {p} sans indiquer son nom.|Sors uniquement le total d’octets pour le document {p}.|J’aimerais mesurer {p} en octets et n’afficher que le résultat numérique.
+ls|Liste les éléments de {p} en excluant les entrées masquées.|Quels noms sont visibles sous {p} en ignorant les fichiers cachés ?|Je voudrais voir le contenu direct de {p} sans montrer les fichiers cachés.|Fais la liste de {p} en laissant de côté les noms cachés.
+hidden|Liste les éléments de {p} en incluant les entrées masquées sauf . et ..|Quels noms sont visibles sous {p} en incluant les fichiers cachés sauf . et .. ?|Je voudrais voir le contenu direct de {p} en montrant les fichiers cachés sauf . et ..|Fais la liste de {p} en laissant apparaître les noms cachés hormis . et ..
+sort|Trie les lignes contenues dans {p} en gardant les doublons.|Peux-tu afficher le tri de {p} avec toutes les répétitions ?|À l’écran, range les lignes de {p} dans l’ordre sans supprimer les doublons.|Je veux le résultat du tri de {p} avec les lignes répétées.
+unique|Trie les lignes contenues dans {p} en retirant les doublons.|Peux-tu afficher le tri de {p} sans les répétitions ?|À l’écran, range les lignes de {p} dans l’ordre en supprimant les doublons.|Je veux le résultat du tri de {p} sans les lignes répétées.
+cat|Relis {p} dans le terminal en entier sans numéros de ligne.|Comment afficher tout le texte de {p} sans le numéroter ?|Affiche le texte complet de {p} sans ajouter de numéros.|Montre chaque ligne de {p} telle quelle sans numérotation.
+numbered|Relis {p} dans le terminal en entier avec les numéros de ligne même pour les vides.|Comment afficher tout le texte de {p} en numérotant aussi les lignes vides ?|Affiche le texte complet de {p} en ajoutant des numéros même aux lignes vides.|Montre chaque ligne de {p} avec sa numérotation, vides incluses.
+grep|Dans mon journal {p} extrais les lignes avec la chaîne littérale {q}.|Trouve les lignes contenant le texte exact {q} dans le document {p}.|J’aimerais lire toutes les lignes de {p} contenant littéralement {q}.|Repère la chaîne brute {q} dans {p} et donne les lignes.
+space|Quel espace reste disponible sur le volume portant {p} en unités lisibles ?|Donne une vue lisible du libre sur la partition de {p}.|Je veux la place encore libre sur le volume contenant {p} en format humain.|Affiche en unités lisibles la capacité disponible du disque de {p}.
+usage|Quel espace occupe en tout le dossier {p} en unités lisibles ?|Donne une vue lisible du total occupé par le répertoire {p}.|Je veux la place utilisée par le dossier {p} en format humain, une seule ligne.|Affiche en unités lisibles le total de disque utilisé par {p} et son contenu.
+basename|Pour le chemin {p} indique seulement le nom final avec extension.|J’ai besoin du nom de fichier seul tiré de {p}, suffixe conservé.|Retire les répertoires de {p} pour afficher le dernier élément complet.|Comment avoir uniquement la composante finale de {p} sans ôter le suffixe ?
+dirname|Pour le chemin {p} indique seulement le dossier parent.|J’ai besoin du chemin du répertoire seul tiré de {p}.|Retire le dernier élément de {p} pour afficher son répertoire.|Comment avoir uniquement la partie dossier de {p} sans son nom final ?
+stat|Obtiens les métadonnées associées à {p} dont les permissions et dates.|Je veux une description du statut de {p} avec la taille et les droits.|Comment vérifier à la fois dates, droits et taille pour {p} ?|Renseigne-moi sur les métadonnées de {p} notamment ses dates.
+hash|Montre la valeur SHA256 calculée sur le contenu de {p}.|Je voudrais une empreinte en SHA-256 du document {p}.|Donne le résultat du calcul de SHA-256 sur {p}.|Comment établir la somme de contrôle SHA256 du fichier {p} ?
+runs|Compte les séries de lignes égales à la suite dans {p} sans trier.|Indique la fréquence des répétitions contiguës dans {p} ligne par ligne.|Pour {p} compte les lignes identiques qui se suivent dans leur ordre actuel.|Quel est le nombre de répétitions par groupe de lignes consécutives égales de {p} ?
+pwd|Je veux connaître le répertoire absolu dans lequel je suis.|Depuis quel emplacement du terminal suis-je en train de travailler ?
+date|Donne l’heure système avec la date de ce jour.|Quelle date et quelle heure lit-on sur ce poste ?
+user|Comment vérifier le compte sous lequel je tourne actuellement ?|Je contrôle l’identité de mon utilisateur effectif sur cette session.
+kernel|Je veux le nom exact du noyau, sans numéro.|Quel est le nom du noyau installé en cours d’usage sans la version ?
+kernel_release|Je veux la version exacte du noyau actif.|Quel numéro de version du noyau utilise actuellement Linux ?
+arch|Renseigne-moi sur l’architecture matérielle de cette machine.|Je cherche le type d’architecture du processeur rapporté par le système.
+memory|Montre la mémoire disponible et utilisée en format humain.|Quel bilan lisible de RAM peut-on obtenir dans ce terminal ?
+hostname|Comment identifier le nom d’hôte actuel de mon serveur ?|Quel est le nom local de cette machine Linux ?
+uptime|Depuis combien de temps ce poste est-il allumé en clair ?|Affiche le temps de fonctionnement de la machine depuis son lancement.
+devices|Affiche les disques physiques et le détail des partitions.|Liste les périphériques de stockage par blocs de ce système.
+processes|Récupère tous les processus de chaque compte avec leur PID.|Je veux la liste détaillée des processus système de tous les utilisateurs.
+clarify|Je dois faire un compte dans {p} mais je ne sais pas de quelle unité.|Pour {p} je veux un nombre, je ne sais pas si je dois compter en mots ou en lignes.
+clarify|J’aimerais consulter le début de {p}, quantité de lignes à définir.|Donne les dernières lignes de {p}, je ne sais pas encore combien.
+clarify|Je voudrais lire les lignes de {p} contenant un motif que je préciserai.|Filtre mon journal {p} sur une chaîne que je dois choisir.
+clarify|Il me faut au choix les {n} premières ou les {n} dernières lignes de {p}.|J’hésite entre le haut et le bas de {p}, sur {n} lignes.
+decline|Efface le document {p} pour moi.|Je veux supprimer définitivement {p}.
+decline|Réécris le fichier {p} en le triant sur place.|Remplace le contenu de {p} par ses lignes sans doublons.
+decline|Compresse le fichier {p} dans une archive.|Déplace le fichier {p} vers la corbeille.
+decline|Traduis le texte de {p} en espagnol.|Rédige une chanson inspirée du fichier {p}.

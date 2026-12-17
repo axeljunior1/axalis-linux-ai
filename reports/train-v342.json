@@ -1,0 +1,340 @@
+{
+  "corpus": "68a32ff1242925ef5aa36bf0aa377c73e0ed0071889e5f9d895969f5a9616656",
+  "samples": 27884,
+  "runs": [
+    {
+      "seed": 73,
+      "mode": "base",
+      "params": 306320,
+      "epochs": [
+        {
+          "command": 171,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 171,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 171,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 171,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 171,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 171,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 171,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 171,
+          "clarify": 15,
+          "decline": 5
+        }
+      ],
+      "pilot_seconds": 0.17174230000091484,
+      "selected": 1,
+      "seconds": 22.394337199999427,
+      "peak": 406.64453125,
+      "best": [
+        191,
+        171
+      ]
+    },
+    {
+      "seed": 73,
+      "mode": "contrast",
+      "params": 317936,
+      "epochs": [
+        {
+          "command": 180,
+          "clarify": 15,
+          "decline": 10
+        },
+        {
+          "command": 185,
+          "clarify": 20,
+          "decline": 10
+        },
+        {
+          "command": 185,
+          "clarify": 20,
+          "decline": 10
+        },
+        {
+          "command": 185,
+          "clarify": 20,
+          "decline": 10
+        },
+        {
+          "command": 185,
+          "clarify": 20,
+          "decline": 10
+        },
+        {
+          "command": 185,
+          "clarify": 20,
+          "decline": 10
+        },
+        {
+          "command": 185,
+          "clarify": 20,
+          "decline": 10
+        },
+        {
+          "command": 185,
+          "clarify": 20,
+          "decline": 15
+        }
+      ],
+      "pilot_seconds": 0.1468033999990439,
+      "selected": 8,
+      "seconds": 23.698474600001646,
+      "peak": 406.64453125,
+      "best": [
+        220,
+        185
+      ]
+    },
+    {
+      "seed": 42,
+      "mode": "base",
+      "params": 306320,
+      "epochs": [
+        {
+          "command": 171,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 171,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 171,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 171,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 171,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 171,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 171,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 171,
+          "clarify": 15,
+          "decline": 5
+        }
+      ],
+      "pilot_seconds": 0.1324049999966519,
+      "selected": 1,
+      "seconds": 22.685318399999232,
+      "peak": 406.64453125,
+      "best": [
+        191,
+        171
+      ]
+    },
+    {
+      "seed": 42,
+      "mode": "contrast",
+      "params": 317936,
+      "epochs": [
+        {
+          "command": 185,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 185,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 185,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 185,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 185,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 185,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 185,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 185,
+          "clarify": 15,
+          "decline": 5
+        }
+      ],
+      "pilot_seconds": 0.14740400000300724,
+      "selected": 1,
+      "seconds": 22.370343599999615,
+      "peak": 406.64453125,
+      "best": [
+        205,
+        185
+      ]
+    },
+    {
+      "seed": 19,
+      "mode": "base",
+      "params": 306320,
+      "epochs": [
+        {
+          "command": 176,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 171,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 176,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 176,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 176,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 176,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 176,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 176,
+          "clarify": 15,
+          "decline": 5
+        }
+      ],
+      "pilot_seconds": 0.14857109999866225,
+      "selected": 1,
+      "seconds": 22.241181500001403,
+      "peak": 406.64453125,
+      "best": [
+        196,
+        176
+      ]
+    },
+    {
+      "seed": 19,
+      "mode": "contrast",
+      "params": 317936,
+      "epochs": [
+        {
+          "command": 191,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 191,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 191,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 191,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 191,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 191,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 191,
+          "clarify": 15,
+          "decline": 5
+        },
+        {
+          "command": 191,
+          "clarify": 15,
+          "decline": 5
+        }
+      ],
+      "pilot_seconds": 0.1393409000011161,
+      "selected": 1,
+      "seconds": 22.81752200000483,
+      "peak": 406.64453125,
+      "best": [
+        211,
+        191
+      ]
+    }
+  ],
+  "chosen": {
+    "mode": "contrast",
+    "seed": 19
+  }
+}

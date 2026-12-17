@@ -1,0 +1,31 @@
+{
+  "source": "78a32a46c9684a564b800802d2f0f37af3dbf029d3e2feaf9f600fac2927e3f6",
+  "reserve": "00054469568a63a50048b4240d95f0f93c39b4f655d38e0721cd9b14f2e30340",
+  "extra": {
+    "sha": "5cce8c4ad1ec546b416bfdade82d3b7c8f1ec9e1a8e89d8db57640f80ee85a68",
+    "rows": 582,
+    "kinds": {
+      "command": 510,
+      "clarify": 36,
+      "decline": 36
+    }
+  },
+  "validation": {
+    "sha": "34d3b19d679c3ce771ebedb6639629d3077146f5cfec37223bdb2b7001a33646",
+    "rows": 241,
+    "kinds": {
+      "command": 201,
+      "clarify": 20,
+      "decline": 20
+    }
+  },
+  "test": {
+    "sha": "95217cb7996206058f87c7e4ad5911ff6b03154d8c9f5d1282d1c0f9df9f95f2",
+    "rows": 241,
+    "kinds": {
+      "command": 201,
+      "clarify": 20,
+      "decline": 20
+    }
+  }
+}

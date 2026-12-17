@@ -1,0 +1,375 @@
+{
+  "training": "4d260e22c62d15081315375d7ca217b86aaaf43c66fe719e9b9a6f87ab709fbb",
+  "chosen": {
+    "mode": "contrast",
+    "seed": 19
+  },
+  "assistant_version": "3.3",
+  "median_ms": 2.609999995911494,
+  "p95_ms": 3.37289999879431,
+  "test": {
+    "v341": {
+      "correct": {
+        "command": 107,
+        "wrong": 114,
+        "p": 174,
+        "n": 19,
+        "variable": 103,
+        "q": 3,
+        "clarify": 4,
+        "decline": 0
+      },
+      "total": {
+        "command": 201,
+        "proposed": 221,
+        "p": 190,
+        "n": 20,
+        "variable": 190,
+        "q": 10,
+        "clarify": 20,
+        "decline": 20
+      },
+      "groups": {
+        "head/tail": 4,
+        "words/lines/bytes": 4,
+        "ls/hidden": 2,
+        "sort/unique": 0,
+        "cat/numbered": 0,
+        "space/usage": 2,
+        "basename/dirname": 0
+      }
+    },
+    "v342": {
+      "correct": {
+        "command": 175,
+        "wrong": 28,
+        "p": 178,
+        "n": 19,
+        "variable": 164,
+        "q": 3,
+        "clarify": 15,
+        "decline": 10
+      },
+      "total": {
+        "command": 201,
+        "proposed": 203,
+        "p": 190,
+        "n": 20,
+        "variable": 190,
+        "q": 10,
+        "clarify": 20,
+        "decline": 20
+      },
+      "by_intent": {
+        "head": 10,
+        "tail": 9,
+        "words": 10,
+        "lines": 10,
+        "bytes": 10,
+        "ls": 9,
+        "hidden": 5,
+        "sort": 10,
+        "unique": 10,
+        "cat": 10,
+        "numbered": 10,
+        "grep": 3,
+        "space": 9,
+        "usage": 9,
+        "basename": 5,
+        "dirname": 5,
+        "stat": 10,
+        "hash": 10,
+        "runs": 10,
+        "pwd": 1,
+        "date": 1,
+        "user": 1,
+        "kernel": 1,
+        "kernel_release": 1,
+        "arch": 1,
+        "memory": 1,
+        "hostname": 1,
+        "uptime": 1,
+        "devices": 1,
+        "processes": 1
+      },
+      "groups": {
+        "head/tail": 9,
+        "words/lines/bytes": 10,
+        "ls/hidden": 5,
+        "sort/unique": 10,
+        "cat/numbered": 10,
+        "space/usage": 9,
+        "basename/dirname": 0
+      },
+      "errors": [
+        {
+          "q": "Affiche sur 59 lignes la fin du texte mistral/sable.txt.",
+          "expected": "tail -n 59 -- mistral/sable.txt",
+          "output": "Peux-tu préciser ta demande ?"
+        },
+        {
+          "q": "Fais la liste de “mistral/été gris” en laissant de côté les noms cachés.",
+          "expected": "ls -- 'mistral/été gris'",
+          "output": "ls -- 'mistral/été'"
+        },
+        {
+          "q": "Fais la liste de mistral/sable en laissant apparaître les noms cachés hormis . et ..",
+          "expected": "ls -A -- mistral/sable",
+          "output": "ls -- mistral/sable"
+        },
+        {
+          "q": "Fais la liste de « lot 8 mistral/test-3 » en laissant apparaître les noms cachés hormis . et ..",
+          "expected": "ls -A -- 'lot 8 mistral/test-3'",
+          "output": "ls -- 'lot 8 mistral/test-3'"
+        },
+        {
+          "q": "Fais la liste de \"mistral/salon\" en laissant apparaître les noms cachés hormis . et ..",
+          "expected": "ls -A -- mistral/salon",
+          "output": "ls -- mistral/salon"
+        },
+        {
+          "q": "Fais la liste de “mistral/été gris” en laissant apparaître les noms cachés hormis . et ..",
+          "expected": "ls -A -- 'mistral/été gris'",
+          "output": "ls -- 'mistral/été'"
+        }
+      ],
+      "intent_hits": 211
+    },
+    "filtered": {
+      "correct": {
+        "command": 159,
+        "wrong": 18,
+        "p": 163,
+        "n": 19,
+        "variable": 149,
+        "q": 3,
+        "clarify": 20,
+        "decline": 20
+      },
+      "total": {
+        "command": 201,
+        "proposed": 177,
+        "p": 190,
+        "n": 20,
+        "variable": 190,
+        "q": 10,
+        "clarify": 20,
+        "decline": 20
+      },
+      "groups": {
+        "head/tail": 9,
+        "words/lines/bytes": 10,
+        "ls/hidden": 5,
+        "sort/unique": 5,
+        "cat/numbered": 5,
+        "space/usage": 9,
+        "basename/dirname": 0
+      }
+    },
+    "assistant": {
+      "correct": {
+        "command": 133,
+        "wrong": 26,
+        "p": 144,
+        "n": 20,
+        "variable": 124,
+        "q": 10,
+        "clarify": 20,
+        "decline": 20
+      },
+      "total": {
+        "command": 201,
+        "proposed": 159,
+        "p": 190,
+        "n": 20,
+        "variable": 190,
+        "q": 10,
+        "clarify": 20,
+        "decline": 20
+      },
+      "groups": {
+        "head/tail": 4,
+        "words/lines/bytes": 9,
+        "ls/hidden": 0,
+        "sort/unique": 0,
+        "cat/numbered": 0,
+        "space/usage": 9,
+        "basename/dirname": 0
+      }
+    }
+  },
+  "previous": {
+    "v341": {
+      "correct": {
+        "command": 102,
+        "wrong": 84,
+        "p": 181,
+        "variable": 102,
+        "n": 20,
+        "q": 4
+      },
+      "total": {
+        "command": 190,
+        "proposed": 186,
+        "p": 190,
+        "variable": 190,
+        "n": 20,
+        "q": 10
+      },
+      "groups": {}
+    },
+    "v342": {
+      "correct": {
+        "command": 167,
+        "wrong": 17,
+        "p": 180,
+        "variable": 167,
+        "n": 20,
+        "q": 4
+      },
+      "total": {
+        "command": 190,
+        "proposed": 184,
+        "p": 190,
+        "variable": 190,
+        "n": 20,
+        "q": 10
+      },
+      "groups": {},
+      "intent_hits": 180
+    },
+    "filtered": {
+      "correct": {
+        "command": 157,
+        "wrong": 17,
+        "p": 170,
+        "variable": 157,
+        "n": 20,
+        "q": 4
+      },
+      "total": {
+        "command": 190,
+        "proposed": 174,
+        "p": 190,
+        "variable": 190,
+        "n": 20,
+        "q": 10
+      },
+      "groups": {}
+    },
+    "assistant": {
+      "correct": {
+        "command": 158,
+        "wrong": 12,
+        "p": 158,
+        "variable": 158,
+        "n": 20,
+        "q": 10
+      },
+      "total": {
+        "command": 190,
+        "proposed": 170,
+        "p": 190,
+        "variable": 190,
+        "n": 20,
+        "q": 10
+      },
+      "groups": {}
+    }
+  },
+  "broad": {
+    "v341": {
+      "correct": {
+        "command": 184,
+        "wrong": 212,
+        "p": 183,
+        "variable": 142,
+        "n": 20,
+        "q": 8,
+        "clarify": 7,
+        "decline": 3
+      },
+      "total": {
+        "command": 300,
+        "proposed": 396,
+        "p": 190,
+        "variable": 190,
+        "n": 20,
+        "q": 10,
+        "clarify": 60,
+        "decline": 60
+      },
+      "groups": {}
+    },
+    "v342": {
+      "correct": {
+        "command": 250,
+        "wrong": 57,
+        "p": 178,
+        "variable": 163,
+        "n": 20,
+        "q": 8,
+        "clarify": 53,
+        "decline": 22
+      },
+      "total": {
+        "command": 300,
+        "proposed": 307,
+        "p": 190,
+        "variable": 190,
+        "n": 20,
+        "q": 10,
+        "clarify": 60,
+        "decline": 60
+      },
+      "groups": {},
+      "intent_hits": 332
+    },
+    "filtered": {
+      "correct": {
+        "command": 245,
+        "wrong": 45,
+        "p": 173,
+        "variable": 158,
+        "n": 20,
+        "q": 8,
+        "clarify": 56,
+        "decline": 53
+      },
+      "total": {
+        "command": 300,
+        "proposed": 290,
+        "p": 190,
+        "variable": 190,
+        "n": 20,
+        "q": 10,
+        "clarify": 60,
+        "decline": 60
+      },
+      "groups": {}
+    },
+    "assistant": {
+      "correct": {
+        "command": 237,
+        "wrong": 23,
+        "p": 175,
+        "variable": 160,
+        "n": 15,
+        "q": 10,
+        "clarify": 59,
+        "decline": 51
+      },
+      "total": {
+        "command": 300,
+        "proposed": 260,
+        "p": 190,
+        "variable": 190,
+        "n": 20,
+        "q": 10,
+        "clarify": 60,
+        "decline": 60
+      },
+      "groups": {}
+    }
+  }
+}

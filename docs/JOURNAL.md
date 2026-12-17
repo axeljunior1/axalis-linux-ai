@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-17 · Intentions V3.4.2
+
+175 commandes exactes sur 201. Les refus restent instables et le filtre bloque des réponses correctes. Garder les moteurs actuels. [Mesures et protocole](V342.md).
+
 ## 2026-12-17 · Copie de segments V3.4.1
 
 181/190 chemins mais 102/190 commandes au test. Garder les moteurs actuels et travailler la reconnaissance des tâches. [Protocole et résultats](V341.md).
