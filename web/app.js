@@ -67,7 +67,9 @@ function render(a,rec){
  }else if(d.kind==='answer'){
  let [cmd,...rest]=d.text.split('\n'),pre=el('pre'),b=button('Copier',()=>copy(cmd,b))
  pre.append(el('code',cmd),b);a.append(pre,el('p',rest.join('\n'),'answer'))
- }else{if(d.kind==='raw')a.append(el('h3','Sortie brute · chemin à vérifier · ne pas exécuter'));a.append(el('p',d.text,'answer'))}
+ }else{if(d.kind==='clarify')a.append(el('h3','À préciser · reformule la demande complète'))
+ if(d.kind==='decline')a.append(el('h3','Demande hors périmètre'))
+ if(d.kind==='raw')a.append(el('h3','Sortie brute · chemin à vérifier · ne pas exécuter'));a.append(el('p',d.text,'answer'))}
  let tools=el('div',null,'tools')
  for(let label of ['Correct','Incorrect','À préciser']){
  let b=button(label,()=>{rec.note=rec.note===label?null:label;tools.querySelectorAll('[aria-pressed]').forEach(x=>x.setAttribute('aria-pressed',String(x.textContent===rec.note)))})

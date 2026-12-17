@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-17 · Copie V3.3
+
+Filtre de domaine et marge entre intentions sur les poids V3.2. Confirmation de 24 cas avec deux précisions inutiles et aucune commande erronée proposée. [Résultats et limites](V33.md).
+
 ## 2026-12-17 · Contexte V3.2
 
 Quatre profils comparés à volume constant. Contexte et données enrichies retenus en mode Copie expérimental. Deux régressions de dialogue à traiter. [Résultats et protocole](V32.md).

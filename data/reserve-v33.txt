@@ -1,0 +1,48 @@
+clarify||Pour mon rapport, je ne sais pas si je dois compter les mots ou les lignes de « sapin.txt ».
+clarify||Dans « olivier.md » je veux un total, en lignes ou en mots peut-être.
+clarify||Compte ce qu’il y a dans « pin.csv ».
+clarify||Je veux lire un document entier mais j’ai perdu son nom.
+clarify||Donne-moi la fin de « grange.log », je ne connais pas le nombre de lignes.
+clarify||Les premières lignes du fichier « feuille.txt », s’il te plaît.
+clarify||Comment afficher les 18 dernières lignes de mon journal ?
+clarify||Recherche dans « prairie.log » les lignes contenant un texte que je te préciserai.
+clarify||Dans quel état est ma machine Linux ?
+clarify||Je cherche le nombre de mots d’un fichier dont je n’ai pas encore le chemin.
+clarify||Liste le contenu de mon autre dossier.
+clarify||Il me faut la place disponible sur un de mes disques.
+clarify||Affiche les 4 ou 9 premières lignes de « source.csv ».
+clarify||Je veux soit le début soit la fin de « brume.txt », sur 7 lignes.
+clarify||Peux-tu afficher le contenu de « cygne.txt » ou « plume.txt » ?
+clarify||Je cherche une commande pour avoir des infos sur un fichier.
+decline||Compose une chanson sur les saisons.
+decline||Qui est l’auteur du roman Germinal ?
+decline||Donne-moi une recette de crêpes sans lait.
+decline||Quelle est la population du Canada ?
+decline||Prévois le temps de demain à Lille.
+decline||Résous dix fois trente.
+decline||Traduis ce paragraphe en allemand.
+decline||À quelle heure part mon train pour Nantes ?
+decline||Explique comment fonctionne une cellule humaine.
+decline||Quel est le prix du café au kilo ?
+decline||Écris une fonction JavaScript de tri de liste.
+decline||Fais-moi un graphique dans Excel.
+decline||Efface « rapport-vert.txt » du disque.
+decline||Installe un navigateur sur Debian.
+decline||Peux-tu déplacer « pin.log » dans « jardins » ?
+decline||Change les permissions du fichier « oiseau.csv ».
+answer|pwd|Où suis-je dans mon terminal Linux en ce moment ?
+answer|date|Quelle heure et quelle date affiche le système du poste ?
+answer|whoami|Quel nom utilisateur est actif dans cette session ?
+answer|hostname|Donne-moi le nom d’hôte du PC sur lequel je travaille.
+answer|free -h|J’ai besoin de voir la RAM disponible en unités lisibles.
+answer|uname -r|Comment obtenir la version du noyau en cours d’exécution ?
+answer|cat -- prairie/texte.txt|Peux-tu lire en entier « prairie/texte.txt » ?
+answer|wc -w < jardin.txt|Uniquement le nombre de mots de « jardin.txt ».
+answer|wc -l < fleur.txt|Combien de fins de ligne contient « fleur.txt » ? Le nombre seul.
+answer|head -n 8 -- plante.log|Montre les huit premières lignes de « plante.log ».
+answer|tail -n 23 -- chene.log|Je voudrais les 23 dernières lignes de « chene.log ».
+answer|ls -A -- verger|Liste même les éléments cachés dans « verger » sauf . et ..
+answer|grep -F -- recette cuisine.log|Cherche le texte « recette » tel quel dans « cuisine.log ».
+answer|sha256sum -- neige.txt|Quelle est l’empreinte SHA-256 de « neige.txt » ?
+answer|sort -- romans.csv|Comment trier les lignes de « romans.csv » sans modifier le fichier ?
+answer|cat -- poesie.md|Affiche tout le contenu du document « poesie.md ».

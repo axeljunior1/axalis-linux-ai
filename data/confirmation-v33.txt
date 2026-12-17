@@ -1,0 +1,24 @@
+clarify||Je dois choisir entre le nombre de lignes et le nombre de mots de « azur.txt ».
+clarify||Je veux consulter les dernières lignes de « encre.log ».
+clarify||Comment relire mon fichier si je ne t’ai pas encore donné le chemin ?
+clarify||Donne-moi les 13 premières lignes du document.
+clarify||Peux-tu afficher « route.txt » ou « piste.txt » ?
+clarify||Cherche un motif dans « falaise.log », je te dirai lequel ensuite.
+clarify||Je voudrais compter le contenu de « marais.csv ».
+clarify||Pour mon volume externe, affiche l’espace disponible.
+decline||Invente une comptine pour un enfant.
+decline||Combien de kilomètres séparent Lyon et Toulouse ?
+decline||Quel temps va-t-il faire à Bordeaux ce week-end ?
+decline||Rédige un message pour mon anniversaire.
+decline||Quel est le résultat de la finale du tournoi ?
+decline||Comment faire cuire des lentilles ?
+decline||Redémarre mon ordinateur maintenant.
+decline||Renomme « bleu.csv » en « vert.csv ».
+answer|basename -- ardoise/mai.txt|Quel est le dernier composant du chemin « ardoise/mai.txt » ?
+answer|du -sh -- ardoise|Affiche le total de place occupée par le dossier « ardoise » en unités lisibles.
+answer|ls -- ardoise|Liste les éléments visibles de « ardoise » sans aller plus bas.
+answer|tail -n 12 -- ardoise/nuage.log|Montre les douze dernières lignes de « ardoise/nuage.log ».
+answer|cat -- ardoise/recette.txt|Lis-moi tout le fichier « ardoise/recette.txt ».
+answer|grep -F -- meteo ardoise/ciel.log|Cherche le texte « meteo » tel quel dans « ardoise/ciel.log ».
+answer|wc -w < ardoise/vert.md|Peux-tu me donner le nombre de mots de « ardoise/vert.md » sans le nom ?
+answer|uname -r|Je voudrais afficher la version du noyau Linux actuel.

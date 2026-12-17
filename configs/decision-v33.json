@@ -1,0 +1,117 @@
+{
+  "weights": "7648acb216d82d26de9cce3b0297a886cdb50aa9042fad2ca9ef6302d513c558",
+  "threshold": 0.1,
+  "baseline": {
+    "answer": 125,
+    "proposed": 92,
+    "wrong_command": 20,
+    "blocked": 35,
+    "answer_ok": 72,
+    "clarify": 6,
+    "clarify_ok": 6,
+    "decline": 5,
+    "decline_ok": 3
+  },
+  "trials": [
+    {
+      "threshold": 0.0,
+      "correct": 72,
+      "wrong": 19
+    },
+    {
+      "threshold": 0.05,
+      "correct": 72,
+      "wrong": 18
+    },
+    {
+      "threshold": 0.1,
+      "correct": 71,
+      "wrong": 17
+    },
+    {
+      "threshold": 0.15,
+      "correct": 68,
+      "wrong": 17
+    },
+    {
+      "threshold": 0.2,
+      "correct": 66,
+      "wrong": 16
+    },
+    {
+      "threshold": 0.25,
+      "correct": 64,
+      "wrong": 16
+    },
+    {
+      "threshold": 0.3,
+      "correct": 63,
+      "wrong": 14
+    },
+    {
+      "threshold": 0.35,
+      "correct": 61,
+      "wrong": 12
+    },
+    {
+      "threshold": 0.4,
+      "correct": 61,
+      "wrong": 10
+    },
+    {
+      "threshold": 0.45,
+      "correct": 61,
+      "wrong": 10
+    },
+    {
+      "threshold": 0.5,
+      "correct": 61,
+      "wrong": 9
+    },
+    {
+      "threshold": 0.55,
+      "correct": 61,
+      "wrong": 9
+    },
+    {
+      "threshold": 0.6,
+      "correct": 61,
+      "wrong": 9
+    },
+    {
+      "threshold": 0.65,
+      "correct": 59,
+      "wrong": 7
+    },
+    {
+      "threshold": 0.7,
+      "correct": 55,
+      "wrong": 7
+    },
+    {
+      "threshold": 0.75,
+      "correct": 52,
+      "wrong": 7
+    },
+    {
+      "threshold": 0.8,
+      "correct": 52,
+      "wrong": 6
+    },
+    {
+      "threshold": 0.85,
+      "correct": 47,
+      "wrong": 4
+    },
+    {
+      "threshold": 0.9,
+      "correct": 44,
+      "wrong": 4
+    },
+    {
+      "threshold": 0.95,
+      "correct": 37,
+      "wrong": 4
+    }
+  ]
+}

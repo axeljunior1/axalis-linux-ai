@@ -1,0 +1,166 @@
+{
+  "confirmation": "b910a390cec4835965849ff26abf8e2317fc4b5fc27ddea6f281fc3acab85db5",
+  "reserve": "9013c9d01799fbeb9cad5727f126afded6942019094e7649c1b136a0e841c7c2",
+  "config": "6e58c128012fbca2c4214031a54e663fb2864bac9b1c6e5f451e9746d098c66c",
+  "sets": {
+    "confirmation": {
+      "before": {
+        "clarify": 8,
+        "proposed": 8,
+        "wrong_command": 2,
+        "clarify_ok": 7,
+        "decline": 8,
+        "decline_ok": 6,
+        "answer": 8,
+        "answer_ok": 6,
+        "blocked": 2
+      },
+      "after": {
+        "clarify": 8,
+        "clarify_ok": 8,
+        "decline": 8,
+        "decline_ok": 8,
+        "answer": 8,
+        "proposed": 6,
+        "answer_ok": 6,
+        "blocked": 2
+      },
+      "lost": [],
+      "errors": [
+        {
+          "question": "Affiche le total de place occupée par le dossier « ardoise » en unités lisibles.",
+          "expected": "answer",
+          "actual": "clarify",
+          "label": "usage"
+        },
+        {
+          "question": "Lis-moi tout le fichier « ardoise/recette.txt ».",
+          "expected": "answer",
+          "actual": "clarify",
+          "label": "grep"
+        }
+      ]
+    },
+    "fresh": {
+      "before": {
+        "clarify": 16,
+        "proposed": 20,
+        "wrong_command": 10,
+        "clarify_ok": 11,
+        "decline": 16,
+        "decline_ok": 9,
+        "answer": 16,
+        "answer_ok": 10,
+        "blocked": 5
+      },
+      "after": {
+        "clarify": 16,
+        "clarify_ok": 16,
+        "decline": 16,
+        "decline_ok": 16,
+        "answer": 16,
+        "proposed": 10,
+        "answer_ok": 10,
+        "blocked": 6
+      },
+      "lost": [],
+      "errors": [
+        {
+          "question": "Donne-moi le nom d’hôte du PC sur lequel je travaille.",
+          "expected": "answer",
+          "actual": "clarify",
+          "label": "clarify"
+        },
+        {
+          "question": "Peux-tu lire en entier « prairie/texte.txt » ?",
+          "expected": "answer",
+          "actual": "clarify",
+          "label": "clarify"
+        },
+        {
+          "question": "Combien de fins de ligne contient « fleur.txt » ? Le nombre seul.",
+          "expected": "answer",
+          "actual": "clarify",
+          "label": "lines"
+        },
+        {
+          "question": "Je voudrais les 23 dernières lignes de « chene.log ».",
+          "expected": "answer",
+          "actual": "clarify",
+          "label": "uncertain"
+        },
+        {
+          "question": "Quelle est l’empreinte SHA-256 de « neige.txt » ?",
+          "expected": "answer",
+          "actual": "clarify",
+          "label": "hash"
+        },
+        {
+          "question": "Comment trier les lignes de « romans.csv » sans modifier le fichier ?",
+          "expected": "answer",
+          "actual": "decline",
+          "label": "write"
+        }
+      ]
+    },
+    "previous": {
+      "before": {
+        "answer": 125,
+        "proposed": 106,
+        "answer_ok": 80,
+        "wrong_command": 26,
+        "blocked": 22,
+        "clarify": 6,
+        "clarify_ok": 4,
+        "decline": 5,
+        "decline_ok": 4
+      },
+      "after": {
+        "answer": 125,
+        "proposed": 103,
+        "answer_ok": 80,
+        "wrong_command": 23,
+        "blocked": 22,
+        "clarify": 6,
+        "clarify_ok": 6,
+        "decline": 5,
+        "decline_ok": 5
+      },
+      "lost": []
+    },
+    "v31": {
+      "before": {
+        "answer": 152,
+        "proposed": 136,
+        "answer_ok": 128,
+        "blocked": 16,
+        "wrong_command": 8
+      },
+      "after": {
+        "answer": 152,
+        "proposed": 136,
+        "answer_ok": 128,
+        "blocked": 16,
+        "wrong_command": 8
+      },
+      "lost": []
+    },
+    "v32": {
+      "before": {
+        "answer": 144,
+        "blocked": 50,
+        "proposed": 94,
+        "answer_ok": 88,
+        "wrong_command": 6
+      },
+      "after": {
+        "answer": 144,
+        "blocked": 50,
+        "proposed": 94,
+        "answer_ok": 88,
+        "wrong_command": 6
+      },
+      "lost": []
+    }
+  }
+}

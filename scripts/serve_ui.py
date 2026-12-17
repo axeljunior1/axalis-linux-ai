@@ -15,7 +15,7 @@ import segno
 import torch
 from src.axalis_ai.training.v2 import CK, ROOT, restore, tokenizer
 from src.axalis_ai.inference.dialogue import Dialogue
-from src.axalis_ai.inference import pointer, context
+from src.axalis_ai.inference import pointer, context, selective
 
 STATIC = {"/": ("index.html","text/html; charset=utf-8"),
           "/app.js": ("app.js","text/javascript; charset=utf-8"),
@@ -40,9 +40,11 @@ class Engine:
         path,self.version=neural_checkpoint()
         self.model=restore(path)
         self.tok=tokenizer()
-        backend=context if context.PATH.is_file() else pointer
-        self.pointer=backend.load() if backend.PATH.is_file() else None
-        self.copy_version="3.2" if backend is context else "3.1"
+        if context.PATH.is_file():
+            self.pointer,self.copy_version=selective.load()
+        else:
+            self.pointer=pointer.load() if pointer.PATH.is_file() else None
+            self.copy_version="3.1"
         self.lock=threading.Lock()
 
     def reply(self, q, mode):
