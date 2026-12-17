@@ -1,7 +1,5 @@
 # Reprise rapide · 17 décembre 2026
 
-[Copie V3.3](V33.md) utilise les poids V3.2 avec un filtre de décision et une marge minimale de 0,10. Hybride par défaut, Neuronal V3 inchangé. [Guide local](TP09.md). Conserver poids, codes et exports hors Git.
+Priorité [V3.4 · croissance du Transformer](V34.md). Mémoire V3.5 en attente. Protocole documenté, aucun entraînement V3.4 lancé. Prochaine action, construire et figer les lots de validation et de test indépendants, 420 demandes chacun. Garder le test fermé pendant le développement.
 
-Confirmation synthétique de 24 demandes, 8/8 clarifications, 8/8 refus, 6/8 commandes. Deux clarifications inutiles. Historique 80/125 commandes et 23 commandes erronées. 66 tests réussis, quatre requêtes HTTP vérifiées.
-
-Suite de la [feuille de route](FEUILLE_DE_ROUTE.md), V3.5. Préparer des conversations réservées, isoler la mémoire par session et vérifier son effacement avant activation. Actuellement chaque question reste indépendante.
+[Copie V3.3](V33.md) en service avec les poids V3.2. Hybride par défaut, [Neuronal V3](V3.md) inchangé. Historique de 125 commandes, 80 exactes pour Copie et une pour le Transformer micro. Dernière suite technique, 66 tests réussis. [Guide local](TP09.md). Conserver poids, codes et exports hors Git.

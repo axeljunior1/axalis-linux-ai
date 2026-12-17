@@ -20,7 +20,11 @@ Collecter des documentations Linux autorisées, consigner licence et provenance,
 
 Comparer sur les mêmes données les profils micro (environ 450 000 paramètres) et petit (3,5 millions). Explorer 10 puis 25 millions seulement si les résultats justifient le coût. Étudier BPE, contexte, attention, régularisation et génération. Mesurer perte, généralisation, RAM, temps et débit CPU, puis éventuellement GPU. N’utiliser aucun poids préentraîné externe. Si le vocabulaire change, versionner les nouveaux poids séparément.
 
-## 5 · V3.5, mémoire conversationnelle
+## 4 bis · V3.4, priorité actuelle
+
+Suivre le [protocole de croissance du Transformer](V34.md). Mesurer la généralisation sur une question, diversifier les données et tester la copie apprise avant de changer de taille.
+
+## 5 · V3.5, mémoire conversationnelle en attente
 
 Conserver le contexte d’une discussion, résoudre les références, oublier au changement de session. Vérifier la séquence « Comment lire un fichier ? », « serveur.log », « Seulement les dix dernières lignes ». Attendre une précision, puis une lecture, puis la fin du même fichier.
 

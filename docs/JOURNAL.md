@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-17 · Priorité au Transformer
+
+Mémoire différée. Le profil de 3,49 millions prend 505 s contre 113 s pour le micro sans gain sur les commandes exactes. [Cadre V3.4](V34.md) pour isoler les effets des données, de la copie et de la taille.
+
 ## 2026-12-17 · Copie V3.3
 
 Filtre de domaine et marge entre intentions sur les poids V3.2. Confirmation de 24 cas avec deux précisions inutiles et aucune commande erronée proposée. [Résultats et limites](V33.md).
