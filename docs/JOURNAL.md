@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-20 · [Bilan avant la V3.4.6](BILAN_AXALIS.md)
+
+Synthèse des TP et comparaison des scores recalculés depuis les rapports V3.4.5. La référence reste V3.4.3.
+
 ## 2026-12-20 · [Équilibre V3.4.5](V345.md)
 
 Trois répétitions récupèrent 15 commandes sur les lots antérieurs. Conserver V3.4.3 vu les refus manqués. Accélération CPU expérimentale vérifiée sur 1 233 questions.
