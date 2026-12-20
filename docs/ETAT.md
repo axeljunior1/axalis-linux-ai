@@ -1,5 +1,5 @@
 # Reprise rapide · 20 décembre 2026
 
-[V3.4.3](V343.md) terminée. Nouveau test de commandes exactes, 168/201 pour le réseau et 171/201 avec règles. Seuil de 181 non atteint. [Résultats détaillés](../reports/test-v343.json).
+[V3.4.4](V344.md) évaluée. Nouveau test synthétique, 183/201 commandes pour les deux réseaux et 196/201 avec assistance. Régression historique de 257 à 233 sur 300. Garder V3.4.3 comme référence expérimentale. [Rapport](../reports/test-v344.json).
 
-Prochaine étape proposée, V3.4.4 sur le tri, la numérotation, le comptage et les refus abusifs. Prévoir un test indépendant. Taille supérieure et mémoire différées. Moteurs locaux inchangés. [Guide](TP09.md). Garder poids, codes et données générées hors Git.
+Prochaine expérience proposée, pondérations et validation multi-lots sur les négations et le maintien des acquis. Taille supérieure et mémoire différées. Interface inchangée. [Guide](TP09.md). Conserver poids, codes et données générées hors Git.

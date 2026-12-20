@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-20 · [Variantes V3.4.4](V344.md)
+
+Égalité sur les nouvelles commandes, recul sur deux anciens lots. V3.4.3 reste la référence expérimentale.
+
 ## 2026-12-20 · [Consolidation V3.4.3](V343.md)
 
 Le réseau gagne 11 commandes sur 201. La variante assistée atteint 85,1 %. Maintien des moteurs locaux et report du modèle plus grand.

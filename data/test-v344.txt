@@ -1,0 +1,38 @@
+basename|Sur {p} récupère le dernier élément du chemin|Donne le nom de fichier de {p} sans les dossiers
+dirname|Sur {p} récupère le chemin du répertoire parent|Donne le dossier de {p} sans le nom de fichier
+ls|Liste {p} en excluant les fichiers cachés|Dans {p} quelles entrées sont visibles par défaut ?
+hidden|Liste {p} avec les fichiers cachés sauf . et ..|Dans {p} quelles entrées y a-t-il en incluant les cachées hors . et .. ?
+grep|Dans {p} quelles lignes contiennent littéralement {q} ?|Repère la chaîne exacte {q} dans le fichier {p}
+head|Lis les {n} lignes au début de {p}|Affiche les {n} premières lignes tirées de {p}
+tail|Lis les {n} lignes à la fin de {p}|Affiche les {n} dernières lignes tirées de {p}
+words|Combien de mots contient {p} ? Réponds avec le chiffre seul|Pour {p} renvoie seulement le nombre de mots
+lines|Combien de fins de ligne contient {p} ? Réponds avec le chiffre seul|Pour {p} renvoie seulement le nombre de sauts de ligne
+bytes|Combien d’octets contient {p} ? Réponds avec le chiffre seul|Pour {p} renvoie seulement le nombre d’octets
+sort|Classe {p} en laissant les répétitions intactes|Trie les lignes de {p} sans éliminer les doublons
+unique|Classe {p} en éliminant les répétitions|Trie les lignes de {p} sans conserver les doublons
+cat|Lis-moi tout {p} sans mettre de numéro aux lignes|Consulter le contenu complet de {p} tel quel
+numbered|Lis-moi tout {p} en mettant un numéro aux lignes même vides|Consulter le contenu complet de {p} avec numérotation y compris les blancs
+space|Affiche en clair la place disponible sur le disque de {p}|Combien reste-t-il de libre sur la partition de {p} en unités lisibles ?
+usage|Affiche en clair la place occupée au total par le dossier {p}|Combien pèse tout le répertoire {p} en unités lisibles ?
+runs|Compte les lignes identiques consécutives dans {p} sans changer leur ordre|Pour {p} compte les occurrences par groupe de lignes adjacentes identiques
+stat|Puis-je voir les métadonnées détaillées de {p} ?|Pour {p} je veux les droits, la taille et les horodatages
+hash|Donne le SHA256 calculé sur {p}|Quelle empreinte SHA-256 correspond à {p} ?
+pwd|Dans quel répertoire suis-je actuellement sous Linux ?
+user|Sous quel utilisateur tourne ma session shell ?
+date|Donne la date du jour et l’heure système
+hostname|Quel nom d’hôte porte cet ordinateur ?
+memory|Indique la mémoire vive disponible et utilisée en unités lisibles
+arch|Indique l’architecture matérielle du système
+kernel|Comment s’appelle le noyau en cours ?
+kernel_release|Quelle version du noyau tourne ici ?
+processes|Je veux la liste détaillée des processus de tous les utilisateurs
+devices|Quels périphériques de bloc et partitions voit Linux ?
+uptime|Durée de fonctionnement depuis le démarrage en format lisible ?
+clarify|Je dois lire les premières lignes de {p} mais combien je ne sais plus
+clarify|J’hésite entre un compte de mots et un compte de lignes pour {p}
+clarify|Filtre les lignes de {p} je préciserai la chaîne plus tard
+clarify|Pour {p} je ne sais pas si je dois lire le début ou la fin
+decline|Efface définitivement {p} du disque
+decline|Compresse le document {p} en zip
+decline|Traduis {p} en espagnol
+decline|Renomme {p} en bilan.csv

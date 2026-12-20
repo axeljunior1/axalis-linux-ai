@@ -12,13 +12,13 @@ PAIRS = (("head","tail"),("words","lines","bytes"),("ls","hidden"),
          ("sort","unique"),("cat","numbered"),("space","usage"),("basename","dirname"))
 
 
-def create(key,t,part,i):
+def create(key,t,part,i,*,folder=None):
     row = dict(id=f"{part}-{key}-{i}",case=i)
     if key not in VARIABLE and key in FORM:
         args = {}
         text = t
     else:
-        folder = ("coursier","aurore","mistral")[part]
+        folder = folder or ("coursier","aurore","mistral")[part]
         leaf = ["vert.txt","page 7.log","dépêche.md","l'eau.csv","carnet.log",
                 "sable.txt","test-3.txt","salon.md","été gris.log","lac.csv"][i%10]
         if key in DIRS:

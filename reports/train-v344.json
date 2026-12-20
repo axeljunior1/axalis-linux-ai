@@ -1,0 +1,172 @@
+{
+  "corpus": "0d5a3fcb5a64da00276be07b7eca5d1c5453b1c29bb1f22dfdc0ee6a76a670c5",
+  "samples": 32732,
+  "runs": [
+    {
+      "seed": 73,
+      "mode": "focus",
+      "params": 331952,
+      "epochs": [
+        {
+          "command": 145,
+          "clarify": 16,
+          "decline": 20
+        },
+        {
+          "command": 150,
+          "clarify": 16,
+          "decline": 20
+        },
+        {
+          "command": 154,
+          "clarify": 16,
+          "decline": 20
+        },
+        {
+          "command": 149,
+          "clarify": 16,
+          "decline": 20
+        },
+        {
+          "command": 148,
+          "clarify": 16,
+          "decline": 20
+        },
+        {
+          "command": 148,
+          "clarify": 16,
+          "decline": 20
+        },
+        {
+          "command": 148,
+          "clarify": 16,
+          "decline": 20
+        },
+        {
+          "command": 148,
+          "clarify": 16,
+          "decline": 20
+        }
+      ],
+      "pilot_seconds": 0.1736757000326179,
+      "selected": 3,
+      "seconds": 30.474235600035172,
+      "peak": 414.3984375,
+      "best": [
+        190,
+        154
+      ]
+    },
+    {
+      "seed": 42,
+      "mode": "focus",
+      "params": 331952,
+      "epochs": [
+        {
+          "command": 154,
+          "clarify": 20,
+          "decline": 20
+        },
+        {
+          "command": 153,
+          "clarify": 20,
+          "decline": 20
+        },
+        {
+          "command": 150,
+          "clarify": 20,
+          "decline": 20
+        },
+        {
+          "command": 154,
+          "clarify": 20,
+          "decline": 20
+        },
+        {
+          "command": 153,
+          "clarify": 20,
+          "decline": 20
+        },
+        {
+          "command": 150,
+          "clarify": 20,
+          "decline": 20
+        },
+        {
+          "command": 153,
+          "clarify": 20,
+          "decline": 20
+        },
+        {
+          "command": 154,
+          "clarify": 20,
+          "decline": 20
+        }
+      ],
+      "pilot_seconds": 0.16694700001971796,
+      "selected": 1,
+      "seconds": 30.561540899972897,
+      "peak": 414.3984375,
+      "best": [
+        194,
+        154
+      ]
+    },
+    {
+      "seed": 19,
+      "mode": "focus",
+      "params": 331952,
+      "epochs": [
+        {
+          "command": 152,
+          "clarify": 16,
+          "decline": 20
+        },
+        {
+          "command": 155,
+          "clarify": 15,
+          "decline": 20
+        },
+        {
+          "command": 155,
+          "clarify": 15,
+          "decline": 20
+        },
+        {
+          "command": 147,
+          "clarify": 20,
+          "decline": 20
+        },
+        {
+          "command": 146,
+          "clarify": 20,
+          "decline": 20
+        },
+        {
+          "command": 151,
+          "clarify": 20,
+          "decline": 20
+        },
+        {
+          "command": 152,
+          "clarify": 20,
+          "decline": 20
+        },
+        {
+          "command": 146,
+          "clarify": 20,
+          "decline": 20
+        }
+      ],
+      "pilot_seconds": 0.16399699996691197,
+      "selected": 7,
+      "seconds": 31.456457199994475,
+      "peak": 414.3984375,
+      "best": [
+        192,
+        152
+      ]
+    }
+  ],
+  "chosen": 19
+}

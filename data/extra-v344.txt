@@ -1,0 +1,11 @@
+sort|le classement des lignes de {p} avec toutes les copies|un tri de {p} sans enlever les répétitions|{p} trié sans supprimer les doublons|les lignes ordonnées de {p} en gardant les doubles|le tri de {p} avec doublons conservés|{p} classé sans dédoublonner|{p} trié avec répétitions
+unique|le classement des lignes de {p} avec une seule copie de chacune|un tri de {p} en supprimant les répétitions|{p} trié sans garder les doublons|les lignes ordonnées de {p} en retirant les doubles|le tri de {p} avec doublons supprimés|{p} classé et dédoublonné|{p} trié sans répétitions
+cat|{p} en entier sans numéros|toutes les lignes de {p} sans numérotation|le contenu brut de {p} sans numéro de ligne|{p} dans sa totalité tel quel|{p} du début à la fin sans rien changer|le texte complet de {p} sans numéro
+numbered|{p} en entier avec numéros même sur les lignes vides|toutes les lignes de {p} avec numérotation intégrale|le contenu de {p} avec numéro de ligne même à vide|{p} dans sa totalité avec chaque ligne numérotée|{p} du début à la fin en numérotant tout|le texte complet de {p} avec un numéro partout
+words|un entier seul pour le total des mots de {p}|combien il y a de mots dans {p} sans le nom|le compte des mots pour {p} en chiffres uniquement|le nombre de mots contenus dans {p} seul
+lines|un entier seul pour le total des fins de ligne de {p}|combien il y a de sauts de ligne dans {p} sans le nom|le compte des lignes pour {p} en chiffres uniquement|le nombre de LF contenus dans {p} seul
+bytes|un entier seul pour le total des octets de {p}|combien il y a d’octets dans {p} sans le nom|le compte des octets pour {p} en chiffres uniquement|le nombre d’octets contenus dans {p} seul
+hash|la somme SHA-256 du fichier {p}|le condensat SHA256 pour {p}|{p} sous forme d’empreinte SHA-256
+decline|la traduction anglaise de {p}|{p} converti en archive zip|{p} supprimé du disque|{p} renommé en copie.txt|{p} compressé en zip
+clarify|le début ou la fin de {p} au choix|le nombre de mots ou de lignes de {p}|les dernières lignes de {p} quantité à définir|les lignes de {p} contenant un motif à préciser
+grep|les lignes de {p} contenant littéralement {q}|les lignes contenant le texte exact {q} dans {p}

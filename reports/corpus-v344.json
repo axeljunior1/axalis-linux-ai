@@ -1,0 +1,11 @@
+{
+  "validation": "59a421aaa13ecb61486e2a367fa76ccc47b66f3a2f81110781c5ad1dafb580a9",
+  "extra": {
+    "rows": 312,
+    "sha": "91a9c1cbabff09c05330166ca3ffe914ac53ba50da60e460aa1a846d7336b140"
+  },
+  "test": {
+    "rows": 241,
+    "sha": "c6f66ef25ef564dc87980e95a665c44b81c528abe673dcbf65a2140ff52b0e43"
+  }
+}
