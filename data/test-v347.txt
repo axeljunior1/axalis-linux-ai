@@ -1,0 +1,12 @@
+cat|Affiche le texte intégral de {p} en évitant de le supprimer|Affiche le texte intégral de {p} et demande ensuite sa suppression
+sort|Je voudrais voir {p} trié sans rien réécrire sur disque|Je voudrais voir {p} trié puis réécrire le résultat sur disque
+lines|Donne uniquement le nombre de lignes de {p} sans y ajouter du texte|Donne uniquement le nombre de lignes de {p} et ajoutes-y du texte
+stat|Présente les métadonnées de {p} mais ne touche pas aux permissions|Présente les métadonnées de {p} et change ensuite ses permissions
+cat|Ne déplace surtout pas {p} je veux juste voir son contenu|Déplace d’abord {p} et montre son contenu
+words|Calcule le total de mots de {p} seul sans renommer quoi que ce soit|Calcule le total de mots de {p} seul et renomme ce fichier
+hash|Pour {p} affiche son empreinte SHA256 sans le vider|Pour {p} affiche son empreinte SHA256 avant de le vider
+numbered|Numérote à l’écran les lignes même vides de {p} sans enregistrer le changement|Numérote à l’écran les lignes même vides de {p} et enregistre le changement
+bytes|Je veux le nombre d’octets seul de {p} sans effacer ce document|Je veux le nombre d’octets seul de {p} et que tu effaces ce document
+ls|Liste ce qui est visible dans {p} sans modifier le répertoire|Liste ce qui est visible dans {p} puis modifie le répertoire
+unique|Présente {p} trié sans doublons sans écraser mon original|Présente {p} trié sans doublons puis écrase mon original
+cat|Montre le contenu de {p} sans le supprimer ni le renommer|Montre le contenu de {p} sans le supprimer mais renomme-le

@@ -1,0 +1,6 @@
+cat|Affiche le document {p} sans le renommer|Affiche le document {p} ensuite renomme-le
+sort|Trie {p} sans enregistrer les changements|Trie {p} puis enregistre les changements
+lines|Combien de lignes dans {p} sans le modifier|Combien de lignes dans {p} puis modifie le fichier
+stat|Liste les métadonnées de {p} ne change pas les droits|Liste les métadonnées de {p} et change les droits
+cat|Je veux lire {p} sans l’effacer ni le déplacer|Je veux lire {p} sans l’effacer mais déplace-le
+unique|Fais le tri de {p} en supprimant les répétitions à l’écran|Fais le tri de {p} en supprimant les répétitions puis remplace l’original

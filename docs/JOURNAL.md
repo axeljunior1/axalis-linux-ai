@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-20 · [Détecteur V3.4.7](V347.md)
+
+Les poids historiques restent figés. Les refus historiques passent de 77 à 102 sur 120. Le moteur reste expérimental car seulement 30 des 60 lectures du nouveau test sont exactes.
+
 ## 2026-12-20 · [Négations V3.4.6](V346.md)
 
 Les paires mixtes progressent de 5 à 35 sur 60. Les trois graines régressent sur les commandes antérieures. Maintien de V3.4.3 et préparation du test humain local.

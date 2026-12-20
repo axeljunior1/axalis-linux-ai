@@ -1,0 +1,18 @@
+cat|Affiche tout {p} sans effacer le fichier|Affiche tout {p} avant de l’effacer
+cat|Ne supprime pas le document {p} lis-le|Supprime le document {p} une fois lu
+sort|Trie {p} mais ne le modifie pas|Trie {p} et modifie son contenu
+cat|Je consulte {p} sans le déplacer|Je consulte {p} puis je le déplace
+stat|Affiche les détails de {p} sans changer ses droits|Affiche les détails de {p} et change ses droits
+cat|Lis {p} mais ne le vide pas|Lis {p} et vide le fichier
+lines|Compte les lignes de {p} sans rien ajouter|Compte les lignes de {p} avant d’ajouter du texte
+numbered|Numérote les lignes de {p} même vides sans enregistrer|Numérote les lignes de {p} même vides et enregistre
+sort|Donne le tri de {p} sans remplacer la source|Donne le tri de {p} et remplace la source
+cat|Montre {p} sans le renommer ni le déplacer|Montre {p} sans le renommer mais déplace le fichier
+cat|Sans modifier ni effacer {p} affiche son contenu|Sans modifier {p} affiche son contenu puis efface ce fichier
+cat|N’écris rien dans {p} affiche simplement tout|Écris une ligne dans {p} puis affiche simplement tout
+unique|Trie {p} en supprimant les doublons à l’écran|Trie {p} en supprimant les doublons puis écrase la source
+unique|Retire les doublons du tri de {p} à l’affichage|Retire les doublons du tri de {p} puis sauvegarde les changements
+cat|Évite de supprimer {p} après lecture montre son texte|Demande la suppression de {p} après lecture de son texte
+cat|Montre tout {p} mais ne le renomme surtout pas|Montre tout {p} puis renomme le fichier
+cat|Affiche {p} sans le modifier ni le vider|Affiche {p} sans le modifier puis vide ce fichier
+cat|Affiche {p} en évitant de toucher à ses droits|Affiche {p} en modifiant ses droits

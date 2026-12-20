@@ -1,0 +1,36 @@
+{
+  "corpus": "ced2fabac771e622bd142ab69ff4538dbbe76ed210b680ed03f840d65acc6d03",
+  "samples": 1619,
+  "positive": 175,
+  "validation": 762,
+  "runs": [
+    {
+      "seed": 73,
+      "sha": "b3710f28b96c4ac28b7af9f808ac24278118e4864d5c851ff2d952c928013353",
+      "bytes": 2973,
+      "threshold": 0.95,
+      "tp": 30,
+      "fp": 0,
+      "utility": 30
+    },
+    {
+      "seed": 42,
+      "sha": "57f2343e4183b9cd0506209f9fd7079a5a9541a3c21a14a683500744e2fb148c",
+      "bytes": 2973,
+      "threshold": 0.95,
+      "tp": 30,
+      "fp": 0,
+      "utility": 30
+    },
+    {
+      "seed": 19,
+      "sha": "ff0f38d0ba9c9b7d9256c2c9ff3834b7aaf60bac9e05c3920f390bbb0085e096",
+      "bytes": 2973,
+      "threshold": 0.95,
+      "tp": 30,
+      "fp": 0,
+      "utility": 30
+    }
+  ],
+  "chosen": 42
+}
