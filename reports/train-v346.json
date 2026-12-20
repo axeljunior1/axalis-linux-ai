@@ -1,0 +1,172 @@
+{
+  "corpus": "9aed14e2114a1529c8c1d0a0a67eca2bb76292a4c52232a2a10a8d88852752fd",
+  "samples": 31892,
+  "runs": [
+    {
+      "seed": 73,
+      "mode": "pairs",
+      "params": 336896,
+      "epochs": [
+        {
+          "command": 593,
+          "clarify": 78,
+          "decline": 86
+        },
+        {
+          "command": 591,
+          "clarify": 78,
+          "decline": 85
+        },
+        {
+          "command": 583,
+          "clarify": 78,
+          "decline": 88
+        },
+        {
+          "command": 584,
+          "clarify": 78,
+          "decline": 86
+        },
+        {
+          "command": 590,
+          "clarify": 78,
+          "decline": 83
+        },
+        {
+          "command": 598,
+          "clarify": 77,
+          "decline": 87
+        },
+        {
+          "command": 593,
+          "clarify": 78,
+          "decline": 86
+        },
+        {
+          "command": 595,
+          "clarify": 78,
+          "decline": 86
+        }
+      ],
+      "pilot_seconds": 0.2147403000271879,
+      "selected": 6,
+      "seconds": 28.964782399998512,
+      "peak": 421.578125,
+      "best": [
+        762,
+        598
+      ]
+    },
+    {
+      "seed": 42,
+      "mode": "pairs",
+      "params": 336896,
+      "epochs": [
+        {
+          "command": 548,
+          "clarify": 84,
+          "decline": 75
+        },
+        {
+          "command": 550,
+          "clarify": 87,
+          "decline": 79
+        },
+        {
+          "command": 558,
+          "clarify": 86,
+          "decline": 81
+        },
+        {
+          "command": 554,
+          "clarify": 86,
+          "decline": 80
+        },
+        {
+          "command": 558,
+          "clarify": 86,
+          "decline": 80
+        },
+        {
+          "command": 553,
+          "clarify": 88,
+          "decline": 80
+        },
+        {
+          "command": 554,
+          "clarify": 87,
+          "decline": 81
+        },
+        {
+          "command": 558,
+          "clarify": 88,
+          "decline": 80
+        }
+      ],
+      "pilot_seconds": 0.2124533000169322,
+      "selected": 8,
+      "seconds": 32.56902590004029,
+      "peak": 421.578125,
+      "best": [
+        726,
+        558
+      ]
+    },
+    {
+      "seed": 19,
+      "mode": "pairs",
+      "params": 336896,
+      "epochs": [
+        {
+          "command": 560,
+          "clarify": 87,
+          "decline": 83
+        },
+        {
+          "command": 562,
+          "clarify": 86,
+          "decline": 81
+        },
+        {
+          "command": 564,
+          "clarify": 86,
+          "decline": 82
+        },
+        {
+          "command": 567,
+          "clarify": 86,
+          "decline": 82
+        },
+        {
+          "command": 568,
+          "clarify": 86,
+          "decline": 82
+        },
+        {
+          "command": 567,
+          "clarify": 86,
+          "decline": 82
+        },
+        {
+          "command": 574,
+          "clarify": 86,
+          "decline": 81
+        },
+        {
+          "command": 573,
+          "clarify": 86,
+          "decline": 81
+        }
+      ],
+      "pilot_seconds": 0.18680970004061237,
+      "selected": 7,
+      "seconds": 30.808513900032267,
+      "peak": 421.578125,
+      "best": [
+        741,
+        574
+      ]
+    }
+  ],
+  "chosen": 19
+}

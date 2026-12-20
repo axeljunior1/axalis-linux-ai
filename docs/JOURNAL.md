@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-20 · [Négations V3.4.6](V346.md)
+
+Les paires mixtes progressent de 5 à 35 sur 60. Les trois graines régressent sur les commandes antérieures. Maintien de V3.4.3 et préparation du test humain local.
+
 ## 2026-12-20 · [Bilan avant la V3.4.6](BILAN_AXALIS.md)
 
 Synthèse des TP et comparaison des scores recalculés depuis les rapports V3.4.5. La référence reste V3.4.3.

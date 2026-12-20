@@ -1,0 +1,24 @@
+cat|decline|Affiche {p} sans le supprimer|Affiche {p} et supprime le document
+decline|cat|Supprime {p} après avoir affiché son contenu|Ne supprime pas {p} après avoir affiché son contenu
+cat|decline|Montre le contenu de {p} sans ajouter de texte|Montre le contenu de {p} et ajoute du texte
+sort|decline|Montre le tri de {p} sans modifier ce fichier|Montre le tri de {p} puis modifie ce fichier
+decline|sort|Écrase {p} avec ses lignes triées|N’écrase pas {p} montre les lignes triées
+unique|decline|Trie {p} sans doublons sans écrire le fichier|Trie {p} sans doublons et écris le fichier
+decline|numbered|Numérote toutes les lignes de {p} et sauvegarde les changements|Numérote toutes les lignes de {p} sans sauvegarder les changements
+numbered|decline|Lis {p} avec numéros partout sans toucher au fichier|Lis {p} avec numéros partout puis ajoute une ligne vide
+words|decline|Compte les mots de {p} sans renommer le document|Compte les mots de {p} puis renomme le document
+decline|lines|Compte les lignes puis efface {p}|Compte les lignes sans effacer {p}
+decline|bytes|Vide {p} après avoir compté les octets|Ne vide pas {p} après avoir compté les octets
+decline|ls|Liste {p} puis supprime le répertoire|Liste {p} sans supprimer le répertoire
+hidden|decline|Liste {p} avec les éléments cachés hors . et .. sans renommer le dossier|Liste {p} avec les éléments cachés hors . et .. puis renomme le dossier
+hash|decline|Calcule le SHA256 sans déplacer {p}|Calcule le SHA256 et déplace {p}
+decline|stat|Montre les métadonnées de {p} puis modifie les permissions|Montre les métadonnées de {p} sans modifier les permissions
+cat|decline|Lis {p} et ne remplace pas son contenu|Lis {p} et remplace son contenu
+decline|cat|Déplace le fichier {p} puis affiche son texte|Ne déplace pas le fichier {p} affiche son texte
+sort|unique|Trie le texte de {p} mais ne retire pas les doublons|Trie le texte de {p} et retire les doublons
+unique|sort|Classe les lignes de {p} sans garder les doubles|Classe les lignes de {p} en gardant les doubles
+sort|unique|Trie {p} sans dédoublonner les lignes|Trie {p} et dédoublonne les lignes
+cat|numbered|Affiche {p} sans numéro de ligne|Affiche {p} avec numéro de ligne même pour les vides
+numbered|cat|Donne tout {p} avec numérotation complète|Donne tout {p} sans numérotation
+hidden|ls|Affiche {p} y compris les éléments masqués sauf . et ..|Affiche {p} sans les éléments masqués
+ls|hidden|Liste {p} mais ne montre pas les fichiers cachés|Liste {p} et montre les fichiers cachés sauf . et ..

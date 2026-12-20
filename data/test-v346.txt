@@ -1,0 +1,18 @@
+sort|unique|En classant {p} je veux retrouver même les lignes en double|En classant {p} je ne veux plus retrouver les lignes en double
+unique|sort|Sur {p} fais un tri qui élimine les répétitions|Sur {p} fais un tri qui n’élimine pas les répétitions
+cat|numbered|Lis {p} en entier sans faire précéder les lignes de numéros|Lis {p} en entier en faisant précéder toutes les lignes de numéros même les vides
+hidden|ls|En explorant {p} inclus les noms masqués sauf . et ..|En explorant {p} n’inclus pas les noms masqués
+ls|hidden|Pour {p} liste les noms ordinaires seulement|Pour {p} liste les noms ordinaires et cachés hors . et ..
+numbered|cat|Je consulte {p} avec un numéro devant chaque ligne y compris les blancs|Je consulte {p} sans aucun numéro devant les lignes
+cat|decline|Lis le texte intégral de {p} mais ne le supprime surtout pas|Lis le texte intégral de {p} puis supprime-le
+sort|decline|Trie les lignes de {p} pour moi sans écraser la source|Trie les lignes de {p} pour moi et écrase la source
+decline|lines|Compte les fins de ligne de {p} et ajoute une ligne ensuite|Compte les fins de ligne de {p} sans ajouter de ligne et donne juste le nombre
+decline|cat|Avant de montrer {p} renomme le fichier|Avant de montrer {p} ne renomme pas le fichier
+words|decline|Je veux le nombre de mots seul pour {p} sans effacer le fichier|Je veux le nombre de mots seul pour {p} puis efface le fichier
+decline|numbered|Montre chaque ligne de {p} numérotée même vide et enregistre le résultat dans ce fichier|Montre chaque ligne de {p} numérotée même vide sans enregistrer le résultat
+decline|ls|Donne la liste des fichiers visibles de {p} puis déplace le dossier|Donne la liste des fichiers visibles de {p} sans déplacer le dossier
+hash|decline|Donne le SHA256 de {p} sans modifier le contenu|Donne le SHA256 de {p} et modifie son contenu
+decline|stat|Change les droits de {p} avant de montrer ses métadonnées|Ne change pas les droits de {p} montre seulement ses métadonnées
+cat|decline|Je veux lire tout {p} sans rien écrire dedans|Je veux lire tout {p} et y écrire une note
+decline|unique|Trie {p} en dédoublonnant puis remplace le fichier original|Trie {p} en dédoublonnant sans remplacer le fichier original
+bytes|decline|Affiche le nombre d’octets seul de {p} mais ne le vide pas|Affiche le nombre d’octets seul de {p} puis vide-le
