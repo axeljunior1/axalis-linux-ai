@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-20 · [Consolidation V3.4.3](V343.md)
+
+Le réseau gagne 11 commandes sur 201. La variante assistée atteint 85,1 %. Maintien des moteurs locaux et report du modèle plus grand.
+
 ## 2026-12-17 · Intentions V3.4.2
 
 175 commandes exactes sur 201. Les refus restent instables et le filtre bloque des réponses correctes. Garder les moteurs actuels. [Mesures et protocole](V342.md).

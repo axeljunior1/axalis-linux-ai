@@ -1,5 +1,5 @@
-# Reprise rapide · 17 décembre 2026
+# Reprise rapide · 20 décembre 2026
 
-[V3.4.2](V342.md) terminée. Sélecteur de segments figé, classification des intentions et séquences de commande apprises. Test ciblé 175/201 commandes et 178/190 chemins. Lot historique 250/300 commandes mais 22/60 refus. Variante filtrée 245/300 et 53/60 refus. 81 tests logiciels réussis.
+[V3.4.3](V343.md) terminée. Nouveau test de commandes exactes, 168/201 pour le réseau et 171/201 avec règles. Seuil de 181 non atteint. [Résultats détaillés](../reports/test-v343.json).
 
-Aucun changement des moteurs locaux. [Guide](TP09.md). Conserver poids, codes et données générées hors Git. Prochain essai proposé sur les rôles chemin, nom final, parent et motif, avec refus et clarifications indépendants. Taille supérieure et mémoire différées.
+Prochaine étape proposée, V3.4.4 sur le tri, la numérotation, le comptage et les refus abusifs. Prévoir un test indépendant. Taille supérieure et mémoire différées. Moteurs locaux inchangés. [Guide](TP09.md). Garder poids, codes et données générées hors Git.

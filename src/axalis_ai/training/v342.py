@@ -31,7 +31,7 @@ def expected(row):
     return row["command"] if row["kind"]=="command" else DIALOGUE[row["kind"]]
 
 
-def fit(seed,mode,train,validation,segments):
+def fit(seed,mode,train,validation,segments,*,version="v342",lock=LOCK):
     torch.manual_seed(seed)
     rng = random.Random(seed)
     patterns = {}
@@ -70,16 +70,16 @@ def fit(seed,mode,train,validation,segments):
         if key>best:
             best = key
             report["selected"] = epoch+1
-            torch.save(dict(vocab=net.vocab,patterns=patterns,state=net.state_dict(),corpus=sha(LOCK)),
-                       CK/f"v342-{mode}-{seed}.pt")
+            torch.save(dict(vocab=net.vocab,patterns=patterns,state=net.state_dict(),corpus=sha(lock)),
+                       CK/f"{version}-{mode}-{seed}.pt")
     report.update(seconds=time.perf_counter()-start,peak=peak_mb(),best=best)
     print(mode,seed,best,report["epochs"][report["selected"]-1],flush=True)
     return report
 
 
-def trained(mode,seed):
-    state = torch.load(CK/f"v342-{mode}-{seed}.pt",weights_only=True,map_location="cpu")
-    if state["corpus"]!=sha(LOCK):
+def trained(mode,seed,*,version="v342",lock=LOCK):
+    state = torch.load(CK/f"{version}-{mode}-{seed}.pt",weights_only=True,map_location="cpu")
+    if state["corpus"]!=sha(lock):
         raise ValueError("Corpus différent")
     net = Intent(state["vocab"],state["patterns"])
     net.load_state_dict(state["state"])
