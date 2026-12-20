@@ -1,7 +1,5 @@
 # Reprise rapide · 20 décembre 2026
 
-[Benchmark](BENCHMARK_INTENTIONS.md) terminé sur la branche bench/intentions. AXALIS conserve le meilleur score de commandes exactes (792/903). fastText est le plus rapide, TF-IDF le plus compact. 94 tests passent.
+[V3.4.5](V345.md) évaluée après le [benchmark](BENCHMARK_INTENTIONS.md). Trois répétitions des ajouts V3.4.4. 789/903 commandes contre 792 pour V3.4.3. Nouveau lot, 0/10 refus sans assistance. Variante CPU expérimentale 39 % de temps médian en moins sur le classement. 98 tests passent.
 
-[V3.4.4](V344.md) évaluée. Nouveau test synthétique, 183/201 commandes pour les deux réseaux et 196/201 avec assistance. Régression historique de 257 à 233 sur 300. Garder V3.4.3 comme référence expérimentale. [Rapport](../reports/test-v344.json).
-
-Prochaine expérience proposée, pondérations et validation multi-lots sur les négations et le maintien des acquis. Taille supérieure et mémoire différées. Interface inchangée. [Guide](TP09.md). Conserver poids, codes et données générées hors Git.
+Garder V3.4.3 comme référence expérimentale. Suite proposée V3.4.6 sur les demandes composées, les refus et les négations. Taille supérieure et mémoire différées. Interface inchangée. [Guide](TP09.md). Conserver poids, codes et données générées hors Git.

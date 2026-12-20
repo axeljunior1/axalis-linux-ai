@@ -1,0 +1,12 @@
+{
+  "questions": 1233,
+  "differences": 0,
+  "torch": {
+    "median_us": 451.7,
+    "p95_us": 935.8
+  },
+  "compact": {
+    "median_us": 276.4,
+    "p95_us": 567.0
+  }
+}

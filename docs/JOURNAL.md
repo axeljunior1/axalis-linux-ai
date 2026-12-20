@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-20 · [Équilibre V3.4.5](V345.md)
+
+Trois répétitions récupèrent 15 commandes sur les lots antérieurs. Conserver V3.4.3 vu les refus manqués. Accélération CPU expérimentale vérifiée sur 1 233 questions.
+
 ## 2026-12-20 · [Benchmark](BENCHMARK_INTENTIONS.md)
 
 Sur 1 143 demandes synthétiques, garder la référence neuronale V3.4.3. Les alternatives réduisent la taille mais proposent davantage de commandes erronées.

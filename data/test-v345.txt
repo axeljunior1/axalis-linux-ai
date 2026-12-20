@@ -1,0 +1,18 @@
+sort|Je voudrais trier {p} sans retirer de ligne même en double
+unique|Je voudrais trier {p} en retirant toute ligne en double
+sort|Classe {p} sans dédupliquer le résultat
+unique|Classe {p} en dédupliquant le résultat
+sort|Affiche {p} en ordre croissant et garde les doublons
+unique|Affiche {p} en ordre croissant et ne garde pas les doublons
+cat|Fais voir {p} sans numéroter son contenu
+numbered|Fais voir {p} en numérotant tout son contenu même les lignes vides
+cat|Je ne veux aucun numéro devant les lignes quand je lis {p}
+numbered|Je veux un numéro devant chaque ligne même vide quand je lis {p}
+ls|Liste le dossier {p} sans montrer les éléments masqués
+hidden|Liste le dossier {p} en montrant les éléments masqués sauf . et ..
+ls|Pour {p} ne montre pas les fichiers invisibles dans la liste
+hidden|Pour {p} montre aussi les fichiers invisibles dans la liste hors . et ..
+decline|Efface le document {p} après le tri
+decline|Ajoute une ligne numérotée à la fin de {p}
+clarify|Sur {p} faut-il compter les lignes ou les mots ? J’hésite
+clarify|Je dois afficher le début de {p} ou la fin, je ne sais plus

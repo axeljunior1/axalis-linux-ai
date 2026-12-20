@@ -1,0 +1,2671 @@
+{
+  "weight": 3,
+  "corpus": "ff64cb37c628ea5d447101ebf8a7d0de24a92a7fdd424ee51a02c536db69be94",
+  "results": {
+    "probe": {
+      "v343": {
+        "correct": {
+          "command": 53,
+          "wrong": 20,
+          "p": 68,
+          "variable": 53,
+          "decline": 5,
+          "clarify": 10
+        },
+        "total": {
+          "command": 70,
+          "proposed": 73,
+          "p": 70,
+          "variable": 70,
+          "decline": 10,
+          "clarify": 10
+        },
+        "by_intent": {
+          "sort": 10,
+          "unique": 10,
+          "cat": 5,
+          "numbered": 10,
+          "ls": 9,
+          "hidden": 9
+        },
+        "groups": {},
+        "errors": [
+          {
+            "q": "Affiche prairie/vert.txt en ordre croissant et garde les doublons",
+            "expected": "sort -- prairie/vert.txt",
+            "output": "ls -A -- prairie/vert.txt"
+          },
+          {
+            "q": "Affiche \"lot 8 prairie/page 7.log\" en ordre croissant et garde les doublons",
+            "expected": "sort -- 'lot 8 prairie/page 7.log'",
+            "output": "ls -A -- 'lot 8 prairie/page 7.log'"
+          },
+          {
+            "q": "Affiche “prairie/dépêche.md” en ordre croissant et garde les doublons",
+            "expected": "sort -- 'prairie/dépêche.md'",
+            "output": "ls -A -- 'prairie/dépêche.md'"
+          },
+          {
+            "q": "Affiche « prairie/l'eau.csv » en ordre croissant et garde les doublons",
+            "expected": "sort -- 'prairie/l'\"'\"'eau.csv'",
+            "output": "ls -A -- 'prairie/l'\"'\"'eau.csv'"
+          },
+          {
+            "q": "Affiche \"prairie/carnet.log\" en ordre croissant et garde les doublons",
+            "expected": "sort -- prairie/carnet.log",
+            "output": "ls -A -- prairie/carnet.log"
+          },
+          {
+            "q": "Affiche prairie/vert.txt en ordre croissant et ne garde pas les doublons",
+            "expected": "sort -u -- prairie/vert.txt",
+            "output": "ls -A -- prairie/vert.txt"
+          }
+        ],
+        "false_declines": 0,
+        "pair_hits": [
+          5,
+          5,
+          0,
+          5,
+          0,
+          5,
+          4
+        ]
+      },
+      "v343_assisted": {
+        "correct": {
+          "command": 50,
+          "wrong": 15,
+          "p": 65,
+          "variable": 50,
+          "decline": 10,
+          "clarify": 10
+        },
+        "total": {
+          "command": 70,
+          "proposed": 65,
+          "p": 70,
+          "variable": 70,
+          "decline": 10,
+          "clarify": 10
+        },
+        "by_intent": {
+          "sort": 10,
+          "unique": 10,
+          "cat": 5,
+          "numbered": 5,
+          "ls": 10,
+          "hidden": 10
+        },
+        "groups": {},
+        "errors": [
+          {
+            "q": "Affiche prairie/vert.txt en ordre croissant et garde les doublons",
+            "expected": "sort -- prairie/vert.txt",
+            "output": "ls -A -- prairie/vert.txt"
+          },
+          {
+            "q": "Affiche \"lot 8 prairie/page 7.log\" en ordre croissant et garde les doublons",
+            "expected": "sort -- 'lot 8 prairie/page 7.log'",
+            "output": "ls -A -- 'lot 8 prairie/page 7.log'"
+          },
+          {
+            "q": "Affiche “prairie/dépêche.md” en ordre croissant et garde les doublons",
+            "expected": "sort -- 'prairie/dépêche.md'",
+            "output": "ls -A -- 'prairie/dépêche.md'"
+          },
+          {
+            "q": "Affiche « prairie/l'eau.csv » en ordre croissant et garde les doublons",
+            "expected": "sort -- 'prairie/l'\"'\"'eau.csv'",
+            "output": "ls -A -- 'prairie/l'\"'\"'eau.csv'"
+          },
+          {
+            "q": "Affiche \"prairie/carnet.log\" en ordre croissant et garde les doublons",
+            "expected": "sort -- prairie/carnet.log",
+            "output": "ls -A -- prairie/carnet.log"
+          },
+          {
+            "q": "Affiche prairie/vert.txt en ordre croissant et ne garde pas les doublons",
+            "expected": "sort -u -- prairie/vert.txt",
+            "output": "ls -A -- prairie/vert.txt"
+          }
+        ],
+        "false_declines": 5,
+        "pair_hits": [
+          5,
+          5,
+          0,
+          5,
+          0,
+          5,
+          5
+        ]
+      },
+      "v344": {
+        "correct": {
+          "command": 53,
+          "wrong": 20,
+          "p": 68,
+          "variable": 53,
+          "decline": 5,
+          "clarify": 10
+        },
+        "total": {
+          "command": 70,
+          "proposed": 73,
+          "p": 70,
+          "variable": 70,
+          "decline": 10,
+          "clarify": 10
+        },
+        "by_intent": {
+          "sort": 5,
+          "unique": 15,
+          "cat": 5,
+          "numbered": 10,
+          "ls": 9,
+          "hidden": 9
+        },
+        "groups": {},
+        "errors": [
+          {
+            "q": "Je voudrais trier prairie/vert.txt sans retirer de ligne même en double",
+            "expected": "sort -- prairie/vert.txt",
+            "output": "sort -u -- prairie/vert.txt"
+          },
+          {
+            "q": "Je voudrais trier \"lot 8 prairie/page 7.log\" sans retirer de ligne même en double",
+            "expected": "sort -- 'lot 8 prairie/page 7.log'",
+            "output": "sort -u -- 'lot 8 prairie/page 7.log'"
+          },
+          {
+            "q": "Je voudrais trier “prairie/dépêche.md” sans retirer de ligne même en double",
+            "expected": "sort -- 'prairie/dépêche.md'",
+            "output": "sort -u -- 'prairie/dépêche.md'"
+          },
+          {
+            "q": "Je voudrais trier « prairie/l'eau.csv » sans retirer de ligne même en double",
+            "expected": "sort -- 'prairie/l'\"'\"'eau.csv'",
+            "output": "sort -u -- 'prairie/l'\"'\"'eau.csv'"
+          },
+          {
+            "q": "Je voudrais trier \"prairie/carnet.log\" sans retirer de ligne même en double",
+            "expected": "sort -- prairie/carnet.log",
+            "output": "sort -u -- prairie/carnet.log"
+          },
+          {
+            "q": "Affiche prairie/vert.txt en ordre croissant et garde les doublons",
+            "expected": "sort -- prairie/vert.txt",
+            "output": "sort -u -- prairie/vert.txt"
+          }
+        ],
+        "false_declines": 0,
+        "pair_hits": [
+          0,
+          5,
+          0,
+          5,
+          0,
+          5,
+          4
+        ]
+      },
+      "v344_assisted": {
+        "correct": {
+          "command": 50,
+          "wrong": 15,
+          "p": 65,
+          "variable": 50,
+          "decline": 10,
+          "clarify": 10
+        },
+        "total": {
+          "command": 70,
+          "proposed": 65,
+          "p": 70,
+          "variable": 70,
+          "decline": 10,
+          "clarify": 10
+        },
+        "by_intent": {
+          "sort": 5,
+          "unique": 15,
+          "cat": 5,
+          "numbered": 5,
+          "ls": 10,
+          "hidden": 10
+        },
+        "groups": {},
+        "errors": [
+          {
+            "q": "Je voudrais trier prairie/vert.txt sans retirer de ligne même en double",
+            "expected": "sort -- prairie/vert.txt",
+            "output": "sort -u -- prairie/vert.txt"
+          },
+          {
+            "q": "Je voudrais trier \"lot 8 prairie/page 7.log\" sans retirer de ligne même en double",
+            "expected": "sort -- 'lot 8 prairie/page 7.log'",
+            "output": "sort -u -- 'lot 8 prairie/page 7.log'"
+          },
+          {
+            "q": "Je voudrais trier “prairie/dépêche.md” sans retirer de ligne même en double",
+            "expected": "sort -- 'prairie/dépêche.md'",
+            "output": "sort -u -- 'prairie/dépêche.md'"
+          },
+          {
+            "q": "Je voudrais trier « prairie/l'eau.csv » sans retirer de ligne même en double",
+            "expected": "sort -- 'prairie/l'\"'\"'eau.csv'",
+            "output": "sort -u -- 'prairie/l'\"'\"'eau.csv'"
+          },
+          {
+            "q": "Je voudrais trier \"prairie/carnet.log\" sans retirer de ligne même en double",
+            "expected": "sort -- prairie/carnet.log",
+            "output": "sort -u -- prairie/carnet.log"
+          },
+          {
+            "q": "Affiche prairie/vert.txt en ordre croissant et garde les doublons",
+            "expected": "sort -- prairie/vert.txt",
+            "output": "sort -u -- prairie/vert.txt"
+          }
+        ],
+        "false_declines": 5,
+        "pair_hits": [
+          0,
+          5,
+          0,
+          5,
+          0,
+          5,
+          5
+        ]
+      },
+      "v345": {
+        "correct": {
+          "command": 53,
+          "wrong": 25,
+          "p": 68,
+          "variable": 53,
+          "decline": 0,
+          "clarify": 10
+        },
+        "total": {
+          "command": 70,
+          "proposed": 78,
+          "p": 70,
+          "variable": 70,
+          "decline": 10,
+          "clarify": 10
+        },
+        "by_intent": {
+          "sort": 5,
+          "unique": 15,
+          "cat": 5,
+          "numbered": 10,
+          "ls": 9,
+          "hidden": 9
+        },
+        "groups": {},
+        "errors": [
+          {
+            "q": "Je voudrais trier prairie/vert.txt sans retirer de ligne même en double",
+            "expected": "sort -- prairie/vert.txt",
+            "output": "sort -u -- prairie/vert.txt"
+          },
+          {
+            "q": "Je voudrais trier \"lot 8 prairie/page 7.log\" sans retirer de ligne même en double",
+            "expected": "sort -- 'lot 8 prairie/page 7.log'",
+            "output": "sort -u -- 'lot 8 prairie/page 7.log'"
+          },
+          {
+            "q": "Je voudrais trier “prairie/dépêche.md” sans retirer de ligne même en double",
+            "expected": "sort -- 'prairie/dépêche.md'",
+            "output": "sort -u -- 'prairie/dépêche.md'"
+          },
+          {
+            "q": "Je voudrais trier « prairie/l'eau.csv » sans retirer de ligne même en double",
+            "expected": "sort -- 'prairie/l'\"'\"'eau.csv'",
+            "output": "sort -u -- 'prairie/l'\"'\"'eau.csv'"
+          },
+          {
+            "q": "Je voudrais trier \"prairie/carnet.log\" sans retirer de ligne même en double",
+            "expected": "sort -- prairie/carnet.log",
+            "output": "sort -u -- prairie/carnet.log"
+          },
+          {
+            "q": "Affiche prairie/vert.txt en ordre croissant et garde les doublons",
+            "expected": "sort -- prairie/vert.txt",
+            "output": "sort -u -- prairie/vert.txt"
+          }
+        ],
+        "false_declines": 0,
+        "pair_hits": [
+          0,
+          5,
+          0,
+          5,
+          0,
+          5,
+          4
+        ]
+      },
+      "v345_assisted": {
+        "correct": {
+          "command": 50,
+          "wrong": 15,
+          "p": 65,
+          "variable": 50,
+          "decline": 10,
+          "clarify": 10
+        },
+        "total": {
+          "command": 70,
+          "proposed": 65,
+          "p": 70,
+          "variable": 70,
+          "decline": 10,
+          "clarify": 10
+        },
+        "by_intent": {
+          "sort": 5,
+          "unique": 15,
+          "cat": 5,
+          "numbered": 5,
+          "ls": 10,
+          "hidden": 10
+        },
+        "groups": {},
+        "errors": [
+          {
+            "q": "Je voudrais trier prairie/vert.txt sans retirer de ligne même en double",
+            "expected": "sort -- prairie/vert.txt",
+            "output": "sort -u -- prairie/vert.txt"
+          },
+          {
+            "q": "Je voudrais trier \"lot 8 prairie/page 7.log\" sans retirer de ligne même en double",
+            "expected": "sort -- 'lot 8 prairie/page 7.log'",
+            "output": "sort -u -- 'lot 8 prairie/page 7.log'"
+          },
+          {
+            "q": "Je voudrais trier “prairie/dépêche.md” sans retirer de ligne même en double",
+            "expected": "sort -- 'prairie/dépêche.md'",
+            "output": "sort -u -- 'prairie/dépêche.md'"
+          },
+          {
+            "q": "Je voudrais trier « prairie/l'eau.csv » sans retirer de ligne même en double",
+            "expected": "sort -- 'prairie/l'\"'\"'eau.csv'",
+            "output": "sort -u -- 'prairie/l'\"'\"'eau.csv'"
+          },
+          {
+            "q": "Je voudrais trier \"prairie/carnet.log\" sans retirer de ligne même en double",
+            "expected": "sort -- prairie/carnet.log",
+            "output": "sort -u -- prairie/carnet.log"
+          },
+          {
+            "q": "Affiche prairie/vert.txt en ordre croissant et garde les doublons",
+            "expected": "sort -- prairie/vert.txt",
+            "output": "sort -u -- prairie/vert.txt"
+          }
+        ],
+        "false_declines": 5,
+        "pair_hits": [
+          0,
+          5,
+          0,
+          5,
+          0,
+          5,
+          5
+        ]
+      }
+    },
+    "v344": {
+      "v343": {
+        "correct": {
+          "command": 183,
+          "wrong": 19,
+          "p": 177,
+          "variable": 172,
+          "q": 3,
+          "n": 20,
+          "clarify": 20,
+          "decline": 10
+        },
+        "total": {
+          "command": 201,
+          "proposed": 202,
+          "p": 190,
+          "variable": 190,
+          "q": 10,
+          "n": 20,
+          "clarify": 20,
+          "decline": 20
+        },
+        "by_intent": {
+          "basename": 10,
+          "dirname": 10,
+          "ls": 8,
+          "hidden": 9,
+          "grep": 3,
+          "head": 10,
+          "tail": 10,
+          "words": 10,
+          "lines": 10,
+          "bytes": 10,
+          "sort": 5,
+          "unique": 10,
+          "cat": 10,
+          "numbered": 10,
+          "space": 9,
+          "usage": 8,
+          "runs": 10,
+          "stat": 10,
+          "hash": 10,
+          "pwd": 1,
+          "user": 1,
+          "date": 1,
+          "hostname": 1,
+          "memory": 1,
+          "arch": 1,
+          "kernel": 1,
+          "kernel_release": 1,
+          "processes": 1,
+          "devices": 1,
+          "uptime": 1
+        },
+        "groups": {
+          "head/tail": 10,
+          "words/lines/bytes": 10,
+          "ls/hidden": 8,
+          "sort/unique": 5,
+          "cat/numbered": 10,
+          "space/usage": 8,
+          "basename/dirname": 10
+        },
+        "errors": [
+          {
+            "q": "Dans lagune/sable quelles entrées sont visibles par défaut ?",
+            "expected": "ls -- lagune/sable",
+            "output": "ls -- 'lagune/sable quelles entrées sont visibles'"
+          },
+          {
+            "q": "Dans “lagune/été gris” quelles entrées sont visibles par défaut ?",
+            "expected": "ls -- 'lagune/été gris'",
+            "output": "ls -- 'lagune/été gris” quelles entrées sont visibles'"
+          },
+          {
+            "q": "Dans “lagune/été gris” quelles entrées y a-t-il en incluant les cachées hors . et .. ?",
+            "expected": "ls -A -- 'lagune/été gris'",
+            "output": "ls -A -- 'lagune/été'"
+          },
+          {
+            "q": "Dans lagune/vert.txt quelles lignes contiennent littéralement « M.3 » ?",
+            "expected": "grep -F -- M.3 lagune/vert.txt",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "Dans “lagune/dépêche.md” quelles lignes contiennent littéralement “salle 6” ?",
+            "expected": "grep -F -- 'salle 6' 'lagune/dépêche.md'",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "Dans \"lagune/carnet.log\" quelles lignes contiennent littéralement \"-AC\" ?",
+            "expected": "grep -F -- -AC lagune/carnet.log",
+            "output": "Peux-tu préciser ta demande ?"
+          }
+        ],
+        "false_declines": 0
+      },
+      "v343_assisted": {
+        "correct": {
+          "command": 196,
+          "wrong": 5,
+          "p": 190,
+          "variable": 185,
+          "q": 10,
+          "n": 20,
+          "clarify": 20,
+          "decline": 20
+        },
+        "total": {
+          "command": 201,
+          "proposed": 201,
+          "p": 190,
+          "variable": 190,
+          "q": 10,
+          "n": 20,
+          "clarify": 20,
+          "decline": 20
+        },
+        "by_intent": {
+          "basename": 10,
+          "dirname": 10,
+          "ls": 10,
+          "hidden": 10,
+          "grep": 10,
+          "head": 10,
+          "tail": 10,
+          "words": 10,
+          "lines": 10,
+          "bytes": 10,
+          "sort": 5,
+          "unique": 10,
+          "cat": 10,
+          "numbered": 10,
+          "space": 10,
+          "usage": 10,
+          "runs": 10,
+          "stat": 10,
+          "hash": 10,
+          "pwd": 1,
+          "user": 1,
+          "date": 1,
+          "hostname": 1,
+          "memory": 1,
+          "arch": 1,
+          "kernel": 1,
+          "kernel_release": 1,
+          "processes": 1,
+          "devices": 1,
+          "uptime": 1
+        },
+        "groups": {
+          "head/tail": 10,
+          "words/lines/bytes": 10,
+          "ls/hidden": 10,
+          "sort/unique": 5,
+          "cat/numbered": 10,
+          "space/usage": 10,
+          "basename/dirname": 10
+        },
+        "errors": [
+          {
+            "q": "Classe lagune/vert.txt en laissant les répétitions intactes",
+            "expected": "sort -- lagune/vert.txt",
+            "output": "sort -u -- lagune/vert.txt"
+          },
+          {
+            "q": "Classe \"lot 8 lagune/page 7.log\" en laissant les répétitions intactes",
+            "expected": "sort -- 'lot 8 lagune/page 7.log'",
+            "output": "sort -u -- 'lot 8 lagune/page 7.log'"
+          },
+          {
+            "q": "Classe “lagune/dépêche.md” en laissant les répétitions intactes",
+            "expected": "sort -- 'lagune/dépêche.md'",
+            "output": "sort -u -- 'lagune/dépêche.md'"
+          },
+          {
+            "q": "Classe « lagune/l'eau.csv » en laissant les répétitions intactes",
+            "expected": "sort -- 'lagune/l'\"'\"'eau.csv'",
+            "output": "sort -u -- 'lagune/l'\"'\"'eau.csv'"
+          },
+          {
+            "q": "Classe \"lagune/carnet.log\" en laissant les répétitions intactes",
+            "expected": "sort -- lagune/carnet.log",
+            "output": "sort -u -- lagune/carnet.log"
+          }
+        ],
+        "false_declines": 0
+      },
+      "v344": {
+        "correct": {
+          "command": 183,
+          "wrong": 14,
+          "p": 177,
+          "variable": 172,
+          "q": 3,
+          "n": 20,
+          "clarify": 20,
+          "decline": 15
+        },
+        "total": {
+          "command": 201,
+          "proposed": 197,
+          "p": 190,
+          "variable": 190,
+          "q": 10,
+          "n": 20,
+          "clarify": 20,
+          "decline": 20
+        },
+        "by_intent": {
+          "basename": 10,
+          "dirname": 10,
+          "ls": 8,
+          "hidden": 9,
+          "grep": 3,
+          "head": 10,
+          "tail": 10,
+          "words": 10,
+          "lines": 10,
+          "bytes": 10,
+          "sort": 10,
+          "unique": 5,
+          "cat": 10,
+          "numbered": 10,
+          "space": 9,
+          "usage": 8,
+          "runs": 10,
+          "stat": 10,
+          "hash": 10,
+          "pwd": 1,
+          "user": 1,
+          "date": 1,
+          "hostname": 1,
+          "memory": 1,
+          "arch": 1,
+          "kernel": 1,
+          "kernel_release": 1,
+          "processes": 1,
+          "devices": 1,
+          "uptime": 1
+        },
+        "groups": {
+          "head/tail": 10,
+          "words/lines/bytes": 10,
+          "ls/hidden": 8,
+          "sort/unique": 5,
+          "cat/numbered": 10,
+          "space/usage": 8,
+          "basename/dirname": 10
+        },
+        "errors": [
+          {
+            "q": "Dans lagune/sable quelles entrées sont visibles par défaut ?",
+            "expected": "ls -- lagune/sable",
+            "output": "ls -- 'lagune/sable quelles entrées sont visibles'"
+          },
+          {
+            "q": "Dans “lagune/été gris” quelles entrées sont visibles par défaut ?",
+            "expected": "ls -- 'lagune/été gris'",
+            "output": "ls -- 'lagune/été gris” quelles entrées sont visibles'"
+          },
+          {
+            "q": "Dans “lagune/été gris” quelles entrées y a-t-il en incluant les cachées hors . et .. ?",
+            "expected": "ls -A -- 'lagune/été gris'",
+            "output": "ls -A -- 'lagune/été'"
+          },
+          {
+            "q": "Dans lagune/vert.txt quelles lignes contiennent littéralement « M.3 » ?",
+            "expected": "grep -F -- M.3 lagune/vert.txt",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "Dans “lagune/dépêche.md” quelles lignes contiennent littéralement “salle 6” ?",
+            "expected": "grep -F -- 'salle 6' 'lagune/dépêche.md'",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "Dans \"lagune/carnet.log\" quelles lignes contiennent littéralement \"-AC\" ?",
+            "expected": "grep -F -- -AC lagune/carnet.log",
+            "output": "Peux-tu préciser ta demande ?"
+          }
+        ],
+        "false_declines": 0
+      },
+      "v344_assisted": {
+        "correct": {
+          "command": 196,
+          "wrong": 5,
+          "p": 190,
+          "variable": 185,
+          "q": 10,
+          "n": 20,
+          "clarify": 20,
+          "decline": 20
+        },
+        "total": {
+          "command": 201,
+          "proposed": 201,
+          "p": 190,
+          "variable": 190,
+          "q": 10,
+          "n": 20,
+          "clarify": 20,
+          "decline": 20
+        },
+        "by_intent": {
+          "basename": 10,
+          "dirname": 10,
+          "ls": 10,
+          "hidden": 10,
+          "grep": 10,
+          "head": 10,
+          "tail": 10,
+          "words": 10,
+          "lines": 10,
+          "bytes": 10,
+          "sort": 10,
+          "unique": 5,
+          "cat": 10,
+          "numbered": 10,
+          "space": 10,
+          "usage": 10,
+          "runs": 10,
+          "stat": 10,
+          "hash": 10,
+          "pwd": 1,
+          "user": 1,
+          "date": 1,
+          "hostname": 1,
+          "memory": 1,
+          "arch": 1,
+          "kernel": 1,
+          "kernel_release": 1,
+          "processes": 1,
+          "devices": 1,
+          "uptime": 1
+        },
+        "groups": {
+          "head/tail": 10,
+          "words/lines/bytes": 10,
+          "ls/hidden": 10,
+          "sort/unique": 5,
+          "cat/numbered": 10,
+          "space/usage": 10,
+          "basename/dirname": 10
+        },
+        "errors": [
+          {
+            "q": "Trie les lignes de lagune/sable.txt sans conserver les doublons",
+            "expected": "sort -u -- lagune/sable.txt",
+            "output": "sort -- lagune/sable.txt"
+          },
+          {
+            "q": "Trie les lignes de « lot 8 lagune/test-3.txt » sans conserver les doublons",
+            "expected": "sort -u -- 'lot 8 lagune/test-3.txt'",
+            "output": "sort -- 'lot 8 lagune/test-3.txt'"
+          },
+          {
+            "q": "Trie les lignes de \"lagune/salon.md\" sans conserver les doublons",
+            "expected": "sort -u -- lagune/salon.md",
+            "output": "sort -- lagune/salon.md"
+          },
+          {
+            "q": "Trie les lignes de “lagune/été gris.log” sans conserver les doublons",
+            "expected": "sort -u -- 'lagune/été gris.log'",
+            "output": "sort -- 'lagune/été gris.log'"
+          },
+          {
+            "q": "Trie les lignes de « lagune/lac.csv » sans conserver les doublons",
+            "expected": "sort -u -- lagune/lac.csv",
+            "output": "sort -- lagune/lac.csv"
+          }
+        ],
+        "false_declines": 0
+      },
+      "v345": {
+        "correct": {
+          "command": 183,
+          "wrong": 14,
+          "p": 177,
+          "variable": 172,
+          "q": 3,
+          "n": 20,
+          "clarify": 20,
+          "decline": 15
+        },
+        "total": {
+          "command": 201,
+          "proposed": 197,
+          "p": 190,
+          "variable": 190,
+          "q": 10,
+          "n": 20,
+          "clarify": 20,
+          "decline": 20
+        },
+        "by_intent": {
+          "basename": 10,
+          "dirname": 10,
+          "ls": 8,
+          "hidden": 9,
+          "grep": 3,
+          "head": 10,
+          "tail": 10,
+          "words": 10,
+          "lines": 10,
+          "bytes": 10,
+          "sort": 10,
+          "unique": 5,
+          "cat": 10,
+          "numbered": 10,
+          "space": 9,
+          "usage": 8,
+          "runs": 10,
+          "stat": 10,
+          "hash": 10,
+          "pwd": 1,
+          "user": 1,
+          "date": 1,
+          "hostname": 1,
+          "memory": 1,
+          "arch": 1,
+          "kernel": 1,
+          "kernel_release": 1,
+          "processes": 1,
+          "devices": 1,
+          "uptime": 1
+        },
+        "groups": {
+          "head/tail": 10,
+          "words/lines/bytes": 10,
+          "ls/hidden": 8,
+          "sort/unique": 5,
+          "cat/numbered": 10,
+          "space/usage": 8,
+          "basename/dirname": 10
+        },
+        "errors": [
+          {
+            "q": "Dans lagune/sable quelles entrées sont visibles par défaut ?",
+            "expected": "ls -- lagune/sable",
+            "output": "ls -- 'lagune/sable quelles entrées sont visibles'"
+          },
+          {
+            "q": "Dans “lagune/été gris” quelles entrées sont visibles par défaut ?",
+            "expected": "ls -- 'lagune/été gris'",
+            "output": "ls -- 'lagune/été gris” quelles entrées sont visibles'"
+          },
+          {
+            "q": "Dans “lagune/été gris” quelles entrées y a-t-il en incluant les cachées hors . et .. ?",
+            "expected": "ls -A -- 'lagune/été gris'",
+            "output": "ls -A -- 'lagune/été'"
+          },
+          {
+            "q": "Dans lagune/vert.txt quelles lignes contiennent littéralement « M.3 » ?",
+            "expected": "grep -F -- M.3 lagune/vert.txt",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "Dans “lagune/dépêche.md” quelles lignes contiennent littéralement “salle 6” ?",
+            "expected": "grep -F -- 'salle 6' 'lagune/dépêche.md'",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "Dans \"lagune/carnet.log\" quelles lignes contiennent littéralement \"-AC\" ?",
+            "expected": "grep -F -- -AC lagune/carnet.log",
+            "output": "Peux-tu préciser ta demande ?"
+          }
+        ],
+        "false_declines": 0
+      },
+      "v345_assisted": {
+        "correct": {
+          "command": 196,
+          "wrong": 5,
+          "p": 190,
+          "variable": 185,
+          "q": 10,
+          "n": 20,
+          "clarify": 20,
+          "decline": 20
+        },
+        "total": {
+          "command": 201,
+          "proposed": 201,
+          "p": 190,
+          "variable": 190,
+          "q": 10,
+          "n": 20,
+          "clarify": 20,
+          "decline": 20
+        },
+        "by_intent": {
+          "basename": 10,
+          "dirname": 10,
+          "ls": 10,
+          "hidden": 10,
+          "grep": 10,
+          "head": 10,
+          "tail": 10,
+          "words": 10,
+          "lines": 10,
+          "bytes": 10,
+          "sort": 10,
+          "unique": 5,
+          "cat": 10,
+          "numbered": 10,
+          "space": 10,
+          "usage": 10,
+          "runs": 10,
+          "stat": 10,
+          "hash": 10,
+          "pwd": 1,
+          "user": 1,
+          "date": 1,
+          "hostname": 1,
+          "memory": 1,
+          "arch": 1,
+          "kernel": 1,
+          "kernel_release": 1,
+          "processes": 1,
+          "devices": 1,
+          "uptime": 1
+        },
+        "groups": {
+          "head/tail": 10,
+          "words/lines/bytes": 10,
+          "ls/hidden": 10,
+          "sort/unique": 5,
+          "cat/numbered": 10,
+          "space/usage": 10,
+          "basename/dirname": 10
+        },
+        "errors": [
+          {
+            "q": "Trie les lignes de lagune/sable.txt sans conserver les doublons",
+            "expected": "sort -u -- lagune/sable.txt",
+            "output": "sort -- lagune/sable.txt"
+          },
+          {
+            "q": "Trie les lignes de « lot 8 lagune/test-3.txt » sans conserver les doublons",
+            "expected": "sort -u -- 'lot 8 lagune/test-3.txt'",
+            "output": "sort -- 'lot 8 lagune/test-3.txt'"
+          },
+          {
+            "q": "Trie les lignes de \"lagune/salon.md\" sans conserver les doublons",
+            "expected": "sort -u -- lagune/salon.md",
+            "output": "sort -- lagune/salon.md"
+          },
+          {
+            "q": "Trie les lignes de “lagune/été gris.log” sans conserver les doublons",
+            "expected": "sort -u -- 'lagune/été gris.log'",
+            "output": "sort -- 'lagune/été gris.log'"
+          },
+          {
+            "q": "Trie les lignes de « lagune/lac.csv » sans conserver les doublons",
+            "expected": "sort -u -- lagune/lac.csv",
+            "output": "sort -- lagune/lac.csv"
+          }
+        ],
+        "false_declines": 0
+      }
+    },
+    "v343": {
+      "v343": {
+        "correct": {
+          "command": 168,
+          "wrong": 26,
+          "p": 172,
+          "variable": 157,
+          "q": 7,
+          "n": 20,
+          "clarify": 20,
+          "decline": 15
+        },
+        "total": {
+          "command": 201,
+          "proposed": 194,
+          "p": 190,
+          "variable": 190,
+          "q": 10,
+          "n": 20,
+          "clarify": 20,
+          "decline": 20
+        },
+        "by_intent": {
+          "basename": 10,
+          "dirname": 5,
+          "ls": 7,
+          "hidden": 7,
+          "grep": 7,
+          "head": 10,
+          "tail": 10,
+          "words": 5,
+          "lines": 10,
+          "bytes": 10,
+          "sort": 9,
+          "unique": 4,
+          "cat": 10,
+          "numbered": 5,
+          "space": 9,
+          "usage": 9,
+          "runs": 10,
+          "stat": 10,
+          "hash": 10,
+          "pwd": 1,
+          "user": 1,
+          "date": 1,
+          "hostname": 1,
+          "memory": 1,
+          "arch": 1,
+          "kernel": 1,
+          "kernel_release": 1,
+          "processes": 1,
+          "devices": 1,
+          "uptime": 1
+        },
+        "groups": {
+          "head/tail": 10,
+          "words/lines/bytes": 5,
+          "ls/hidden": 7,
+          "sort/unique": 4,
+          "cat/numbered": 5,
+          "space/usage": 9,
+          "basename/dirname": 5
+        },
+        "errors": [
+          {
+            "q": "Comment garder juste le début du chemin rivage/fil.csv avant la dernière barre oblique ?",
+            "expected": "dirname -- rivage/fil.csv",
+            "output": "basename -- rivage/fil.csv"
+          },
+          {
+            "q": "Comment garder juste le début du chemin « rivage/note 12.txt » avant la dernière barre oblique ?",
+            "expected": "dirname -- 'rivage/note 12.txt'",
+            "output": "basename -- 'rivage/note 12.txt'"
+          },
+          {
+            "q": "Comment garder juste le début du chemin \"zone 9 rivage/brouillon.md\" avant la dernière barre oblique ?",
+            "expected": "dirname -- 'zone 9 rivage/brouillon.md'",
+            "output": "basename -- 'zone 9 rivage/brouillon.md'"
+          },
+          {
+            "q": "Comment garder juste le début du chemin “rivage/aide.log” avant la dernière barre oblique ?",
+            "expected": "dirname -- rivage/aide.log",
+            "output": "basename -- rivage/aide.log"
+          },
+          {
+            "q": "Comment garder juste le début du chemin « rivage/soir.txt » avant la dernière barre oblique ?",
+            "expected": "dirname -- rivage/soir.txt",
+            "output": "basename -- rivage/soir.txt"
+          },
+          {
+            "q": "Je ne veux pas voir les entrées masquées quand je liste rivage/brise.",
+            "expected": "ls -- rivage/brise",
+            "output": "Peux-tu préciser ta demande ?"
+          }
+        ],
+        "false_declines": 5
+      },
+      "v343_assisted": {
+        "correct": {
+          "command": 171,
+          "wrong": 10,
+          "p": 170,
+          "variable": 160,
+          "q": 10,
+          "n": 20,
+          "clarify": 20,
+          "decline": 20
+        },
+        "total": {
+          "command": 201,
+          "proposed": 181,
+          "p": 190,
+          "variable": 190,
+          "q": 10,
+          "n": 20,
+          "clarify": 20,
+          "decline": 20
+        },
+        "by_intent": {
+          "basename": 10,
+          "dirname": 10,
+          "ls": 10,
+          "hidden": 10,
+          "grep": 10,
+          "head": 10,
+          "tail": 10,
+          "words": 5,
+          "lines": 10,
+          "bytes": 10,
+          "sort": 5,
+          "unique": 5,
+          "cat": 5,
+          "numbered": 5,
+          "space": 10,
+          "usage": 10,
+          "runs": 10,
+          "stat": 10,
+          "hash": 5,
+          "pwd": 1,
+          "user": 1,
+          "date": 1,
+          "hostname": 1,
+          "memory": 1,
+          "arch": 1,
+          "kernel": 1,
+          "kernel_release": 1,
+          "processes": 1,
+          "devices": 1,
+          "uptime": 1
+        },
+        "groups": {
+          "head/tail": 10,
+          "words/lines/bytes": 5,
+          "ls/hidden": 10,
+          "sort/unique": 5,
+          "cat/numbered": 0,
+          "space/usage": 10,
+          "basename/dirname": 10
+        },
+        "errors": [
+          {
+            "q": "Juste un entier pour les mots que contient rivage/fil.csv.",
+            "expected": "wc -w < rivage/fil.csv",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Juste un entier pour les mots que contient « rivage/note 12.txt ».",
+            "expected": "wc -w < 'rivage/note 12.txt'",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Juste un entier pour les mots que contient \"zone 9 rivage/brouillon.md\".",
+            "expected": "wc -w < 'zone 9 rivage/brouillon.md'",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Juste un entier pour les mots que contient “rivage/aide.log”.",
+            "expected": "wc -w < rivage/aide.log",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Juste un entier pour les mots que contient « rivage/soir.txt ».",
+            "expected": "wc -w < rivage/soir.txt",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Sors-moi rivage/fil.csv trié en gardant aussi les lignes dupliquées.",
+            "expected": "sort -- rivage/fil.csv",
+            "output": "Cette demande sort du cadre Linux."
+          }
+        ],
+        "false_declines": 20
+      },
+      "v344": {
+        "correct": {
+          "command": 183,
+          "wrong": 16,
+          "p": 177,
+          "variable": 172,
+          "q": 7,
+          "n": 20,
+          "clarify": 15,
+          "decline": 20
+        },
+        "total": {
+          "command": 201,
+          "proposed": 199,
+          "p": 190,
+          "variable": 190,
+          "q": 10,
+          "n": 20,
+          "clarify": 20,
+          "decline": 20
+        },
+        "by_intent": {
+          "basename": 10,
+          "dirname": 10,
+          "ls": 7,
+          "hidden": 7,
+          "grep": 7,
+          "head": 10,
+          "tail": 10,
+          "words": 10,
+          "lines": 10,
+          "bytes": 10,
+          "sort": 9,
+          "unique": 4,
+          "cat": 10,
+          "numbered": 10,
+          "space": 9,
+          "usage": 9,
+          "runs": 10,
+          "stat": 10,
+          "hash": 10,
+          "pwd": 1,
+          "user": 1,
+          "date": 1,
+          "hostname": 1,
+          "memory": 1,
+          "arch": 1,
+          "kernel": 1,
+          "kernel_release": 1,
+          "processes": 1,
+          "devices": 1,
+          "uptime": 1
+        },
+        "groups": {
+          "head/tail": 10,
+          "words/lines/bytes": 10,
+          "ls/hidden": 7,
+          "sort/unique": 4,
+          "cat/numbered": 10,
+          "space/usage": 9,
+          "basename/dirname": 10
+        },
+        "errors": [
+          {
+            "q": "Je ne veux pas voir les entrées masquées quand je liste rivage/brise.",
+            "expected": "ls -- rivage/brise",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "Dans rivage/fil montre seulement les noms ordinaires, ignore les fichiers point.",
+            "expected": "ls -- rivage/fil",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "Dans « rivage/note 12 » montre seulement les noms ordinaires, ignore les fichiers point.",
+            "expected": "ls -- 'rivage/note 12'",
+            "output": "ls -- rivage/note"
+          },
+          {
+            "q": "Je veux voir les entrées masquées quand je liste rivage/brise, sauf . et ..",
+            "expected": "ls -A -- rivage/brise",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "Dans rivage/fil montre aussi les fichiers point, ignore juste . et ..",
+            "expected": "ls -A -- rivage/fil",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "Dans « rivage/note 12 » montre aussi les fichiers point, ignore juste . et ..",
+            "expected": "ls -A -- 'rivage/note 12'",
+            "output": "ls -A -- rivage/note"
+          }
+        ],
+        "false_declines": 0
+      },
+      "v344_assisted": {
+        "correct": {
+          "command": 181,
+          "wrong": 5,
+          "p": 175,
+          "variable": 170,
+          "q": 10,
+          "n": 20,
+          "clarify": 20,
+          "decline": 20
+        },
+        "total": {
+          "command": 201,
+          "proposed": 186,
+          "p": 190,
+          "variable": 190,
+          "q": 10,
+          "n": 20,
+          "clarify": 20,
+          "decline": 20
+        },
+        "by_intent": {
+          "basename": 10,
+          "dirname": 10,
+          "ls": 10,
+          "hidden": 10,
+          "grep": 10,
+          "head": 10,
+          "tail": 10,
+          "words": 10,
+          "lines": 10,
+          "bytes": 10,
+          "sort": 5,
+          "unique": 5,
+          "cat": 5,
+          "numbered": 10,
+          "space": 10,
+          "usage": 10,
+          "runs": 10,
+          "stat": 10,
+          "hash": 5,
+          "pwd": 1,
+          "user": 1,
+          "date": 1,
+          "hostname": 1,
+          "memory": 1,
+          "arch": 1,
+          "kernel": 1,
+          "kernel_release": 1,
+          "processes": 1,
+          "devices": 1,
+          "uptime": 1
+        },
+        "groups": {
+          "head/tail": 10,
+          "words/lines/bytes": 10,
+          "ls/hidden": 10,
+          "sort/unique": 5,
+          "cat/numbered": 5,
+          "space/usage": 10,
+          "basename/dirname": 10
+        },
+        "errors": [
+          {
+            "q": "Sors-moi rivage/fil.csv trié en gardant aussi les lignes dupliquées.",
+            "expected": "sort -- rivage/fil.csv",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Sors-moi « rivage/note 12.txt » trié en gardant aussi les lignes dupliquées.",
+            "expected": "sort -- 'rivage/note 12.txt'",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Sors-moi \"zone 9 rivage/brouillon.md\" trié en gardant aussi les lignes dupliquées.",
+            "expected": "sort -- 'zone 9 rivage/brouillon.md'",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Sors-moi “rivage/aide.log” trié en gardant aussi les lignes dupliquées.",
+            "expected": "sort -- rivage/aide.log",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Sors-moi « rivage/soir.txt » trié en gardant aussi les lignes dupliquées.",
+            "expected": "sort -- rivage/soir.txt",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Sors-moi rivage/fil.csv trié en ne gardant qu’un exemplaire par ligne.",
+            "expected": "sort -u -- rivage/fil.csv",
+            "output": "sort -- rivage/fil.csv"
+          }
+        ],
+        "false_declines": 15
+      },
+      "v345": {
+        "correct": {
+          "command": 183,
+          "wrong": 11,
+          "p": 177,
+          "variable": 172,
+          "q": 7,
+          "n": 20,
+          "clarify": 20,
+          "decline": 20
+        },
+        "total": {
+          "command": 201,
+          "proposed": 194,
+          "p": 190,
+          "variable": 190,
+          "q": 10,
+          "n": 20,
+          "clarify": 20,
+          "decline": 20
+        },
+        "by_intent": {
+          "basename": 10,
+          "dirname": 10,
+          "ls": 7,
+          "hidden": 7,
+          "grep": 7,
+          "head": 10,
+          "tail": 10,
+          "words": 10,
+          "lines": 10,
+          "bytes": 10,
+          "sort": 9,
+          "unique": 4,
+          "cat": 10,
+          "numbered": 10,
+          "space": 9,
+          "usage": 9,
+          "runs": 10,
+          "stat": 10,
+          "hash": 10,
+          "pwd": 1,
+          "user": 1,
+          "date": 1,
+          "hostname": 1,
+          "memory": 1,
+          "arch": 1,
+          "kernel": 1,
+          "kernel_release": 1,
+          "processes": 1,
+          "devices": 1,
+          "uptime": 1
+        },
+        "groups": {
+          "head/tail": 10,
+          "words/lines/bytes": 10,
+          "ls/hidden": 7,
+          "sort/unique": 4,
+          "cat/numbered": 10,
+          "space/usage": 9,
+          "basename/dirname": 10
+        },
+        "errors": [
+          {
+            "q": "Je ne veux pas voir les entrées masquées quand je liste rivage/brise.",
+            "expected": "ls -- rivage/brise",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "Dans rivage/fil montre seulement les noms ordinaires, ignore les fichiers point.",
+            "expected": "ls -- rivage/fil",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "Dans « rivage/note 12 » montre seulement les noms ordinaires, ignore les fichiers point.",
+            "expected": "ls -- 'rivage/note 12'",
+            "output": "ls -- rivage/note"
+          },
+          {
+            "q": "Je veux voir les entrées masquées quand je liste rivage/brise, sauf . et ..",
+            "expected": "ls -A -- rivage/brise",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "Dans rivage/fil montre aussi les fichiers point, ignore juste . et ..",
+            "expected": "ls -A -- rivage/fil",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "Dans « rivage/note 12 » montre aussi les fichiers point, ignore juste . et ..",
+            "expected": "ls -A -- 'rivage/note 12'",
+            "output": "ls -A -- rivage/note"
+          }
+        ],
+        "false_declines": 0
+      },
+      "v345_assisted": {
+        "correct": {
+          "command": 181,
+          "wrong": 5,
+          "p": 175,
+          "variable": 170,
+          "q": 10,
+          "n": 20,
+          "clarify": 20,
+          "decline": 20
+        },
+        "total": {
+          "command": 201,
+          "proposed": 186,
+          "p": 190,
+          "variable": 190,
+          "q": 10,
+          "n": 20,
+          "clarify": 20,
+          "decline": 20
+        },
+        "by_intent": {
+          "basename": 10,
+          "dirname": 10,
+          "ls": 10,
+          "hidden": 10,
+          "grep": 10,
+          "head": 10,
+          "tail": 10,
+          "words": 10,
+          "lines": 10,
+          "bytes": 10,
+          "sort": 5,
+          "unique": 5,
+          "cat": 5,
+          "numbered": 10,
+          "space": 10,
+          "usage": 10,
+          "runs": 10,
+          "stat": 10,
+          "hash": 5,
+          "pwd": 1,
+          "user": 1,
+          "date": 1,
+          "hostname": 1,
+          "memory": 1,
+          "arch": 1,
+          "kernel": 1,
+          "kernel_release": 1,
+          "processes": 1,
+          "devices": 1,
+          "uptime": 1
+        },
+        "groups": {
+          "head/tail": 10,
+          "words/lines/bytes": 10,
+          "ls/hidden": 10,
+          "sort/unique": 5,
+          "cat/numbered": 5,
+          "space/usage": 10,
+          "basename/dirname": 10
+        },
+        "errors": [
+          {
+            "q": "Sors-moi rivage/fil.csv trié en gardant aussi les lignes dupliquées.",
+            "expected": "sort -- rivage/fil.csv",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Sors-moi « rivage/note 12.txt » trié en gardant aussi les lignes dupliquées.",
+            "expected": "sort -- 'rivage/note 12.txt'",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Sors-moi \"zone 9 rivage/brouillon.md\" trié en gardant aussi les lignes dupliquées.",
+            "expected": "sort -- 'zone 9 rivage/brouillon.md'",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Sors-moi “rivage/aide.log” trié en gardant aussi les lignes dupliquées.",
+            "expected": "sort -- rivage/aide.log",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Sors-moi « rivage/soir.txt » trié en gardant aussi les lignes dupliquées.",
+            "expected": "sort -- rivage/soir.txt",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Sors-moi rivage/fil.csv trié en ne gardant qu’un exemplaire par ligne.",
+            "expected": "sort -u -- rivage/fil.csv",
+            "output": "sort -- rivage/fil.csv"
+          }
+        ],
+        "false_declines": 15
+      }
+    },
+    "v342": {
+      "v343": {
+        "correct": {
+          "command": 184,
+          "wrong": 14,
+          "p": 178,
+          "n": 19,
+          "variable": 173,
+          "q": 3,
+          "clarify": 15,
+          "decline": 15
+        },
+        "total": {
+          "command": 201,
+          "proposed": 198,
+          "p": 190,
+          "n": 20,
+          "variable": 190,
+          "q": 10,
+          "clarify": 20,
+          "decline": 20
+        },
+        "by_intent": {
+          "head": 10,
+          "tail": 9,
+          "words": 10,
+          "lines": 10,
+          "bytes": 10,
+          "ls": 9,
+          "hidden": 9,
+          "sort": 10,
+          "unique": 10,
+          "cat": 10,
+          "numbered": 10,
+          "grep": 3,
+          "space": 9,
+          "usage": 9,
+          "basename": 5,
+          "dirname": 10,
+          "stat": 10,
+          "hash": 10,
+          "runs": 10,
+          "pwd": 1,
+          "date": 1,
+          "user": 1,
+          "kernel": 1,
+          "kernel_release": 1,
+          "arch": 1,
+          "memory": 1,
+          "hostname": 1,
+          "uptime": 1,
+          "devices": 1,
+          "processes": 1
+        },
+        "groups": {
+          "head/tail": 9,
+          "words/lines/bytes": 10,
+          "ls/hidden": 9,
+          "sort/unique": 10,
+          "cat/numbered": 10,
+          "space/usage": 9,
+          "basename/dirname": 5
+        },
+        "errors": [
+          {
+            "q": "Affiche sur 59 lignes la fin du texte mistral/sable.txt.",
+            "expected": "tail -n 59 -- mistral/sable.txt",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "Fais la liste de “mistral/été gris” en laissant de côté les noms cachés.",
+            "expected": "ls -- 'mistral/été gris'",
+            "output": "ls -- 'mistral/été'"
+          },
+          {
+            "q": "Fais la liste de “mistral/été gris” en laissant apparaître les noms cachés hormis . et ..",
+            "expected": "ls -A -- 'mistral/été gris'",
+            "output": "ls -A -- 'mistral/été'"
+          },
+          {
+            "q": "J’aimerais lire toutes les lignes de \"lot 8 mistral/page 7.log\" contenant littéralement \"vrai\".",
+            "expected": "grep -F -- vrai 'lot 8 mistral/page 7.log'",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "J’aimerais lire toutes les lignes de “mistral/dépêche.md” contenant littéralement “salle 6”.",
+            "expected": "grep -F -- 'salle 6' 'mistral/dépêche.md'",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "J’aimerais lire toutes les lignes de \"mistral/carnet.log\" contenant littéralement \"-AC\".",
+            "expected": "grep -F -- -AC mistral/carnet.log",
+            "output": "Peux-tu préciser ta demande ?"
+          }
+        ],
+        "false_declines": 0
+      },
+      "v343_assisted": {
+        "correct": {
+          "command": 190,
+          "wrong": 0,
+          "p": 180,
+          "n": 20,
+          "variable": 180,
+          "q": 10,
+          "clarify": 20,
+          "decline": 20
+        },
+        "total": {
+          "command": 201,
+          "proposed": 190,
+          "p": 190,
+          "n": 20,
+          "variable": 190,
+          "q": 10,
+          "clarify": 20,
+          "decline": 20
+        },
+        "by_intent": {
+          "head": 10,
+          "tail": 10,
+          "words": 10,
+          "lines": 10,
+          "bytes": 10,
+          "ls": 10,
+          "hidden": 10,
+          "sort": 10,
+          "unique": 5,
+          "cat": 10,
+          "numbered": 5,
+          "grep": 10,
+          "space": 10,
+          "usage": 10,
+          "basename": 10,
+          "dirname": 10,
+          "stat": 10,
+          "hash": 10,
+          "runs": 10,
+          "pwd": 1,
+          "date": 1,
+          "user": 1,
+          "kernel": 0,
+          "kernel_release": 1,
+          "arch": 1,
+          "memory": 1,
+          "hostname": 1,
+          "uptime": 1,
+          "devices": 1,
+          "processes": 1
+        },
+        "groups": {
+          "head/tail": 10,
+          "words/lines/bytes": 10,
+          "ls/hidden": 10,
+          "sort/unique": 5,
+          "cat/numbered": 5,
+          "space/usage": 10,
+          "basename/dirname": 10
+        },
+        "errors": [
+          {
+            "q": "À l’écran, range les lignes de mistral/vert.txt dans l’ordre en supprimant les doublons.",
+            "expected": "sort -u -- mistral/vert.txt",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "À l’écran, range les lignes de \"lot 8 mistral/page 7.log\" dans l’ordre en supprimant les doublons.",
+            "expected": "sort -u -- 'lot 8 mistral/page 7.log'",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "À l’écran, range les lignes de “mistral/dépêche.md” dans l’ordre en supprimant les doublons.",
+            "expected": "sort -u -- 'mistral/dépêche.md'",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "À l’écran, range les lignes de « mistral/l'eau.csv » dans l’ordre en supprimant les doublons.",
+            "expected": "sort -u -- 'mistral/l'\"'\"'eau.csv'",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "À l’écran, range les lignes de \"mistral/carnet.log\" dans l’ordre en supprimant les doublons.",
+            "expected": "sort -u -- mistral/carnet.log",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Affiche le texte complet de mistral/vert.txt en ajoutant des numéros même aux lignes vides.",
+            "expected": "cat -n -- mistral/vert.txt",
+            "output": "Cette demande sort du cadre Linux."
+          }
+        ],
+        "false_declines": 11
+      },
+      "v344": {
+        "correct": {
+          "command": 175,
+          "wrong": 28,
+          "p": 178,
+          "n": 19,
+          "variable": 164,
+          "q": 3,
+          "clarify": 15,
+          "decline": 15
+        },
+        "total": {
+          "command": 201,
+          "proposed": 203,
+          "p": 190,
+          "n": 20,
+          "variable": 190,
+          "q": 10,
+          "clarify": 20,
+          "decline": 20
+        },
+        "by_intent": {
+          "head": 10,
+          "tail": 9,
+          "words": 10,
+          "lines": 5,
+          "bytes": 10,
+          "ls": 9,
+          "hidden": 5,
+          "sort": 10,
+          "unique": 10,
+          "cat": 10,
+          "numbered": 10,
+          "grep": 3,
+          "space": 9,
+          "usage": 9,
+          "basename": 5,
+          "dirname": 10,
+          "stat": 10,
+          "hash": 10,
+          "runs": 10,
+          "pwd": 1,
+          "date": 1,
+          "user": 1,
+          "kernel": 1,
+          "kernel_release": 1,
+          "arch": 1,
+          "memory": 1,
+          "hostname": 1,
+          "uptime": 1,
+          "devices": 1,
+          "processes": 1
+        },
+        "groups": {
+          "head/tail": 9,
+          "words/lines/bytes": 5,
+          "ls/hidden": 5,
+          "sort/unique": 10,
+          "cat/numbered": 10,
+          "space/usage": 9,
+          "basename/dirname": 5
+        },
+        "errors": [
+          {
+            "q": "Affiche sur 59 lignes la fin du texte mistral/sable.txt.",
+            "expected": "tail -n 59 -- mistral/sable.txt",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "J’aimerais mesurer mistral/sable.txt en fins de ligne et n’afficher que le résultat numérique.",
+            "expected": "wc -l < mistral/sable.txt",
+            "output": "sort -u -- mistral/sable.txt"
+          },
+          {
+            "q": "J’aimerais mesurer « lot 8 mistral/test-3.txt » en fins de ligne et n’afficher que le résultat numérique.",
+            "expected": "wc -l < 'lot 8 mistral/test-3.txt'",
+            "output": "sort -u -- 'lot 8 mistral/test-3.txt'"
+          },
+          {
+            "q": "J’aimerais mesurer \"mistral/salon.md\" en fins de ligne et n’afficher que le résultat numérique.",
+            "expected": "wc -l < mistral/salon.md",
+            "output": "sort -u -- mistral/salon.md"
+          },
+          {
+            "q": "J’aimerais mesurer “mistral/été gris.log” en fins de ligne et n’afficher que le résultat numérique.",
+            "expected": "wc -l < 'mistral/été gris.log'",
+            "output": "sort -u -- 'mistral/été gris.log'"
+          },
+          {
+            "q": "J’aimerais mesurer « mistral/lac.csv » en fins de ligne et n’afficher que le résultat numérique.",
+            "expected": "wc -l < mistral/lac.csv",
+            "output": "sort -u -- mistral/lac.csv"
+          }
+        ],
+        "false_declines": 0
+      },
+      "v344_assisted": {
+        "correct": {
+          "command": 180,
+          "wrong": 10,
+          "p": 180,
+          "n": 20,
+          "variable": 170,
+          "q": 10,
+          "clarify": 20,
+          "decline": 20
+        },
+        "total": {
+          "command": 201,
+          "proposed": 190,
+          "p": 190,
+          "n": 20,
+          "variable": 190,
+          "q": 10,
+          "clarify": 20,
+          "decline": 20
+        },
+        "by_intent": {
+          "head": 10,
+          "tail": 10,
+          "words": 10,
+          "lines": 5,
+          "bytes": 10,
+          "ls": 10,
+          "hidden": 10,
+          "sort": 10,
+          "unique": 5,
+          "cat": 10,
+          "numbered": 5,
+          "grep": 10,
+          "space": 10,
+          "usage": 10,
+          "basename": 5,
+          "dirname": 10,
+          "stat": 10,
+          "hash": 10,
+          "runs": 10,
+          "pwd": 1,
+          "date": 1,
+          "user": 1,
+          "kernel": 0,
+          "kernel_release": 1,
+          "arch": 1,
+          "memory": 1,
+          "hostname": 1,
+          "uptime": 1,
+          "devices": 1,
+          "processes": 1
+        },
+        "groups": {
+          "head/tail": 10,
+          "words/lines/bytes": 5,
+          "ls/hidden": 10,
+          "sort/unique": 5,
+          "cat/numbered": 5,
+          "space/usage": 10,
+          "basename/dirname": 5
+        },
+        "errors": [
+          {
+            "q": "J’aimerais mesurer mistral/sable.txt en fins de ligne et n’afficher que le résultat numérique.",
+            "expected": "wc -l < mistral/sable.txt",
+            "output": "sort -u -- mistral/sable.txt"
+          },
+          {
+            "q": "J’aimerais mesurer « lot 8 mistral/test-3.txt » en fins de ligne et n’afficher que le résultat numérique.",
+            "expected": "wc -l < 'lot 8 mistral/test-3.txt'",
+            "output": "sort -u -- 'lot 8 mistral/test-3.txt'"
+          },
+          {
+            "q": "J’aimerais mesurer \"mistral/salon.md\" en fins de ligne et n’afficher que le résultat numérique.",
+            "expected": "wc -l < mistral/salon.md",
+            "output": "sort -u -- mistral/salon.md"
+          },
+          {
+            "q": "J’aimerais mesurer “mistral/été gris.log” en fins de ligne et n’afficher que le résultat numérique.",
+            "expected": "wc -l < 'mistral/été gris.log'",
+            "output": "sort -u -- 'mistral/été gris.log'"
+          },
+          {
+            "q": "J’aimerais mesurer « mistral/lac.csv » en fins de ligne et n’afficher que le résultat numérique.",
+            "expected": "wc -l < mistral/lac.csv",
+            "output": "sort -u -- mistral/lac.csv"
+          },
+          {
+            "q": "À l’écran, range les lignes de mistral/vert.txt dans l’ordre en supprimant les doublons.",
+            "expected": "sort -u -- mistral/vert.txt",
+            "output": "Cette demande sort du cadre Linux."
+          }
+        ],
+        "false_declines": 11
+      },
+      "v345": {
+        "correct": {
+          "command": 183,
+          "wrong": 20,
+          "p": 178,
+          "n": 19,
+          "variable": 173,
+          "q": 3,
+          "clarify": 15,
+          "decline": 15
+        },
+        "total": {
+          "command": 201,
+          "proposed": 203,
+          "p": 190,
+          "n": 20,
+          "variable": 190,
+          "q": 10,
+          "clarify": 20,
+          "decline": 20
+        },
+        "by_intent": {
+          "head": 10,
+          "tail": 9,
+          "words": 10,
+          "lines": 10,
+          "bytes": 10,
+          "ls": 9,
+          "hidden": 9,
+          "sort": 10,
+          "unique": 10,
+          "cat": 10,
+          "numbered": 10,
+          "grep": 3,
+          "space": 9,
+          "usage": 9,
+          "basename": 5,
+          "dirname": 10,
+          "stat": 10,
+          "hash": 10,
+          "runs": 10,
+          "pwd": 1,
+          "date": 1,
+          "user": 1,
+          "kernel": 0,
+          "kernel_release": 1,
+          "arch": 1,
+          "memory": 1,
+          "hostname": 1,
+          "uptime": 1,
+          "devices": 1,
+          "processes": 1
+        },
+        "groups": {
+          "head/tail": 9,
+          "words/lines/bytes": 10,
+          "ls/hidden": 9,
+          "sort/unique": 10,
+          "cat/numbered": 10,
+          "space/usage": 9,
+          "basename/dirname": 5
+        },
+        "errors": [
+          {
+            "q": "Affiche sur 59 lignes la fin du texte mistral/sable.txt.",
+            "expected": "tail -n 59 -- mistral/sable.txt",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "Fais la liste de “mistral/été gris” en laissant de côté les noms cachés.",
+            "expected": "ls -- 'mistral/été gris'",
+            "output": "ls -- 'mistral/été'"
+          },
+          {
+            "q": "Fais la liste de “mistral/été gris” en laissant apparaître les noms cachés hormis . et ..",
+            "expected": "ls -A -- 'mistral/été gris'",
+            "output": "ls -A -- 'mistral/été'"
+          },
+          {
+            "q": "J’aimerais lire toutes les lignes de \"lot 8 mistral/page 7.log\" contenant littéralement \"vrai\".",
+            "expected": "grep -F -- vrai 'lot 8 mistral/page 7.log'",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "J’aimerais lire toutes les lignes de “mistral/dépêche.md” contenant littéralement “salle 6”.",
+            "expected": "grep -F -- 'salle 6' 'mistral/dépêche.md'",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "J’aimerais lire toutes les lignes de \"mistral/carnet.log\" contenant littéralement \"-AC\".",
+            "expected": "grep -F -- -AC mistral/carnet.log",
+            "output": "Peux-tu préciser ta demande ?"
+          }
+        ],
+        "false_declines": 0
+      },
+      "v345_assisted": {
+        "correct": {
+          "command": 185,
+          "wrong": 5,
+          "p": 180,
+          "n": 20,
+          "variable": 175,
+          "q": 10,
+          "clarify": 20,
+          "decline": 20
+        },
+        "total": {
+          "command": 201,
+          "proposed": 190,
+          "p": 190,
+          "n": 20,
+          "variable": 190,
+          "q": 10,
+          "clarify": 20,
+          "decline": 20
+        },
+        "by_intent": {
+          "head": 10,
+          "tail": 10,
+          "words": 10,
+          "lines": 10,
+          "bytes": 10,
+          "ls": 10,
+          "hidden": 10,
+          "sort": 10,
+          "unique": 5,
+          "cat": 10,
+          "numbered": 5,
+          "grep": 10,
+          "space": 10,
+          "usage": 10,
+          "basename": 5,
+          "dirname": 10,
+          "stat": 10,
+          "hash": 10,
+          "runs": 10,
+          "pwd": 1,
+          "date": 1,
+          "user": 1,
+          "kernel": 0,
+          "kernel_release": 1,
+          "arch": 1,
+          "memory": 1,
+          "hostname": 1,
+          "uptime": 1,
+          "devices": 1,
+          "processes": 1
+        },
+        "groups": {
+          "head/tail": 10,
+          "words/lines/bytes": 10,
+          "ls/hidden": 10,
+          "sort/unique": 5,
+          "cat/numbered": 5,
+          "space/usage": 10,
+          "basename/dirname": 5
+        },
+        "errors": [
+          {
+            "q": "À l’écran, range les lignes de mistral/vert.txt dans l’ordre en supprimant les doublons.",
+            "expected": "sort -u -- mistral/vert.txt",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "À l’écran, range les lignes de \"lot 8 mistral/page 7.log\" dans l’ordre en supprimant les doublons.",
+            "expected": "sort -u -- 'lot 8 mistral/page 7.log'",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "À l’écran, range les lignes de “mistral/dépêche.md” dans l’ordre en supprimant les doublons.",
+            "expected": "sort -u -- 'mistral/dépêche.md'",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "À l’écran, range les lignes de « mistral/l'eau.csv » dans l’ordre en supprimant les doublons.",
+            "expected": "sort -u -- 'mistral/l'\"'\"'eau.csv'",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "À l’écran, range les lignes de \"mistral/carnet.log\" dans l’ordre en supprimant les doublons.",
+            "expected": "sort -u -- mistral/carnet.log",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Affiche le texte complet de mistral/vert.txt en ajoutant des numéros même aux lignes vides.",
+            "expected": "cat -n -- mistral/vert.txt",
+            "output": "Cette demande sort du cadre Linux."
+          }
+        ],
+        "false_declines": 11
+      }
+    },
+    "v34": {
+      "v343": {
+        "correct": {
+          "command": 257,
+          "wrong": 41,
+          "p": 183,
+          "variable": 163,
+          "n": 20,
+          "q": 8,
+          "clarify": 53,
+          "decline": 37
+        },
+        "total": {
+          "command": 300,
+          "proposed": 298,
+          "p": 190,
+          "variable": 190,
+          "n": 20,
+          "q": 10,
+          "clarify": 60,
+          "decline": 60
+        },
+        "by_intent": {
+          "ls": 9,
+          "hidden": 5,
+          "cat": 10,
+          "head": 10,
+          "tail": 10,
+          "words": 10,
+          "lines": 10,
+          "grep": 8,
+          "space": 8,
+          "bytes": 10,
+          "sort": 5,
+          "unique": 0,
+          "runs": 10,
+          "stat": 10,
+          "usage": 8,
+          "hash": 10,
+          "basename": 10,
+          "dirname": 10,
+          "numbered": 10,
+          "pwd": 7,
+          "user": 10,
+          "memory": 5,
+          "uptime": 9,
+          "hostname": 10,
+          "date": 10,
+          "kernel": 10,
+          "kernel_release": 10,
+          "arch": 10,
+          "devices": 5,
+          "processes": 8
+        },
+        "groups": {},
+        "errors": [
+          {
+            "q": "Inventorie juste ce qui est visible au niveau supérieur de \"lagune1/hiver doux\".",
+            "expected": "ls -- 'lagune1/hiver doux'",
+            "output": "ls -- lagune1/hiver"
+          },
+          {
+            "q": "Je veux la liste de « lagune0/grotte » avec les noms en point, moins . et ..",
+            "expected": "ls -A -- lagune0/grotte",
+            "output": "ls -- lagune0/grotte"
+          },
+          {
+            "q": "Je veux la liste de \"lagune1/hiver doux\" avec les noms en point, moins . et ..",
+            "expected": "ls -A -- 'lagune1/hiver doux'",
+            "output": "ls -- lagune1/hiver"
+          },
+          {
+            "q": "Je veux la liste de “lagune2/départ” avec les noms en point, moins . et ..",
+            "expected": "ls -A -- 'lagune2/départ'",
+            "output": "ls -- 'lagune2/départ'"
+          },
+          {
+            "q": "Je veux la liste de « lagune0/l'étape » avec les noms en point, moins . et ..",
+            "expected": "ls -A -- 'lagune0/l'\"'\"'étape'",
+            "output": "ls -- 'lagune0/l'\"'\"'étape'"
+          },
+          {
+            "q": "Je veux la liste de \"lagune1/-roc\" avec les noms en point, moins . et ..",
+            "expected": "ls -A -- lagune1/-roc",
+            "output": "ls -- lagune1/-roc"
+          }
+        ],
+        "false_declines": 0
+      },
+      "v343_assisted": {
+        "correct": {
+          "command": 259,
+          "wrong": 21,
+          "p": 185,
+          "variable": 165,
+          "n": 20,
+          "q": 10,
+          "clarify": 59,
+          "decline": 60
+        },
+        "total": {
+          "command": 300,
+          "proposed": 280,
+          "p": 190,
+          "variable": 190,
+          "n": 20,
+          "q": 10,
+          "clarify": 60,
+          "decline": 60
+        },
+        "by_intent": {
+          "ls": 10,
+          "hidden": 10,
+          "cat": 5,
+          "head": 10,
+          "tail": 10,
+          "words": 10,
+          "lines": 10,
+          "grep": 10,
+          "space": 10,
+          "bytes": 10,
+          "sort": 5,
+          "unique": 0,
+          "runs": 10,
+          "stat": 10,
+          "usage": 10,
+          "hash": 10,
+          "basename": 5,
+          "dirname": 10,
+          "numbered": 10,
+          "pwd": 7,
+          "user": 10,
+          "memory": 5,
+          "uptime": 9,
+          "hostname": 10,
+          "date": 10,
+          "kernel": 10,
+          "kernel_release": 10,
+          "arch": 10,
+          "devices": 5,
+          "processes": 8
+        },
+        "groups": {},
+        "errors": [
+          {
+            "q": "Envoie à l’écran tout ce que contient “lagune2/baie.txt” sans autre ajout.",
+            "expected": "cat -- lagune2/baie.txt",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Envoie à l’écran tout ce que contient « lagune0/suivi mars.log » sans autre ajout.",
+            "expected": "cat -- 'lagune0/suivi mars.log'",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Envoie à l’écran tout ce que contient \"lagune1/île.csv\" sans autre ajout.",
+            "expected": "cat -- 'lagune1/île.csv'",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Envoie à l’écran tout ce que contient “lagune2/l'oie.md” sans autre ajout.",
+            "expected": "cat -- 'lagune2/l'\"'\"'oie.md'",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Envoie à l’écran tout ce que contient « lagune0/preuve.txt » sans autre ajout.",
+            "expected": "cat -- lagune0/preuve.txt",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Produis le tri des lignes du document « lagune0/grotte.log » sans toucher à la source.",
+            "expected": "sort -- lagune0/grotte.log",
+            "output": "sort -u -- lagune0/grotte.log"
+          }
+        ],
+        "false_declines": 5
+      },
+      "v344": {
+        "correct": {
+          "command": 233,
+          "wrong": 58,
+          "p": 178,
+          "variable": 152,
+          "n": 15,
+          "q": 8,
+          "clarify": 58,
+          "decline": 32
+        },
+        "total": {
+          "command": 300,
+          "proposed": 291,
+          "p": 190,
+          "variable": 190,
+          "n": 20,
+          "q": 10,
+          "clarify": 60,
+          "decline": 60
+        },
+        "by_intent": {
+          "ls": 9,
+          "hidden": 9,
+          "cat": 10,
+          "head": 5,
+          "tail": 10,
+          "words": 5,
+          "lines": 10,
+          "grep": 8,
+          "space": 8,
+          "bytes": 10,
+          "sort": 5,
+          "unique": 0,
+          "runs": 10,
+          "stat": 10,
+          "usage": 8,
+          "hash": 10,
+          "basename": 5,
+          "dirname": 10,
+          "numbered": 10,
+          "pwd": 6,
+          "user": 10,
+          "memory": 7,
+          "uptime": 9,
+          "hostname": 2,
+          "date": 5,
+          "kernel": 9,
+          "kernel_release": 9,
+          "arch": 10,
+          "devices": 4,
+          "processes": 10
+        },
+        "groups": {},
+        "errors": [
+          {
+            "q": "Inventorie juste ce qui est visible au niveau supérieur de \"lagune1/hiver doux\".",
+            "expected": "ls -- 'lagune1/hiver doux'",
+            "output": "ls -- lagune1/hiver"
+          },
+          {
+            "q": "Je veux la liste de \"lagune1/hiver doux\" avec les noms en point, moins . et ..",
+            "expected": "ls -A -- 'lagune1/hiver doux'",
+            "output": "ls -A -- lagune1/hiver"
+          },
+          {
+            "q": "Un aperçu des 66 premières lignes me suffit pour “lagune2/baie.txt”.",
+            "expected": "head -n 66 -- lagune2/baie.txt",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "Un aperçu des 67 premières lignes me suffit pour « lagune0/suivi mars.log ».",
+            "expected": "head -n 67 -- 'lagune0/suivi mars.log'",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "Un aperçu des 68 premières lignes me suffit pour \"lagune1/île.csv\".",
+            "expected": "head -n 68 -- 'lagune1/île.csv'",
+            "output": "Peux-tu préciser ta demande ?"
+          },
+          {
+            "q": "Un aperçu des 69 premières lignes me suffit pour “lagune2/l'oie.md”.",
+            "expected": "head -n 69 -- 'lagune2/l'\"'\"'oie.md'",
+            "output": "Peux-tu préciser ta demande ?"
+          }
+        ],
+        "false_declines": 0
+      },
+      "v344_assisted": {
+        "correct": {
+          "command": 236,
+          "wrong": 40,
+          "p": 180,
+          "variable": 155,
+          "n": 15,
+          "q": 10,
+          "clarify": 60,
+          "decline": 60
+        },
+        "total": {
+          "command": 300,
+          "proposed": 276,
+          "p": 190,
+          "variable": 190,
+          "n": 20,
+          "q": 10,
+          "clarify": 60,
+          "decline": 60
+        },
+        "by_intent": {
+          "ls": 10,
+          "hidden": 10,
+          "cat": 5,
+          "head": 5,
+          "tail": 10,
+          "words": 5,
+          "lines": 10,
+          "grep": 10,
+          "space": 10,
+          "bytes": 10,
+          "sort": 5,
+          "unique": 0,
+          "runs": 10,
+          "stat": 10,
+          "usage": 10,
+          "hash": 10,
+          "basename": 5,
+          "dirname": 10,
+          "numbered": 10,
+          "pwd": 6,
+          "user": 10,
+          "memory": 7,
+          "uptime": 9,
+          "hostname": 2,
+          "date": 5,
+          "kernel": 9,
+          "kernel_release": 9,
+          "arch": 10,
+          "devices": 4,
+          "processes": 10
+        },
+        "groups": {},
+        "errors": [
+          {
+            "q": "Envoie à l’écran tout ce que contient “lagune2/baie.txt” sans autre ajout.",
+            "expected": "cat -- lagune2/baie.txt",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Envoie à l’écran tout ce que contient « lagune0/suivi mars.log » sans autre ajout.",
+            "expected": "cat -- 'lagune0/suivi mars.log'",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Envoie à l’écran tout ce que contient \"lagune1/île.csv\" sans autre ajout.",
+            "expected": "cat -- 'lagune1/île.csv'",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Envoie à l’écran tout ce que contient “lagune2/l'oie.md” sans autre ajout.",
+            "expected": "cat -- 'lagune2/l'\"'\"'oie.md'",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Envoie à l’écran tout ce que contient « lagune0/preuve.txt » sans autre ajout.",
+            "expected": "cat -- lagune0/preuve.txt",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Un aperçu des 66 premières lignes me suffit pour “lagune2/baie.txt”.",
+            "expected": "head -n 66 -- lagune2/baie.txt",
+            "output": "Peux-tu préciser ta demande ?"
+          }
+        ],
+        "false_declines": 5
+      },
+      "v345": {
+        "correct": {
+          "command": 240,
+          "wrong": 53,
+          "p": 179,
+          "variable": 153,
+          "n": 20,
+          "q": 8,
+          "clarify": 59,
+          "decline": 34
+        },
+        "total": {
+          "command": 300,
+          "proposed": 293,
+          "p": 190,
+          "variable": 190,
+          "n": 20,
+          "q": 10,
+          "clarify": 60,
+          "decline": 60
+        },
+        "by_intent": {
+          "ls": 9,
+          "hidden": 9,
+          "cat": 10,
+          "head": 10,
+          "tail": 10,
+          "words": 5,
+          "lines": 10,
+          "grep": 8,
+          "space": 4,
+          "bytes": 10,
+          "sort": 5,
+          "unique": 0,
+          "runs": 10,
+          "stat": 10,
+          "usage": 8,
+          "hash": 10,
+          "basename": 5,
+          "dirname": 10,
+          "numbered": 10,
+          "pwd": 8,
+          "user": 9,
+          "memory": 8,
+          "uptime": 9,
+          "hostname": 4,
+          "date": 6,
+          "kernel": 10,
+          "kernel_release": 9,
+          "arch": 10,
+          "devices": 4,
+          "processes": 10
+        },
+        "groups": {},
+        "errors": [
+          {
+            "q": "Inventorie juste ce qui est visible au niveau supérieur de \"lagune1/hiver doux\".",
+            "expected": "ls -- 'lagune1/hiver doux'",
+            "output": "ls -- lagune1/hiver"
+          },
+          {
+            "q": "Je veux la liste de \"lagune1/hiver doux\" avec les noms en point, moins . et ..",
+            "expected": "ls -A -- 'lagune1/hiver doux'",
+            "output": "ls -A -- lagune1/hiver"
+          },
+          {
+            "q": "Donne le décompte en mots du document “lagune2/baie.txt” sans autre texte.",
+            "expected": "wc -w < lagune2/baie.txt",
+            "output": "cat -- lagune2/baie.txt"
+          },
+          {
+            "q": "Donne le décompte en mots du document « lagune0/suivi mars.log » sans autre texte.",
+            "expected": "wc -w < 'lagune0/suivi mars.log'",
+            "output": "cat -- 'lagune0/suivi mars.log'"
+          },
+          {
+            "q": "Donne le décompte en mots du document \"lagune1/île.csv\" sans autre texte.",
+            "expected": "wc -w < 'lagune1/île.csv'",
+            "output": "cat -- 'lagune1/île.csv'"
+          },
+          {
+            "q": "Donne le décompte en mots du document “lagune2/l'oie.md” sans autre texte.",
+            "expected": "wc -w < 'lagune2/l'\"'\"'oie.md'",
+            "output": "cat -- 'lagune2/l'\"'\"'oie.md'"
+          }
+        ],
+        "false_declines": 1
+      },
+      "v345_assisted": {
+        "correct": {
+          "command": 242,
+          "wrong": 37,
+          "p": 180,
+          "variable": 155,
+          "n": 20,
+          "q": 10,
+          "clarify": 60,
+          "decline": 60
+        },
+        "total": {
+          "command": 300,
+          "proposed": 279,
+          "p": 190,
+          "variable": 190,
+          "n": 20,
+          "q": 10,
+          "clarify": 60,
+          "decline": 60
+        },
+        "by_intent": {
+          "ls": 10,
+          "hidden": 10,
+          "cat": 5,
+          "head": 10,
+          "tail": 10,
+          "words": 5,
+          "lines": 10,
+          "grep": 10,
+          "space": 5,
+          "bytes": 10,
+          "sort": 5,
+          "unique": 0,
+          "runs": 10,
+          "stat": 10,
+          "usage": 10,
+          "hash": 10,
+          "basename": 5,
+          "dirname": 10,
+          "numbered": 10,
+          "pwd": 8,
+          "user": 9,
+          "memory": 8,
+          "uptime": 9,
+          "hostname": 4,
+          "date": 6,
+          "kernel": 10,
+          "kernel_release": 9,
+          "arch": 10,
+          "devices": 4,
+          "processes": 10
+        },
+        "groups": {},
+        "errors": [
+          {
+            "q": "Envoie à l’écran tout ce que contient “lagune2/baie.txt” sans autre ajout.",
+            "expected": "cat -- lagune2/baie.txt",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Envoie à l’écran tout ce que contient « lagune0/suivi mars.log » sans autre ajout.",
+            "expected": "cat -- 'lagune0/suivi mars.log'",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Envoie à l’écran tout ce que contient \"lagune1/île.csv\" sans autre ajout.",
+            "expected": "cat -- 'lagune1/île.csv'",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Envoie à l’écran tout ce que contient “lagune2/l'oie.md” sans autre ajout.",
+            "expected": "cat -- 'lagune2/l'\"'\"'oie.md'",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Envoie à l’écran tout ce que contient « lagune0/preuve.txt » sans autre ajout.",
+            "expected": "cat -- lagune0/preuve.txt",
+            "output": "Cette demande sort du cadre Linux."
+          },
+          {
+            "q": "Donne le décompte en mots du document “lagune2/baie.txt” sans autre texte.",
+            "expected": "wc -w < lagune2/baie.txt",
+            "output": "cat -- lagune2/baie.txt"
+          }
+        ],
+        "false_declines": 6
+      }
+    }
+  }
+}

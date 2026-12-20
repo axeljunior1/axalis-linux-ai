@@ -1,5 +1,7 @@
 # AXALIS Linux AI
 
+**[V3.4.5 · Équilibre des données et vitesse](docs/V345.md)**
+
 **[Comparaison AXALIS, TF-IDF et fastText](docs/BENCHMARK_INTENTIONS.md)**
 
 **[V3.4.4 · Variantes et régressions](docs/V344.md)**
