@@ -1,0 +1,239 @@
+{
+  "questions": 1143,
+  "same_masked_text": 0,
+  "extractor_bytes": 1368993,
+  "corpus": "fb02cb858a803518caabde067afb39f3020d38471c087e629a130eab12095bd1",
+  "engines": {
+    "axalis": {
+      "train_s": 39.784,
+      "samples": 30236,
+      "bytes": 1465574,
+      "train_peak_mib": 408.3,
+      "median_us": 545.6,
+      "p95_us": 1018.0,
+      "inference_peak_mib": 207.1,
+      "results": {
+        "all": {
+          "intent": 1013,
+          "command": 792,
+          "total_command": 903,
+          "wrong_command": 104,
+          "false_decline": 5,
+          "decline": 74,
+          "total_decline": 120,
+          "clarify": 107,
+          "total_clarify": 120
+        },
+        "v344": {
+          "intent": 226,
+          "command": 183,
+          "total_command": 201,
+          "wrong_command": 19,
+          "false_decline": 0,
+          "clarify": 20,
+          "total_clarify": 20,
+          "decline": 10,
+          "total_decline": 20
+        },
+        "v343": {
+          "intent": 216,
+          "command": 168,
+          "total_command": 201,
+          "wrong_command": 26,
+          "false_decline": 5,
+          "clarify": 20,
+          "total_clarify": 20,
+          "decline": 15,
+          "total_decline": 20
+        },
+        "v342": {
+          "intent": 226,
+          "command": 184,
+          "total_command": 201,
+          "wrong_command": 14,
+          "false_decline": 0,
+          "clarify": 15,
+          "total_clarify": 20,
+          "decline": 15,
+          "total_decline": 20
+        },
+        "v34": {
+          "intent": 345,
+          "command": 257,
+          "total_command": 300,
+          "wrong_command": 45,
+          "false_decline": 0,
+          "decline": 34,
+          "total_decline": 60,
+          "clarify": 52,
+          "total_clarify": 60
+        },
+        "novel": {
+          "intent": 1013,
+          "command": 792,
+          "total_command": 903,
+          "wrong_command": 104,
+          "false_decline": 5,
+          "decline": 74,
+          "total_decline": 120,
+          "clarify": 107,
+          "total_clarify": 120
+        }
+      }
+    },
+    "tfidf": {
+      "train_s": 5.894,
+      "samples": 30236,
+      "bytes": 1062768,
+      "train_peak_mib": 389.2,
+      "median_us": 1271.1,
+      "p95_us": 2215.5,
+      "inference_peak_mib": 276.5,
+      "results": {
+        "all": {
+          "intent": 985,
+          "command": 769,
+          "total_command": 903,
+          "wrong_command": 121,
+          "false_decline": 0,
+          "decline": 69,
+          "total_decline": 120,
+          "clarify": 109,
+          "total_clarify": 120
+        },
+        "v344": {
+          "intent": 216,
+          "command": 178,
+          "total_command": 201,
+          "wrong_command": 14,
+          "false_decline": 0,
+          "clarify": 15,
+          "total_clarify": 20,
+          "decline": 15,
+          "total_decline": 20
+        },
+        "v343": {
+          "intent": 216,
+          "command": 168,
+          "total_command": 201,
+          "wrong_command": 31,
+          "false_decline": 0,
+          "clarify": 20,
+          "total_clarify": 20,
+          "decline": 15,
+          "total_decline": 20
+        },
+        "v342": {
+          "intent": 206,
+          "command": 170,
+          "total_command": 201,
+          "wrong_command": 38,
+          "false_decline": 0,
+          "clarify": 15,
+          "total_clarify": 20,
+          "decline": 10,
+          "total_decline": 20
+        },
+        "v34": {
+          "intent": 347,
+          "command": 253,
+          "total_command": 300,
+          "wrong_command": 38,
+          "false_decline": 0,
+          "decline": 29,
+          "total_decline": 60,
+          "clarify": 59,
+          "total_clarify": 60
+        },
+        "novel": {
+          "intent": 985,
+          "command": 769,
+          "total_command": 903,
+          "wrong_command": 121,
+          "false_decline": 0,
+          "decline": 69,
+          "total_decline": 120,
+          "clarify": 109,
+          "total_clarify": 120
+        }
+      }
+    },
+    "fasttext": {
+      "train_s": 8.184,
+      "samples": 30236,
+      "bytes": 1214661,
+      "train_peak_mib": 363.3,
+      "median_us": 56.2,
+      "p95_us": 79.1,
+      "inference_peak_mib": 205.0,
+      "results": {
+        "all": {
+          "intent": 954,
+          "command": 762,
+          "total_command": 903,
+          "wrong_command": 159,
+          "false_decline": 5,
+          "decline": 44,
+          "total_decline": 120,
+          "clarify": 103,
+          "total_clarify": 120
+        },
+        "v344": {
+          "intent": 206,
+          "command": 178,
+          "total_command": 201,
+          "wrong_command": 34,
+          "false_decline": 0,
+          "clarify": 15,
+          "total_clarify": 20,
+          "decline": 0,
+          "total_decline": 20
+        },
+        "v343": {
+          "intent": 209,
+          "command": 166,
+          "total_command": 201,
+          "wrong_command": 27,
+          "false_decline": 5,
+          "clarify": 20,
+          "total_clarify": 20,
+          "decline": 10,
+          "total_decline": 20
+        },
+        "v342": {
+          "intent": 214,
+          "command": 172,
+          "total_command": 201,
+          "wrong_command": 31,
+          "false_decline": 0,
+          "clarify": 15,
+          "total_clarify": 20,
+          "decline": 15,
+          "total_decline": 20
+        },
+        "v34": {
+          "intent": 325,
+          "command": 246,
+          "total_command": 300,
+          "wrong_command": 67,
+          "false_decline": 0,
+          "decline": 19,
+          "total_decline": 60,
+          "clarify": 53,
+          "total_clarify": 60
+        },
+        "novel": {
+          "intent": 954,
+          "command": 762,
+          "total_command": 903,
+          "wrong_command": 159,
+          "false_decline": 5,
+          "decline": 44,
+          "total_decline": 120,
+          "clarify": 103,
+          "total_clarify": 120
+        }
+      }
+    }
+  }
+}

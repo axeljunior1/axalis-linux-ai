@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-20 · [Benchmark](BENCHMARK_INTENTIONS.md)
+
+Sur 1 143 demandes synthétiques, garder la référence neuronale V3.4.3. Les alternatives réduisent la taille mais proposent davantage de commandes erronées.
+
 ## 2026-12-20 · [Variantes V3.4.4](V344.md)
 
 Égalité sur les nouvelles commandes, recul sur deux anciens lots. V3.4.3 reste la référence expérimentale.

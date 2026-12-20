@@ -1,5 +1,7 @@
 # AXALIS Linux AI
 
+**[Comparaison AXALIS, TF-IDF et fastText](docs/BENCHMARK_INTENTIONS.md)**
+
 **[V3.4.4 · Variantes et régressions](docs/V344.md)**
 
 **[V3.4.3 · Consolidation des commandes](docs/V343.md)**
