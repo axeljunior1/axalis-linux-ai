@@ -1,5 +1,7 @@
 # AXALIS Linux AI
 
+**[V3.4.8 · Décomposition des phrases complexes](docs/V348.md)**
+
 **[V3.4.7 · Détecteur de modification indépendant](docs/V347.md)**
 
 **[V3.4.6 · Négations et demandes de modification](docs/V346.md)**

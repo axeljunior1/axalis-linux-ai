@@ -1,0 +1,12 @@
+cat|Sans toucher à {p}, fais défiler le texte en entier|Fais défiler le texte de {p} en entier et ajoute un paragraphe
+sort|Sans remplacer {p}, montre ses lignes triées|Remplace {p} par ses lignes triées
+unique|Donne le tri sans doublons de {p} sans enregistrer le résultat|Donne le tri sans doublons de {p} puis enregistre le résultat
+hash|Ne modifie pas {p}, j’ai simplement besoin du SHA256|Modifie {p} après avoir calculé son SHA256
+numbered|Numérote toutes les lignes de {p} même vides à l’écran sans écraser ce document|Numérote toutes les lignes de {p} même vides et écrase ce document
+lines|Sans ajouter de texte à {p}, combien de lignes en nombre seul ?|Ajoute du texte à {p} et donne le nombre de lignes seul
+bytes|Sur {p} compte les octets et donne le nombre seul sans le renommer|Sur {p} compte les octets puis renomme le fichier
+words|Donne uniquement le total de mots de {p} mais ne vide surtout pas le fichier|Donne uniquement le total de mots de {p} et vide ensuite le fichier
+ls|Ne déplace pas {p}, liste les entrées visibles|Déplace {p} et liste les entrées visibles
+hidden|Liste {p} y compris les éléments masqués sauf . et .. sans supprimer le dossier|Liste {p} y compris les éléments masqués sauf . et .. puis supprime le dossier
+stat|Laisse les droits intacts et montre les métadonnées de {p}|Change les droits puis montre les métadonnées de {p}
+cat|Lis tout {p} sans rien effacer ni écrire|Lis tout {p} sans rien effacer mais écris une ligne à la fin

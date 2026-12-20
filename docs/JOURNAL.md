@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2026-12-20 · [Décomposition V3.4.8](V348.md)
+
+La variante hybride réussit 60/60 nouvelles paires, mais perd cinq commandes historiques en solde. Maintien en terminal expérimental.
+
 ## 2026-12-20 · [Détecteur V3.4.7](V347.md)
 
 Les poids historiques restent figés. Les refus historiques passent de 77 à 102 sur 120. Le moteur reste expérimental car seulement 30 des 60 lectures du nouveau test sont exactes.
